@@ -8,6 +8,8 @@ Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
+Building custom endpoints for WP REST API made easy.
+
 == Description ==
 
 Have you ever thought in the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build custom endpoints along with custom filters and output. All from inside of the WordPress dashboard side.
@@ -43,6 +45,10 @@ A couple of available filters for your custom route:
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 1.7.0 =
+
+- Fixed version number
 
 = 1.6.0 =
 
