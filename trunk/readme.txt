@@ -44,22 +44,30 @@ A couple of available filters for your custom route:
 
 == Changelog ==
 
-= 1.4 =
+= 1.6.0 =
+
+- Fixed version number
+
+= 1.5.0 =
+
+- Fixed some PHP notices
+
+= 1.4.0 =
 
 - Fixed bugs
 
-= 1.3 =
+= 1.3.0 =
 
 - Fixed bugs
 
-= 1.2 =
+= 1.2.0 =
 
 - Fixed a bug when creating a route with only one field in output
 
-= 1.1 =
+= 1.1.0 =
 
 - Fixed a some warning messages
 - Added support to custom post types
 
-= 1.0 =
+= 1.0.0 =
 First release.

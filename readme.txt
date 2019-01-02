@@ -44,6 +44,10 @@ A couple of available filters for your custom route:
 
 == Changelog ==
 
+= 1.5 =
+
+- Fixed some PHP notices
+
 = 1.4 =
 
 - Fixed bugs

@@ -433,7 +433,7 @@ class RestRoutes {
 
 		}
 
-	    return $this->wprr_get_posts($args, $route_id, $this->default_fields);
+	    return $this->wprr_get_posts( array() , $route_id, $this->default_fields );
 	}
 
 	function wprr_save_meta_box_data( $post_id ) {

@@ -47,7 +47,7 @@ function route_add_filter_element_post_name_in($output, $post_id){
 add_action( 'wprr_save_fields', 'route_save_field_post_name_in', 10, 2 );
 
 function route_save_field_post_name_in( $fields, $post_id ){
-	$post_name_field = serialize( explode( ',', $fields['wprr_post_name'] ) );
+	$post_name_field = isset( $fields['wprr_post_name'] ) ? serialize( explode( ',', $fields['wprr_post_name'] ) ) : serialize( '' );
 	update_post_meta( $post_id, '_wprr_post_name', $post_name_field );
 }
 
