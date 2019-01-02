@@ -1,20 +1,25 @@
 === Plugin Name ===
 Contributors: wp-making
 Donate link: 
-Tags: rest-api, endpoint, route
-Requires at least: 3.0.1
-Tested up to: 5.0.2
+Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
+Requires at least: 4.4
+Tested up to: 5.0
 Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-	
-Building custom endpoints for WP REST API made easy.
 
 == Description ==
 
-Have you ever thought in the possibility of having a way to extend the WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build fresh new endpoints with custom filters and output. All from inside of the WP dashboard side.
+Have you ever thought in the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build custom endpoints along with custom filters and output. All from inside of the WordPress dashboard side.
 
-A couple of available filters:
+You can create an unlimited number of custom routes for your site using a very friendly interface. All you have to do is:
+
+*   Give the custom endpoint/route a Name
+*   Customize the filter as you wish
+*   Define what will be the route's output
+*   Enjoy the WP REST API custom endpoint you just built without touching a single line of code
+
+A couple of available filters for your custom route:
 
 *   Default and Custom Post Types
 *   Default Taxonomies
@@ -38,6 +43,14 @@ A couple of available filters:
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 1.4 =
+
+- Fixed bugs
+
+= 1.3 =
+
+- Fixed bugs
 
 = 1.2 =
 

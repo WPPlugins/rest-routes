@@ -1,13 +1,13 @@
 <?php
 /*
-Plugin Name: Rest Routes
-Plugin URI: http://www.restroutes.com
+Plugin Name: Rest Routes - Custom Endpoints for WP REST API
+Plugin URI: https://wordpress.org/plugins/custom-wp-rest-api/
 Description: Building custom endpoints for WP REST API made easy.
 Author: WP Making
-Version: 1.3.0
+Version: 1.4
 */
 
-define( 'WPRR_VERSION', '1.3.0' );
+define( 'WPRR_VERSION', '1.4' );
 define( 'WPRR_INC_PATH', dirname( __FILE__ ) . '/inc' );
 define( 'WPRR_PATH', dirname( __FILE__ ) );
 define( 'WPRR_FOLDER', basename(WPRR_PATH) );
