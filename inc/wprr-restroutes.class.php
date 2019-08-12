@@ -40,14 +40,20 @@ class RestRoutes {
 		} );
 
 		add_action( 'admin_menu', array( $this, 'wprr_admin_menu' ) );
+		add_action( 'admin_menu', array( $this, 'add_external_link_admin_submenu' ) );
+	}
 
+	function add_external_link_admin_submenu() {
+		global $submenu;
+		$permalink = admin_url( 'edit.php?post_type=rest-routes' );
+		$submenu['rest-routes-main'][0] = array( 'My Routes', 'manage_options', $permalink );
 	}
 
 
 	function wprr_admin_menu() {
 
-		add_menu_page('WP Rest Routes', 'WP Rest Routes', 'manage_options', 'edit.php?post_type=rest-routes', '',  'dashicons-share');
-		add_submenu_page( 'edit.php?post_type=rest-routes', 'Routes', 'My Routes', 'manage_options', 'edit.php?post_type=rest-routes');
+		add_menu_page('WP Rest Routes', 'WP Rest Routes', 'manage_options', 'rest-routes-main', '',  'dashicons-share');
+		add_submenu_page( 'rest-routes-main', 'Routes', 'My Routes', 'manage_options', 'rest-routes-main');
 		//add_submenu_page( 'edit.php?post_type=rest-routes', 'Settings', 'Settings', 'manage_options', 'wprr-settings', 'wprr_admin_menu_settings' );
 		//add_submenu_page( 'edit.php?post_type=rest-routes', 'Help', 'Help', 'manage_options', 'wprr-help', 'wprr_admin_menu_help' );
 
@@ -59,25 +65,25 @@ class RestRoutes {
 	function wprr_register_post_type() {
 
 		$labels = array(
-			'name'               => _x( 'Routes', 'post type general name', TEXTDOMAIN ),
-			'singular_name'      => _x( 'Route', 'post type singular name', TEXTDOMAIN ),
-			'menu_name'          => _x( 'Routes', 'admin menu', TEXTDOMAIN ),
-			'name_admin_bar'     => _x( 'Route', 'add new on admin bar', TEXTDOMAIN ),
-			'add_new'            => _x( 'Add New', 'book', TEXTDOMAIN ),
-			'add_new_item'       => __( 'Add New Route',  TEXTDOMAIN ),
-			'new_item'           => __( 'New Route', TEXTDOMAIN ),
-			'edit_item'          => __( 'Edit Route', TEXTDOMAIN ),
-			'view_item'          => __( 'View Route', TEXTDOMAIN ),
-			'all_items'          => __( 'All Routes', TEXTDOMAIN ),
-			'search_items'       => __( 'Search Routes', TEXTDOMAIN ),
-			'parent_item_colon'  => __( 'Parent Routes:', TEXTDOMAIN ),
-			'not_found'          => __( 'No routes found.', TEXTDOMAIN ),
-			'not_found_in_trash' => __( 'No routes found in Trash.', TEXTDOMAIN )
+			'name'               => _x( 'Routes', 'post type general name', REST_ROUTES_TEXTDOMAIN ),
+			'singular_name'      => _x( 'Route', 'post type singular name', REST_ROUTES_TEXTDOMAIN ),
+			'menu_name'          => _x( 'Routes', 'admin menu', REST_ROUTES_TEXTDOMAIN ),
+			'name_admin_bar'     => _x( 'Route', 'add new on admin bar', REST_ROUTES_TEXTDOMAIN ),
+			'add_new'            => _x( 'Add New', 'book', REST_ROUTES_TEXTDOMAIN ),
+			'add_new_item'       => __( 'Add New Route',  REST_ROUTES_TEXTDOMAIN ),
+			'new_item'           => __( 'New Route', REST_ROUTES_TEXTDOMAIN ),
+			'edit_item'          => __( 'Edit Route', REST_ROUTES_TEXTDOMAIN ),
+			'view_item'          => __( 'View Route', REST_ROUTES_TEXTDOMAIN ),
+			'all_items'          => __( 'All Routes', REST_ROUTES_TEXTDOMAIN ),
+			'search_items'       => __( 'Search Routes', REST_ROUTES_TEXTDOMAIN ),
+			'parent_item_colon'  => __( 'Parent Routes:', REST_ROUTES_TEXTDOMAIN ),
+			'not_found'          => __( 'No routes found.', REST_ROUTES_TEXTDOMAIN ),
+			'not_found_in_trash' => __( 'No routes found in Trash.', REST_ROUTES_TEXTDOMAIN )
 		);
 
 		$args = array(
 			'labels'             => $labels,
-	        'description'        => __( 'Description.', TEXTDOMAIN ),
+	        'description'        => __( 'Description.', REST_ROUTES_TEXTDOMAIN ),
 			'public'             => false,
 			'publicly_queryable' => false,
 			'show_ui'            => true,
@@ -102,21 +108,21 @@ class RestRoutes {
 
 			add_meta_box(
 				'wprr_query_builder',
-				__( 'Query Builder', TEXTDOMAIN ),
+				__( 'Query Builder', REST_ROUTES_TEXTDOMAIN ),
 				array( $this, 'wprr_query_builder_callback' ),
 				$screen
 			);
 
 			add_meta_box(
 				'wprr_content_output',
-				__( 'Content Output', TEXTDOMAIN ),
+				__( 'Content Output', REST_ROUTES_TEXTDOMAIN ),
 				array( $this, 'wprr_content_output_callback' ),
 				$screen
 			);
 
 			add_meta_box(
 				'wprr_route_info',
-				__( 'Route Details', TEXTDOMAIN ),
+				__( 'Route Details', REST_ROUTES_TEXTDOMAIN ),
 				array( $this, 'wprr_route_details_callback' ),
 				$screen
 			);
@@ -433,7 +439,7 @@ class RestRoutes {
 
 		}
 
-	    return $this->wprr_get_posts( array() , $route_id, $this->default_fields );
+	    return $this->wprr_get_posts($args, $route_id, $this->default_fields);
 	}
 
 	function wprr_save_meta_box_data( $post_id ) {

@@ -46,6 +46,11 @@ A couple of available filters for your custom route:
 
 == Changelog ==
 
+= 2.0.0 =
+
+- Fixed bugs
+- Introduced Pro upgrade
+
 = 1.7.0 =
 
 - Fixed version number
