@@ -46,6 +46,14 @@ A couple of available filters for your custom route:
 
 == Changelog ==
 
+= 2.0.2 =
+
+- Missing folders
+
+= 2.0.1 =
+
+- Missing folders
+
 = 2.0.0 =
 
 - Fixed bugs

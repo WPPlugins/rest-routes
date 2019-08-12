@@ -5,7 +5,7 @@ Plugin Name: Rest Routes
 Plugin URI: http://www.restroutes.com
 Description: Building custom endpoints for WP REST API made easy.
 Author: WP Making
-Version: 2.0.1
+Version: 2.0.2
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
@@ -62,7 +62,7 @@ if ( function_exists( 'rrp_fs' ) ) {
         rrp_fs()->add_filter( 'after_pending_connect_url', 'rrp_fs_settings_url' );
     }
     
-    define( 'WPRR_VERSION', '2.0.1' );
+    define( 'WPRR_VERSION', '2.0.2' );
     define( 'WPRR_INC_PATH', dirname( __FILE__ ) . '/inc' );
     define( 'WPRR_PATH', dirname( __FILE__ ) );
     define( 'WPRR_FOLDER', basename( WPRR_PATH ) );
