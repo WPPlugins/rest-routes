@@ -46,6 +46,14 @@ A couple of available filters for your custom route:
 
 == Changelog ==
 
+= 2.0.4 =
+
+- Fixing wrong redirection after update
+
+= 2.0.3 =
+
+- Fixing wrong redirection after update
+
 = 2.0.2 =
 
 - Missing folders
