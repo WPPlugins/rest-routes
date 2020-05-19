@@ -3,7 +3,7 @@ Contributors: wp-making
 Donate link: 
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
-Tested up to: 5.0
+Tested up to: 5.4.1
 Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -45,6 +45,10 @@ A couple of available filters for your custom route:
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 2.0.5 =
+
+- Fixing bugs
 
 = 2.0.4 =
 
