@@ -46,16 +46,26 @@ class RestRoutes {
 	function add_external_link_admin_submenu() {
 		global $submenu;
 		$permalink = admin_url( 'edit.php?post_type=rest-routes' );
-		$submenu['rest-routes-main'][0] = array( 'My Routes', 'manage_options', $permalink );
+        $submenu['rest-routes-main'][1][2] = $permalink;
+        $submenu['rest-routes-main'][0][0] = 'Dashboard';
 	}
 
+    public function main() {
+        $content = '
+          <div class="wrap">
+              <h1>Welcome to Rest Routes!</h1>
+              <a class="button button-primary button-hero" href="'. admin_url( 'edit.php' ).'?post_type=rest-routes">My Routes</a>
+              <a class="button button-secondary button-hero" href="'. admin_url( 'admin.php' ).'?page=rest-routes-add-new">Add New Route</a>
+          </div>
+        ';
+        echo $content;
+    }
 
 	function wprr_admin_menu() {
 
-		add_menu_page('Rest Routes', 'Rest Routes', 'manage_options', 'rest-routes-main', 'my_custom_menu_page',  'dashicons-share');
-		//add_submenu_page( 'rest-routes-main', 'Routes', 'My Routes', 'manage_options', 'my-routes');
-		//add_submenu_page( 'edit.php?post_type=rest-routes', 'Settings', 'Settings', 'manage_options', 'wprr-settings', 'wprr_admin_menu_settings' );
-		//add_submenu_page( 'edit.php?post_type=rest-routes', 'Help', 'Help', 'manage_options', 'wprr-help', 'wprr_admin_menu_help' );
+		add_menu_page('Rest Routes', 'Rest Routes', 'manage_options', 'rest-routes-main', array( $this, 'main' ),  'dashicons-share');
+        add_submenu_page( 'rest-routes-main', 'Rest Routes Pro: Routes', 'Routes',
+            'manage_options', 'my-routes', 'my-routes-callback' );
 
 	}
 
