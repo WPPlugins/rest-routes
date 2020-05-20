@@ -1,5 +1,5 @@
 === Plugin Name ===
-Contributors: wp-making
+Contributors: wp-making, freemius
 Donate link: 
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
