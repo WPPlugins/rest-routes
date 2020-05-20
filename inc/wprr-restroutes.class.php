@@ -52,8 +52,8 @@ class RestRoutes {
 
 	function wprr_admin_menu() {
 
-		add_menu_page('WP Rest Routes', 'WP Rest Routes', 'manage_options', 'rest-routes-main', '',  'dashicons-share');
-		add_submenu_page( 'rest-routes-main', 'Routes', 'My Routes', 'manage_options', 'rest-routes-main');
+		add_menu_page('Rest Routes', 'Rest Routes', 'manage_options', 'rest-routes-main', 'my_custom_menu_page',  'dashicons-share');
+		//add_submenu_page( 'rest-routes-main', 'Routes', 'My Routes', 'manage_options', 'my-routes');
 		//add_submenu_page( 'edit.php?post_type=rest-routes', 'Settings', 'Settings', 'manage_options', 'wprr-settings', 'wprr_admin_menu_settings' );
 		//add_submenu_page( 'edit.php?post_type=rest-routes', 'Help', 'Help', 'manage_options', 'wprr-help', 'wprr_admin_menu_help' );
 

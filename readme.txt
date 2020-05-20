@@ -1,5 +1,5 @@
 === Plugin Name ===
-Contributors: wp-making
+Contributors: wp-making, freemius
 Donate link: 
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
@@ -45,6 +45,10 @@ A couple of available filters for your custom route:
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 2.0.6 =
+
+- Fixing bugs
 
 = 2.0.5 =
 
