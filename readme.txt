@@ -43,6 +43,10 @@ The free version comes along with a bunch of nice filters for letting you easily
 
 == Changelog ==
 
+= 2.0.13 =
+
+- Fixing bugs
+
 = 2.0.12 =
 
 - Fixing bugs
