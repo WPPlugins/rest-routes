@@ -8,29 +8,26 @@ Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Building custom endpoints for WP REST API made easy.
+Extend the WP REST API by creating unlimited advanced custom routes for your site.
 
 == Description ==
 
-Have you ever thought in the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build custom endpoints along with custom filters and output. All from inside of the WordPress dashboard side.
+Have you ever thought about the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build awesome custom endpoints for your site.
 
-You can create an unlimited number of custom routes for your site using a very friendly interface. All you have to do is:
+You can create unlimited custom routes for your site using a very friendly interface. In a very few steps and you will have your new endpoint available through WP REST API:
 
-*   Give the custom endpoint/route a Name
-*   Customize the filter as you wish
-*   Define what will be the route's output
-*   Enjoy the WP REST API custom endpoint you just built without touching a single line of code
+* Give the custom endpoint a name
+* Customize it with as many filters as you wish
+* Define which fields you will want to expose through the route. You can expose both default and custom fields
+* Enjoy the WP REST API custom endpoint you just built without writing a single line of code
 
-A couple of available filters for your custom route:
+The free version comes along with a bunch of nice filters for letting you easily customize your route:
 
-*   Default and Custom Post Types
-*   Default Taxonomies
-*   Post Status
-*   Post Parent
-*   Post ID
-*   Post Author
-*   Ordering
-*   Limit & Offset
+* Custom post types
+* Default taxonomies
+* Default post fields: status, parent, ID, author
+* Ordering options
+* Limit & Offset
 
 == Installation ==
 
@@ -45,6 +42,10 @@ A couple of available filters for your custom route:
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 2.0.12 =
+
+- Fixing bugs
 
 = 2.0.11 =
 

@@ -3,9 +3,9 @@
 /*
 Plugin Name: Rest Routes
 Plugin URI: http://www.restroutes.com
-Description: Building custom endpoints for WP REST API made easy.
+Description: Extend the WP REST API by creating unlimited advanced custom routes for your site.
 Author: WP Making
-Version: 2.0.11
+Version: 2.0.12
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
@@ -51,7 +51,7 @@ if ( function_exists( 'rrp_fs' ) ) {
         do_action( 'rrp_fs_loaded' );
     }
     
-    define( 'WPRR_VERSION', '2.0.11' );
+    define( 'WPRR_VERSION', '2.0.12' );
     define( 'WPRR_INC_PATH', dirname( __FILE__ ) . '/inc' );
     define( 'WPRR_PATH', dirname( __FILE__ ) );
     define( 'WPRR_FOLDER', basename( WPRR_PATH ) );
