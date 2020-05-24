@@ -65,6 +65,10 @@ function route_add_filter_element_post_type($output, $post_id){
 add_action( 'wprr_save_fields', 'route_save_field_post_type', 10, 2 );
 
 function route_save_field_post_type( $fields, $post_id ){
+    if( !isset($fields['wprr_post_type']) ) {
+        return;
+    }
+
 	$post_type = serialize( $fields['wprr_post_type'] );
 	update_post_meta( $post_id, '_wprr_post_type', $post_type );
 }

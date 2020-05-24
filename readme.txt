@@ -46,6 +46,26 @@ A couple of available filters for your custom route:
 
 == Changelog ==
 
+= 2.0.11 =
+
+- Fixing bugs
+
+= 2.0.10 =
+
+- Fixing bugs
+
+= 2.0.9 =
+
+- Fixing bugs
+
+= 2.0.8 =
+
+- Fixing bugs
+
+= 2.0.7 =
+
+- Fixing bugs
+
 = 2.0.6 =
 
 - Fixing bugs

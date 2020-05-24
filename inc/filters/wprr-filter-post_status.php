@@ -6,7 +6,7 @@ function route_filter_post_status( $args, $post_id ){
 
 	$post_status = unserialize( get_post_meta( $post_id, '_wprr_post_status', true ) );
 
-	if( isset($post_status) ){
+	if( $post_status ){
 		foreach ($post_status as $key => $value) {
 			$args['post_status'] = $post_status;
 		}
@@ -71,6 +71,10 @@ function route_add_filter_element_post_status($output, $post_id){
 add_action( 'wprr_save_fields', 'route_save_field_post_status', 10, 2 );
 
 function route_save_field_post_status( $fields, $post_id ){
+    if( !isset($fields['wprr_post_status']) ) {
+        return;
+    }
+
 	$post_status = serialize( $fields['wprr_post_status'] );
 	update_post_meta( $post_id, '_wprr_post_status', $post_status );
 }

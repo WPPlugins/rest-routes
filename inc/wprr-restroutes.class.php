@@ -54,8 +54,9 @@ class RestRoutes {
         $content = '
           <div class="wrap">
               <h1>Welcome to Rest Routes!</h1>
+              <p>Manage your routes or create a fresh one.</p>
               <a class="button button-primary button-hero" href="'. admin_url( 'edit.php' ).'?post_type=rest-routes">My Routes</a>
-              <a class="button button-secondary button-hero" href="'. admin_url( 'admin.php' ).'?page=rest-routes-add-new">Add New Route</a>
+              <a class="button button-secondary button-hero" href="'. admin_url( 'post-new.php' ).'?post_type=rest-routes">Add New Route</a>
           </div>
         ';
         echo $content;
@@ -449,7 +450,7 @@ class RestRoutes {
 
 		}
 
-	    return $this->wprr_get_posts($args, $route_id, $this->default_fields);
+	    return $this->wprr_get_posts(array(), $route_id, $this->default_fields);
 	}
 
 	function wprr_save_meta_box_data( $post_id ) {
@@ -541,12 +542,11 @@ class RestRoutes {
 									FROM
 									".$wpdb->postmeta." pm
 									WHERE pm.post_id = p.ID
-									AND pm.meta_key = '".$value."' ), '' ) as " . $value;
+									AND pm.meta_key = '".$value."' ), '' ) as '" . $value . "'";
 
 				if( $value != end( $post_custom_fields ) ){
 					$output_columns .= ', ';
 				}
-		
 			}
 		}
 
