@@ -29,6 +29,22 @@ The free version comes along with a bunch of nice filters for letting you easily
 * Ordering options
 * Limit & Offset
 
+= Try Rest Routes PRO and craft awesome custom routes =
+
+[Rest Routes Pro](http://restroutes.com/) comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes:
+
+- Awesome and friendly interface for building custom routes
+- All HTTP methods are allowed
+- Build routes for posts and taxonomies creation
+- Multiple endpoints per route
+- Custom parameters
+- Custom post types and taxonomies ready
+- Powerful advanced engine for building complex custom queries
+- Privacy control
+- Much more filters available
+- Custom fields and taxonomies connection on post creation
+- Route output fully customized (works with custom fields and taxonomies)
+
 == Installation ==
 
 1. Upload the plugin files to the `/wp-content/plugins/rest-routes` directory, or install the plugin through the WordPress plugins screen directly.

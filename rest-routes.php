@@ -5,7 +5,7 @@ Plugin Name: Rest Routes – Custom Endpoints for WP REST API
 Plugin URI: http://www.restroutes.com
 Description: Extend the WP REST API by creating unlimited advanced custom routes for your site.
 Author: WP Making
-Version: 2.0.17
+Version: 2.0.18
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
