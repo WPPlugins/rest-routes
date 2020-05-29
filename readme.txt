@@ -12,6 +12,8 @@ Extend the WP REST API by creating unlimited advanced custom routes for your sit
 
 == Description ==
 
+https://youtu.be/40KitTG8c4k
+
 Have you ever thought about the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build awesome custom endpoints for your site.
 
 You can create unlimited custom routes for your site using a very friendly interface. In a very few steps and you will have your new endpoint available through WP REST API:
@@ -44,6 +46,14 @@ The free version comes along with a bunch of nice filters for letting you easily
 - Much more filters available
 - Custom fields and taxonomies connection on post creation
 - Route output fully customized (works with custom fields and taxonomies)
+
+= Pro Feature: Building a route for displaying posts with a filter =
+
+https://youtu.be/HUa-AOvh998
+
+= Pro Feature: Building a route for creating custom posts =
+
+https://youtu.be/amfbMOr-jVE
 
 == Installation ==
 
