@@ -57,6 +57,21 @@ class RestRoutes {
               <p>Manage your routes or create a fresh one.</p>
               <a class="button button-primary button-hero" href="'. admin_url( 'edit.php' ).'?post_type=rest-routes">My Routes</a>
               <a class="button button-secondary button-hero" href="'. admin_url( 'post-new.php' ).'?post_type=rest-routes">Add New Route</a>
+              
+              <div>
+              <p>Learn below how to create your first route:</p>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/40KitTG8c4k" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+              
+              <div>
+              <h1>Try Rest Routes Pro for building completely customized endpoints</h1>
+              <p><a target="_blank" href="http://www.restroutes.com">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
+              <h2>Go ahead and upgrade it now by clicking in the Upgrade button in the Rest Routes menu.</h2>
+              <p>Building a route for displaying posts with a filter:</p>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/HUa-AOvh998" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <p>Building a route for creating custom posts as well as connecting custom fields and terms:</p>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/amfbMOr-jVE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
           </div>
         ';
         echo $content;
