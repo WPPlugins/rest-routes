@@ -6,7 +6,7 @@ function route_filter_post_type( $args, $post_id ){
 
 	$post_type = unserialize( get_post_meta( $post_id, '_wprr_post_type', true ) );
 
-	if( isset($post_type) ){
+	if( $post_type ){
 		foreach ($post_type as $key => $value) {
 			$args['post_type'] = $post_type;
 		}

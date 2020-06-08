@@ -320,16 +320,23 @@ class RestRoutes {
 			 ARRAY_N
 		);
 
-		$custom_fields_arr = array();
-		foreach ($custom_fields_query as $key => $value) {
-			foreach ($value as $key2 => $value2) {
-				$custom_fields_arr[] = $value2;
-			}
-		}
-
 		$post_fields = unserialize( get_post_meta($post->ID, '_wprr_output_fields', true) );
 
-		$post_fields_arr = array_merge($post_fields_arr, $custom_fields_arr);
+        $post_fields_arr[] = 'Post author data';
+		$post_fields_arr[] = 'Post categories';
+        $post_fields_arr[] = 'Featured image';
+        $post_fields_arr[] = 'Attached images';
+        $post_fields_arr[] = 'Attached audios';
+        $post_fields_arr[] = 'Attached videos';
+
+        $custom_fields_arr = array();
+        foreach ($custom_fields_query as $key => $value) {
+            foreach ($value as $key2 => $value2) {
+                $custom_fields_arr[] = 'Custom Field: ' . $value2;
+            }
+        }
+
+        $post_fields_arr = array_merge($post_fields_arr, $custom_fields_arr);
 
 		$max_fields = 1;
 
@@ -350,12 +357,15 @@ class RestRoutes {
 
 			echo '				        <fieldset id="wprr_output_fieldset_'.$i.'">
 							            <label for="wprr_ordering_dir">
-							                <select class="wprr_output_fields" id="wprr_output_field_'.$i.'" name="wprr_output_fields[]">';
+							                <select class="wprr_output_fields" id="wprr_output_field_'.$i.'" name="wprr_output_fields[]">
+							                    <option value="default">Select a field</option>
+							                ';
 
 							                	foreach ($post_fields_arr as $key2 => $value2) {
 
-									            	if( $value == $value2){
+							                	    $real_value = '';
 
+									            	if( $value == $value2){
 									            		$selected = 'selected';
 
 									            	}else{
@@ -364,10 +374,12 @@ class RestRoutes {
 
 									            	}
 
-							                		echo '<option '.$selected.' value="'.$value2.'">'.$value2.'</option>';
+									            	$value_print = $real_value ? $real_value : $value2;
+
+							                		echo '<option '.$selected.' value="'.$value_print.'">'.$value2.'</option>';
 							                	}
 
-			echo '						    </select> <a class="wprr-remove-item button button-small" data-wprr-field="'.$i.'">Delete</a>
+			echo '</select> <a class="wprr-remove-item button button-small" data-wprr-field="'.$i.'">Delete</a>
 							            </label>
 							            <br>
 										</fieldset>';
@@ -379,7 +391,10 @@ class RestRoutes {
 
 			echo '				        <fieldset id="wprr_output_fieldset_'.$i.'">
 							            <label for="wprr_ordering_dir">
-							                <select class="wprr_output_fields" id="wprr_output_field_'.$i.'" name="wprr_output_fields[]">';
+							                <select class="wprr_output_fields" id="wprr_output_field_'.$i.'" name="wprr_output_fields[]">
+							                    <option value="default">Select a field</option>
+							                ';
+
 
 							                	foreach ($post_fields_arr as $key2 => $value2) {
 
@@ -418,21 +433,31 @@ class RestRoutes {
 		echo '</form>';
 		echo '<script>
 				jQuery( document ).ready(function() {
-
+					function toggleDefaultFieldRemoveField() {
+						if (jQuery(".wprr_output_fields").length === 1) {
+							jQuery(".wprr-remove-item").hide();
+						} else {
+							jQuery(".wprr-remove-item").show();
+						}
+                    }
+                    
+                    toggleDefaultFieldRemoveField();
+                    
 					var counter = 0;
-
+					
 				  	jQuery( ".wprr-add-item" ).click(function(event) {
 
 					   	jQuery("#wprr_output_fields").append("<fieldset><label for=\"wprr_ordering_dir\"><select class=\"wprr_output_fields\" id=\"wprr_output_field_new_"+counter+"\" name=\"wprr_output_fields[]\"></select></label></fieldset>");
-
 						jQuery("#wprr_output_field_1 option").clone().appendTo("#wprr_output_field_new_"+counter);
-
+                        jQuery("#wprr_output_field_new_"+counter).val("default")
 					   	counter = counter + 1;
+                        toggleDefaultFieldRemoveField();
 
 					});
-
+                    
 					jQuery(".wprr-remove-item").click(function(event){
 						jQuery("#wprr_output_fieldset_"+jQuery(this).data("wprr-field")).remove();
+						toggleDefaultFieldRemoveField();
 					})
 				});
 			  </script>
@@ -519,79 +544,87 @@ class RestRoutes {
 
 	}
 
-	function wprr_output( $post_id, $default_fields, $post_ids ){
+    function get_endpoint_output($post_id, $default_fields, $post_ids)
+    {
+        $output_columns_db = unserialize(get_post_meta($post_id, '_wprr_output_fields', true));
+        $output            = [];
 
-		global $wpdb;
+        foreach (explode(',', $post_ids) as $post) {
+            $post_data = get_post($post);
 
-		$output_columns_db = unserialize( get_post_meta( $post_id, '_wprr_output_fields', true ) );
+            if ( count($output_columns_db) === 1 && $output_columns_db[0] === 'default' ) {
+                $output[] = $post_data;
+                continue;
+            }
 
-		$post_fields = array();
-		$post_custom_fields = array();
+            $item = new stdClass();
 
-		foreach ($output_columns_db as $key => $value) {
-			if( (string) array_search($value, $default_fields) != '' ){
-				$post_fields[] = $value;
-			}else{
-				$post_custom_fields[] = $value;
-			}
-		}
+            foreach ($output_columns_db as $key => $value) {
+                if (in_array($value, $default_fields, true)) {
+                    $item->$value = $post_data->$value;
+                }
 
-		$post_meta_key = array();
-		$output_columns = '';
+                if ($value === 'Featured image') {
+                    $featured_image = get_the_post_thumbnail_url($post);
+                    if ($featured_image) {
+                        $item->featured_image = $featured_image;
+                    }
+                }
 
-		if( isset($post_fields) ){
-			$posts_table = $wpdb->posts . ' p';
-			$output_columns .= 'p.' . implode( ", p.", $post_fields );
+                if ($value === 'Post author data') {
+                    $item->author = (new WP_User($post_data->post_author))->data;
+                    unset($item->author->user_pass);
+                }
 
-			if ($post_custom_fields){
-				$output_columns .= ', ';
-			}
-		}
+                if ( in_array($value, ['Attached images', 'Attached audios', 'Attached videos']) ) {
+                    $item = $this->fill_media('image', 'attached_images', $post, $item);
+                    $item = $this->fill_media('audio', 'attached_audios', $post, $item);
+                    $item = $this->fill_media('video', 'attached_videos', $post, $item);
+                }
 
-		if( isset($post_custom_fields) ){
+                if ( strpos($value, 'Custom Field: ') !== false ) {
+                    $normalized_field = str_replace('Custom Field: ', '', $value);
+                    $custom_field_value = get_post_meta($post, $normalized_field, false);
 
-			foreach ($post_custom_fields as $key => $value) {
+                    if ( $custom_field_value ) {
+                        if ( ! isset( $item->custom_fields ) ) {
+                            $item->custom_fields = [];
+                        }
 
-				$output_columns .= "COALESCE( ( SELECT 
-									meta_value
-									FROM
-									".$wpdb->postmeta." pm
-									WHERE pm.post_id = p.ID
-									AND pm.meta_key = '".$value."' ), '' ) as '" . $value . "'";
+                        $item->custom_fields[$normalized_field] = $custom_field_value;
+                    }
+                }
 
-				if( $value != end( $post_custom_fields ) ){
-					$output_columns .= ', ';
-				}
-			}
-		}
+                if ( $value === 'Post categories' ) {
+                    $categories = wp_get_post_terms($post, 'category');
 
-		$output_query = $wpdb->get_results(
-			"
-			SELECT
-			".$output_columns."
-			FROM 
-			".$posts_table."
-			WHERE
-			p.ID IN (".$post_ids.")
-			"
-		);
+                    if ($categories) {
+                        $item->categories = array_map(function($category){
+                            return $category->name;
+                        }, $categories);
+                    }
+                }
+            }
 
-		if( count( $output_columns_db ) === 1 ){
+            $output[] = $item;
+        }
 
-			$output_one_column = array();
+        return $output;
+    }
 
-			foreach ( $output_query as $key => $value ) {
-				$output_one_column[] = $value;
-			}
+	private function fill_media( $type, $property_name, $post, $item ) {
+        $data = get_attached_media($type, $post);
 
-			return $output_one_column;
-			
-		}else{
+        if ( $data ) {
+            $item->$property_name = [];
 
-			return $output_query;
+            foreach($data as $attachment) {
+                $item->$property_name[] = $attachment->guid;
+            }
+        }
 
-		}
-	}
+        return $item;
+    }
 
 	function wprr_get_posts( $args, $post_id, $default_fields ){
 
@@ -604,7 +637,7 @@ class RestRoutes {
 
 		$post_ids = implode(',', $post_ids_query->posts);
 
-		return $this->wprr_output($post_id, $default_fields, $post_ids);
+		return $this->get_endpoint_output($post_id, $default_fields, $post_ids);
 	}
 
 }
