@@ -45,6 +45,11 @@ class RestRoutes {
 
 	function add_external_link_admin_submenu() {
 		global $submenu;
+
+        if ( !isset( $submenu['rest-routes-main'] ) ) {
+            return;
+        }
+
 		$permalink = admin_url( 'edit.php?post_type=rest-routes' );
         $submenu['rest-routes-main'][1][2] = $permalink;
         $submenu['rest-routes-main'][0][0] = 'Dashboard';
@@ -62,14 +67,36 @@ class RestRoutes {
               <p>Learn below how to create your first route:</p>
               <iframe width="560" height="315" src="https://www.youtube.com/embed/40KitTG8c4k" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               </div>
-              
+              <hr>
               <div>
               <h1>Try Rest Routes Pro for building completely customized endpoints</h1>
               <p><a target="_blank" href="http://www.restroutes.com">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
-              <h2>Go ahead and upgrade it now by clicking in the Upgrade button in the Rest Routes menu.</h2>
-              <p>Building a route for displaying posts with a filter:</p>
+              <p>Check below a little summary of what you will find into Rest Routes Pro:</p>
+              <ul style="list-style-type: square; margin-left: 12px">
+                <li>Redesigned interface</li>
+                <li>All HTTP methods are allowed</li>
+                <li>Build routes for posts and taxonomies creation</li>
+                <li>Multiple endpoints per route</li>
+                <li>Custom parameters</li>
+                <li>Custom post types and taxonomies ready</li>
+                <li>Powerful advanced engine for building complex custom queries</li>
+                <li>Route privacy control</li>
+                <li>Custom fields filter</li>
+                <li>Custom parameters</li>
+                <li>Custom taxonomies filter</li>
+                <li>Advanced output options</li>
+                <li>Posts creation</li>
+                <li>Custom fields creation</li>
+                <li>Custom taxonomies creation</li>
+                <li>Multiple endpoints for a route</li>
+                <li>Enable / disable endpoints</li>
+                <li>Premium Support</li>
+              </ul>
+              <h2><a href="http://restroutes.com/pricing/" target="_blank">Click here</a> and compare the Free features against the Pro features.</h2>
+              <hr>
+              <h3>Building a route for displaying posts with a filter</h3>
               <iframe width="560" height="315" src="https://www.youtube.com/embed/HUa-AOvh998" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-              <p>Building a route for creating custom posts as well as connecting custom fields and terms:</p>
+              <h3>Building a route for creating custom posts as well as connecting custom fields and terms</h3>
               <iframe width="560" height="315" src="https://www.youtube.com/embed/amfbMOr-jVE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               </div>
           </div>

@@ -28,8 +28,20 @@ The free version comes along with a bunch of nice filters for letting you easily
 * Custom post types
 * Default taxonomies
 * Default post fields: status, parent, ID, author
+* Post search
 * Ordering options
 * Limit & Offset
+
+Also, you are able to choose which fields you wish to expose through your route:
+
+* Default post fields
+* Post custom fields
+* Post categories
+* Post attached images
+* Post attached audios
+* Post attached videos
+* Post featured image
+* Post author information
 
 = Try Rest Routes PRO and craft awesome custom routes =
 
@@ -38,6 +50,7 @@ The free version comes along with a bunch of nice filters for letting you easily
 - Awesome and friendly interface for building custom routes
 - All HTTP methods are allowed
 - Build routes for posts and taxonomies creation
+- Build routes for displaying taxonomies
 - Multiple endpoints per route
 - Custom parameters
 - Custom post types and taxonomies ready
@@ -46,6 +59,14 @@ The free version comes along with a bunch of nice filters for letting you easily
 - Much more filters available
 - Custom fields and taxonomies connection on post creation
 - Route output fully customized (works with custom fields and taxonomies)
+- Custom fields creation
+- Advanced output options
+- Custom taxonomies filter
+- Custom fields filter
+- Posts creation
+- Premium Support
+
+[Click here](http://restroutes.com/pricing/) and compare the Free against the Pro version.
 
 = Pro Feature: Building a route for displaying posts with a filter =
 
@@ -68,6 +89,18 @@ https://youtu.be/amfbMOr-jVE
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 2.2.0 =
+
+- Added "Display Taxonomies" endpoint action
+- Added feature for outputting the featured image
+- Added feature for outputting post attachments
+- Added feature for choosing which term fields to output in the "Display Posts" endpoint action
+- Added feature for outputting term meta fields in the "Display Posts" endpoint action
+- Fixing bugs
+- Performance improvements
+
+- Fixing bugs
 
 = 2.0.13 =
 
