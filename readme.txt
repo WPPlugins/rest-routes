@@ -90,6 +90,10 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
+= 2.2.2 =
+
+- Fixed bug in the route duplication
+
 = 2.2.1 =
 
 - Fixed bug when adding more than 5 routes
