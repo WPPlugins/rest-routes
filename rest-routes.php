@@ -6,7 +6,7 @@ Plugin URI: http://www.restroutes.com
 Description: Extend the WP REST API by creating unlimited advanced custom routes for your site.
 Author: Rest Routes
 Author URI: http://www.restroutes.com
-Version: 2.2.0
+Version: 2.2.1
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
@@ -52,7 +52,7 @@ if ( function_exists( 'rrp_fs' ) ) {
         do_action( 'rrp_fs_loaded' );
     }
     
-    define( 'WPRR_VERSION', '2.2.0' );
+    define( 'WPRR_VERSION', '2.2.1' );
     define( 'WPRR_INC_PATH', dirname( __FILE__ ) . '/inc' );
     define( 'WPRR_PATH', dirname( __FILE__ ) );
     define( 'WPRR_FOLDER', basename( WPRR_PATH ) );

@@ -90,6 +90,11 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
+= 2.2.1 =
+
+- Fixed bug when adding more than 5 routes
+- Implemented new feature for duplicating routes
+
 = 2.2.0 =
 
 - Added "Display Taxonomies" endpoint action
