@@ -58,24 +58,26 @@ class RestRoutes {
     public function main() {
         $content = '
           <div class="wrap">
-              <h1>Welcome to Rest Routes!</h1>
+            <div style="float: left; width: 50%; background-color: white; border: 1px solid darkgray; padding: 15px; margin-right: 10px">
+            <h1>Welcome to Rest Routes!</h1>
               <p>Manage your routes or create a fresh one.</p>
-              <a class="button button-primary button-hero" href="'. admin_url( 'edit.php' ).'?post_type=rest-routes">My Routes</a>
-              <a class="button button-secondary button-hero" href="'. admin_url( 'post-new.php' ).'?post_type=rest-routes">Add New Route</a>
-              
-              <div>
+              <a class="button button-primary button-hero" href="'. admin_url( 'post-new.php' ).'?post_type=rest-routes">Add New Route</a>
+              <a class="button button-secondary button-hero" href="'. admin_url( 'edit.php' ).'?post_type=rest-routes">My Routes</a>
               <p>Learn below how to create your first route:</p>
-              <iframe width="560" height="315" src="https://www.youtube.com/embed/40KitTG8c4k" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-              </div>
-              <hr>
-              <div>
-              <h1>Try Rest Routes Pro for building completely customized endpoints</h1>
-              <p><a target="_blank" href="http://www.restroutes.com">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
+              <iframe width="100%" height="300px" src="https://www.youtube.com/embed/40KitTG8c4k" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+              <div style="float:left; width: 40%; background-color: white; border: 1px solid darkgray; padding: 15px">
+              <h1>Go Pro for getting all the premium features</h1>
+              <p><a target="_blank" href="http://www.restroutes.com/?utm_source=rest-routes-free-dashboard&utm_medium=dashboard-top&utm_campaign=go-pro">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
+              
+              <a href="'. admin_url( 'admin.php?page=rest-routes-main-pricing' ) .'" class="button button-primary button-hero" style="background-color: #f07330; border: 1px solid #f07330; box-shadow: 0 2px 0 #d16129; text-shadow: 0 2px 0 #d16129">GET REST ROUTES PRO</a>
+              
               <p>Check below a little summary of what you will find into Rest Routes Pro:</p>
-              <ul style="list-style-type: square; margin-left: 12px">
+              <ul style="list-style-type: square; margin-left: 17px">
                 <li>Redesigned interface</li>
                 <li>All HTTP methods are allowed</li>
                 <li>Build routes for posts and taxonomies creation</li>
+                <li>Build routes for displaying posts and taxonomies</li>
                 <li>Multiple endpoints per route</li>
                 <li>Custom parameters</li>
                 <li>Custom post types and taxonomies ready</li>
@@ -92,16 +94,61 @@ class RestRoutes {
                 <li>Enable / disable endpoints</li>
                 <li>Premium Support</li>
               </ul>
-              <h2><a href="http://restroutes.com/pricing/" target="_blank">Click here</a> and compare the Free features against the Pro features.</h2>
+              <p><a href="http://restroutes.com/pricing/?utm_source=rest-routes-free-dashboard&utm_medium=dashboard-bot&utm_campaign=go-pro" target="_blank">Click here</a> and compare the Free features against the Pro features.</p>
               <hr>
               <h3>Building a route for displaying posts with a filter</h3>
-              <iframe width="560" height="315" src="https://www.youtube.com/embed/HUa-AOvh998" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <iframe width="100%" height="250px" src="https://www.youtube.com/embed/HUa-AOvh998" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               <h3>Building a route for creating custom posts as well as connecting custom fields and terms</h3>
-              <iframe width="560" height="315" src="https://www.youtube.com/embed/amfbMOr-jVE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <iframe width="100%" height="250px" src="https://www.youtube.com/embed/amfbMOr-jVE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               </div>
           </div>
         ';
         echo $content;
+    }
+
+    function rest_routes_pro_metabox_html() {
+        ?>
+	    <p><a target="_blank" href="http://www.restroutes.com?utm_source=rest-routes-free-metabox&utm_medium=metabox-top&utm_campaign=go-pro">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
+
+	    <a href="<?php echo admin_url( 'admin.php?page=rest-routes-main-pricing' ) ?>" class="button button-primary button-hero" style="background-color: #f07330; border: 1px solid #f07330; box-shadow: 0 2px 0 #d16129; text-shadow: 0 2px 0 #d16129">GET REST ROUTES PRO</a>
+
+	    <p>Check below a little summary of what you will find into Rest Routes Pro:</p>
+	    <ul style="list-style-type: square; margin-left: 17px">
+		    <li>Redesigned interface</li>
+		    <li>All HTTP methods are allowed</li>
+		    <li>Build routes for posts and taxonomies creation</li>
+		    <li>Build routes for displaying posts and taxonomies</li>
+		    <li>Multiple endpoints per route</li>
+		    <li>Custom parameters</li>
+		    <li>Custom post types and taxonomies ready</li>
+		    <li>Powerful advanced engine for building complex custom queries</li>
+		    <li>Route privacy control</li>
+		    <li>Custom fields filter</li>
+		    <li>Custom parameters</li>
+		    <li>Custom taxonomies filter</li>
+		    <li>Advanced output options</li>
+		    <li>Posts creation</li>
+		    <li>Custom fields creation</li>
+		    <li>Custom taxonomies creation</li>
+		    <li>Multiple endpoints for a route</li>
+		    <li>Enable / disable endpoints</li>
+		    <li>Premium Support</li>
+	    </ul>
+	    <p><a href="http://restroutes.com/pricing/?utm_source=rest-routes-free-metabox&utm_medium=metabox-bot&utm_campaign=go-pro" target="_blank">Click here</a> and compare the Free features against the Pro features.</p>
+        <?php
+    }
+
+    function rest_routes_pro_metabox()
+    {
+        $screens = ['post', 'wporg_cpt'];
+        foreach ($screens as $screen) {
+            add_meta_box(
+                'wporg_box_id',           // Unique ID
+                'Custom Meta Box Title',  // Box title
+                array( $this, 'rest_routes_pro_metabox_html' ),  // Content callback, must be of type callable
+                $screen                   // Post type
+            );
+        }
     }
 
 	function wprr_admin_menu() {
@@ -179,6 +226,14 @@ class RestRoutes {
 				array( $this, 'wprr_route_details_callback' ),
 				$screen
 			);
+
+        add_meta_box(
+            'wprr_pro',
+            __( 'Rest Routes Pro', REST_ROUTES_TEXTDOMAIN ),
+            array( $this, 'rest_routes_pro_metabox_html' ),
+            $screen,
+		        'side'
+        );
 		}
 	}
 

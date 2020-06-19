@@ -64,6 +64,7 @@ Also, you are able to choose which fields you wish to expose through your route:
 - Custom taxonomies filter
 - Custom fields filter
 - Posts creation
+- Custom routes duplication
 - Premium Support
 
 [Click here](http://restroutes.com/pricing/) and compare the Free against the Pro version.
@@ -89,6 +90,10 @@ https://youtu.be/amfbMOr-jVE
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 2.2.3 =
+
+- Fixed bugs
 
 = 2.2.2 =
 
