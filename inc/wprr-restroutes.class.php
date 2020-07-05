@@ -68,7 +68,7 @@ class RestRoutes {
             </div>
               <div style="float:left; width: 40%; background-color: white; border: 1px solid darkgray; padding: 15px">
               <h1>Go Pro for getting all the premium features</h1>
-              <p><a target="_blank" href="http://www.restroutes.com/?utm_source=rest-routes-free-dashboard&utm_medium=dashboard-top&utm_campaign=go-pro">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
+              <p><a target="_blank" href="https://www.restroutes.com/?utm_source=rest-routes-free-dashboard&utm_medium=dashboard-top&utm_campaign=go-pro">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
               
               <a href="'. admin_url( 'admin.php?page=rest-routes-main-pricing' ) .'" class="button button-primary button-hero" style="background-color: #f07330; border: 1px solid #f07330; box-shadow: 0 2px 0 #d16129; text-shadow: 0 2px 0 #d16129">GET REST ROUTES PRO</a>
               
@@ -76,6 +76,7 @@ class RestRoutes {
               <ul style="list-style-type: square; margin-left: 17px">
                 <li>Redesigned interface</li>
                 <li>All HTTP methods are allowed</li>
+                <li>Build routes for custom database tables</li>
                 <li>Build routes for posts and taxonomies creation</li>
                 <li>Build routes for displaying posts and taxonomies</li>
                 <li>Multiple endpoints per route</li>
@@ -108,7 +109,7 @@ class RestRoutes {
 
     function rest_routes_pro_metabox_html() {
         ?>
-	    <p><a target="_blank" href="http://www.restroutes.com?utm_source=rest-routes-free-metabox&utm_medium=metabox-top&utm_campaign=go-pro">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
+	    <p><a target="_blank" href="https://www.restroutes.com?utm_source=rest-routes-free-metabox&utm_medium=metabox-top&utm_campaign=go-pro">Rest Routes Pro</a> comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes.</p>
 
 	    <a href="<?php echo admin_url( 'admin.php?page=rest-routes-main-pricing' ) ?>" class="button button-primary button-hero" style="background-color: #f07330; border: 1px solid #f07330; box-shadow: 0 2px 0 #d16129; text-shadow: 0 2px 0 #d16129">GET REST ROUTES PRO</a>
 
@@ -116,6 +117,7 @@ class RestRoutes {
 	    <ul style="list-style-type: square; margin-left: 17px">
 		    <li>Redesigned interface</li>
 		    <li>All HTTP methods are allowed</li>
+		    <li>Build routes for custom database tables</li>
 		    <li>Build routes for posts and taxonomies creation</li>
 		    <li>Build routes for displaying posts and taxonomies</li>
 		    <li>Multiple endpoints per route</li>
@@ -154,7 +156,7 @@ class RestRoutes {
 	function wprr_admin_menu() {
 
 		add_menu_page('Rest Routes', 'Rest Routes', 'manage_options', 'rest-routes-main', array( $this, 'main' ),  'dashicons-share');
-        add_submenu_page( 'rest-routes-main', 'Rest Routes Pro: Routes', 'Routes',
+		add_submenu_page( 'rest-routes-main', 'Rest Routes Pro: Routes', 'Routes',
             'manage_options', 'my-routes', 'my-routes-callback' );
 
 	}

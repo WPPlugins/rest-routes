@@ -1,4 +1,4 @@
-=== Plugin Name ===
+=== Rest Routes – Custom Endpoints for WP REST API ===
 Contributors: wp-making, freemius
 Donate link: 
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
@@ -49,6 +49,7 @@ Also, you are able to choose which fields you wish to expose through your route:
 
 - Awesome and friendly interface for building custom routes
 - All HTTP methods are allowed
+- Build routes for custom database tables
 - Build routes for posts and taxonomies creation
 - Build routes for displaying taxonomies
 - Multiple endpoints per route
@@ -90,6 +91,12 @@ https://youtu.be/amfbMOr-jVE
 4. The JSON output of your custom endpoint
 
 == Changelog ==
+
+= 3.0.0 =
+
+- Added the possibility of creating custom endpoints for custom tables
+- Fixed some bugs
+- Performance improvements
 
 = 2.2.3 =
 
