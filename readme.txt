@@ -76,14 +76,10 @@ https://youtu.be/amfbMOr-jVE
 
 == Screenshots ==
 
-1. Route for displaying data from custom tables
-2. Adding filters for custom tables
-3. Working with custom tables
-4. Customizing the output of the route for displaying posts
-5. Adding filters for posts route
-6. Basic route settings
-7. List of available methods
-8. List of possible Endpoint Types
+1. Customizing the output of the endpoint
+2. Adding filters to the route
+3. All the available HTTP methods (Pro)
+4. All the available Endpoint Types (Pro)
 
 == Changelog ==
 
