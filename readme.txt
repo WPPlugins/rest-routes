@@ -12,7 +12,7 @@ Extend the WP REST API by creating unlimited advanced custom routes for your sit
 
 == Description ==
 
-https://youtu.be/40KitTG8c4k
+https://youtu.be/HUa-AOvh998
 
 Have you ever thought about the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build awesome custom endpoints for your site.
 
