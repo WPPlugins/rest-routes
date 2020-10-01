@@ -1,9 +1,9 @@
 === Rest Routes – Custom Endpoints for WP REST API ===
 Contributors: wp-making, freemius
-Donate link: 
+Donate link:
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
-Tested up to: 5.4.1
+Tested up to: 5.5.1
 Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -23,35 +23,25 @@ You can create unlimited custom routes for your site using a very friendly inter
 * Define which fields you will want to expose through the route. You can expose both default and custom fields
 * Enjoy the WP REST API custom endpoint you just built without writing a single line of code
 
-The free version comes along with a bunch of nice filters for letting you easily customize your route:
+The free version comes with basic features, such as:
 
-* Custom post types
-* Default taxonomies
-* Default post fields: status, parent, ID, author
-* Post search
-* Ordering options
-* Limit & Offset
+* Show custom posts
+* Show default fields, attached custom fields and taxonomies
+* Filter by default post fields
+* Define limit and offset for your results
+* Define custom order for your results
 
-Also, you are able to choose which fields you wish to expose through your route:
-
-* Default post fields
-* Post custom fields
-* Post categories
-* Post attached images
-* Post attached audios
-* Post attached videos
-* Post featured image
-* Post author information
-
-= Try Rest Routes PRO and craft awesome custom routes =
+= Upgrade to Rest Routes Pro for unlocking all the power! =
 
 [Rest Routes Pro](http://restroutes.com/) comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes:
 
 - Awesome and friendly interface for building custom routes
 - All HTTP methods are allowed
-- Build routes for custom database tables
-- Build routes for posts and taxonomies creation
-- Build routes for displaying taxonomies
+- Build routes for custom tables
+- Build routes for posts
+- Build routes for taxonomies
+- Build routes for users
+- Build routes for editing posts as well as connected custom fields and taxonomies
 - Multiple endpoints per route
 - Custom parameters
 - Custom post types and taxonomies ready
@@ -59,13 +49,14 @@ Also, you are able to choose which fields you wish to expose through your route:
 - Privacy control
 - Much more filters available
 - Custom fields and taxonomies connection on post creation
-- Route output fully customized (works with custom fields and taxonomies)
 - Custom fields creation
-- Advanced output options
 - Custom taxonomies filter
 - Custom fields filter
 - Posts creation
 - Custom routes duplication
+- Dynamic data available (current date, current user, etc)
+- Compatible with ACF and ACF Pro (single and repeating fields)
+- Compatible with Toolset Types (single and repeating fields)
 - Premium Support
 
 [Click here](http://restroutes.com/pricing/) and compare the Free against the Pro version.
@@ -85,12 +76,45 @@ https://youtu.be/amfbMOr-jVE
 
 == Screenshots ==
 
-1. List of custom endpoints
-2. Choosing filters to a custom endpoint
-3. Defining the output of the custom endpoint
-4. The JSON output of your custom endpoint
+1. Route for displaying data from custom tables
+2. Adding filters for custom tables
+3. Working with custom tables
+4. Customizing the output of the route for displaying posts
+5. Adding filters for posts route
+6. Basic route settings
+7. List of available methods
+8. List of possible Endpoint Types
 
 == Changelog ==
+
+= 4.1.0 =
+
+- FREE: Implemented the PRO interface with PRO features locked
+
+= 4.0.0 =
+
+- PRO: Introduced permalink as an output field for posts
+- PRO: Introduced endpoint action for inserting items on custom database tables
+- PRO: Introduced endpoint action for editing items on custom database tables
+- PRO: Introduced endpoint action for deleting items on custom datbase tables
+- PRO: Introduced endpoint action for deleting items on custom datbase tables
+- PRO: Introduced endpoint action for creating users
+- PRO: Introduced endpoint action for editing users
+- PRO: Introduced endpoint action for updating users
+- PRO: Several UI changes for improving the user experience
+- PRO: Security fixes
+- PRO: Fixed issue with terms filter
+- PRO: Fixed the permission of some internal routes
+- PRO: Added option to choose whether you want to append terms when creating a post or not
+
+= 3.4.0 =
+
+- PRO: Added compatibility with ACF and ACF Pro (single and repeating fields)
+- Fixed bug when rendering posts from multiple post types
+
+= 3.1.0 =
+
+- Fixed a bug when editing custom endpoints for custom tables
 
 = 3.0.0 =
 
