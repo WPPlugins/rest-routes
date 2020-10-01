@@ -6,7 +6,7 @@ Plugin URI: https://www.restroutes.com
 Description: Extend the WP REST API by creating unlimited advanced custom routes for your site.
 Author: Rest Routes
 Author URI: https://www.restroutes.com
-Version: 4.2.0
+Version: 4.3.0
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
