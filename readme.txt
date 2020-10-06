@@ -83,6 +83,10 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
+= 4.6.0 =
+
+- Free: Fixed issue which was avoiding the creation of new endpoints
+
 = 4.1.0 =
 
 - FREE: Implemented the PRO interface with PRO features locked

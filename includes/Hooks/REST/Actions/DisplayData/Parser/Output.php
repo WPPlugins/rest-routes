@@ -95,7 +95,7 @@ class Output
         array $outputField,
         $post_id
     ) {
-        if ($outputField['name'] !== 'custom-field') {
+        if ( ! in_array( $outputField['name'], [ 'custom-field', 'custom-field-toolset' ] ) ) {
             return $response;
         }
 
@@ -104,7 +104,7 @@ class Output
             $outputField['fields'][0]['value']
         );
 
-        $customFieldVal = apply_filters('rest_routes_output_custom_field', $customFieldVal, $outputField['fields'][0]['value'], $post_id);
+        $customFieldVal = apply_filters('rest_routes_output_custom_field', $customFieldVal, $outputField, $post_id);
 
         if ($customFieldVal) {
             $response[$outputField['fields'][0]['value']] = $customFieldVal;
