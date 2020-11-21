@@ -21,11 +21,7 @@ class FieldValueParser
             self::processCurrentDate($type, $value);
         }
 
-        if (is_array($value)) {
-            $value = array_map(function ($item) {
-                return esc_sql(sanitize_text_field($item));
-            }, $value);
-        } else {
+        if (!is_array($value)) {
             $value = esc_sql(sanitize_text_field($value));
         }
 

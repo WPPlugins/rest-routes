@@ -83,6 +83,15 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
+= 4.8.0 =
+
+- PRO|FREE: Updated the Freemius library
+
+= 4.7.0 =
+
+- PRO: Fixed issue of tabs no being displayed
+- PRO: Fixed issue of user meta fields not being properly displayed in the routes
+
 = 4.6.0 =
 
 - Free: Fixed issue which was avoiding the creation of new endpoints
