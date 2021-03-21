@@ -2,6 +2,8 @@
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+use RestRoutes\Helpers\FieldValueParser;
+
 class Output
 {
 
@@ -107,7 +109,7 @@ class Output
         $customFieldVal = apply_filters('rest_routes_output_custom_field', $customFieldVal, $outputField, $post_id);
 
         if ($customFieldVal) {
-            $response[$outputField['fields'][0]['value']] = $customFieldVal;
+            $response[FieldValueParser::getFieldValue($outputField['fields'], 'customFieldName')] = $customFieldVal;
         }
 
         return $response;
@@ -124,7 +126,7 @@ class Output
 
         $terms = wp_get_post_terms(
             $post_id,
-            $outputField['fields'][0]['value']
+            FieldValueParser::getFieldValue($outputField['fields'], 'taxonomy')
         );
 
         if (! $terms) {
@@ -135,11 +137,11 @@ class Output
             $termsOutput = [];
             $this->buildTermFields(
                 $termsOutput,
-                $outputField['fields'][1]['value'],
+                FieldValueParser::getFieldValue($outputField['fields'], 'field-type'),
                 $term
             );
             $this->buildTermCustomFields($outputField, $term);
-            $response[$outputField['fields'][0]['value']][] = $termsOutput;
+            $response[FieldValueParser::getFieldValue($outputField['fields'], 'taxonomy')][] = $termsOutput;
         }
 
         return $response;
@@ -147,10 +149,7 @@ class Output
 
     private function buildTermCustomFields(array &$outputField, \WP_Term $term)
     {
-        if (
-            ! isset($outputField['fields'][2]['value'])
-            || ! $outputField['fields'][2]['value']
-        ) {
+        if (! FieldValueParser::getFieldValue($outputField['fields'], 'termFields')) {
             return;
         }
 
@@ -159,7 +158,7 @@ class Output
             str_replace(
                 ' ',
                 '',
-                $outputField['fields'][2]['value']
+                FieldValueParser::getFieldValue($outputField['fields'], 'termFields')
             )
         );
         foreach ($termFields as $termField) {

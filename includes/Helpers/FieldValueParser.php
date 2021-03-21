@@ -2,27 +2,46 @@
 
 namespace RestRoutes\Helpers;
 
-use RestRoutes\Hooks\REST\Actions\IRouteCallback;
-
 class FieldValueParser
 {
+
+    public static function getFieldValue(array $fields, string $id) {
+        $field = current(array_filter($fields, static function($f) use ($id) {
+            return $f['id'] === $id;
+        }));
+
+        return $field['value'] ?? '';
+    }
 
     public static function getValue(\WP_REST_Request $request, $field)
     {
         $value = self::getValueFromParameter($request, $field['fields']);
 
         if (self::isFixedValue($field['fields'])) {
-            $value = $field['fields'][ IRouteCallback::FIXED_VALUE ]['value'];
+            $fixed = current(array_filter($field['fields'], static function($f) {
+                return $f['id'] === 'value';
+            }));
+
+            $value = $fixed['value'];
         }
 
         if (self::isDynamicValue($field['fields'])) {
-            $type = $field['fields'][3]['value'];
+            $type = FieldValueParser::getFieldValue($field['fields'], 'dynamicValues');
+
+            if (!$type) {
+                $type = $field['fields'][3]['value'] ?? '';
+            }
+
             self::processCurrentUser($type, $value);
             self::processCurrentDate($type, $value);
         }
 
         if (!is_array($value)) {
             $value = esc_sql(sanitize_text_field($value));
+        }
+
+        if (!$value && $field['fields'][0]['value'] === 'body') {
+            $value = $request->get_body();
         }
 
         return $value;
@@ -36,29 +55,22 @@ class FieldValueParser
 
         $dateField = str_replace('current_date_', '', $type);
 
-        if ('year' === $dateField) {
-            $value = date('Y');
-        }
-
-        if ('month' === $dateField) {
-            $value = date('m');
-        }
-
-        if ('day' === $dateField) {
-            $value = date('d');
-        }
-
         if ('date' === $dateField) {
             $value = date('Y-m-d');
+            return;
         }
 
         if ('date_time' === $dateField) {
             $value = date('Y-m-d h:i:s');
+            return;
         }
 
         if ('timestamp' === $dateField) {
             $value = strtotime(date('Y-m-d h:i:s'));
+            return;
         }
+
+        $value = date(substr($type, -1));
     }
 
     private static function processCurrentUser($type, &$value)
@@ -87,16 +99,28 @@ class FieldValueParser
 
     private static function isFixedValue($fields)
     {
-        return 'fixedValue' === $fields[ IRouteCallback::SOURCE_TYPE ]['value'];
+        $fixed = current(array_filter($fields, static function($f) {
+           return $f['id'] === 'source';
+        }));
+
+        return 'fixedValue' === $fixed['value'];
     }
 
     private static function isDynamicValue($fields)
     {
-        return 'dynamic' === $fields[ IRouteCallback::SOURCE_TYPE ]['value'];
+        $dynamic = current(array_filter($fields, static function($f) {
+            return $f['id'] === 'source';
+        }));
+
+        return 'dynamic' === $dynamic['value'];
     }
 
     private static function getValueFromParameter(\WP_REST_Request $request, $fields)
     {
-        return $request->get_param($fields[ IRouteCallback::PARAMETER_VALUE ]['value']);
+        $parameter = current(array_filter($fields, static function($f) {
+            return $f['id'] === 'parameters';
+        }));
+
+        return $request->get_param($parameter['value']);
     }
 }

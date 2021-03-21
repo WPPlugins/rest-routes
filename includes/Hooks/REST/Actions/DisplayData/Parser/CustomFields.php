@@ -3,6 +3,7 @@
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
 use RestRoutes\Helpers\DynamicSourcesParser;
+use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\DisplayData\MetaGroupRelation;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
 use RestRoutes\Hooks\REST\Actions\IRouteCallback;
@@ -23,44 +24,55 @@ class CustomFields implements ICallbackParser
         $no_group = [];
 
         foreach ($endpoint['customFields'] as $field) {
-            $value = $request_data->get_param(
-                $field['fields'][IRouteCallback::CUSTOM_FIELD_PARAMETER_KEY]['value']
-            );
 
-            if (
-                $field['fields'][IRouteCallback::SOURCE_TYPE]['value']
-                === 'fixedValue'
-            ) {
-                $value = $field['fields'][IRouteCallback::FIXED_VALUE]['value'];
+            $value  = $request_data->get_param(FieldValueParser::getFieldValue($field['fields'], 'parameters'));
+            $source = FieldValueParser::getFieldValue($field['fields'], 'source');
+
+            if ($source === 'fixedValue') {
+                $value = FieldValueParser::getFieldValue($field['fields'], 'value');
             }
 
-            if (false !== strpos($field['fields'][1]['value'], '%%')) {
-                $value = (new DynamicSourcesParser())->parse($field['fields'][1]['value'], $field['fields'][5]['value']);
+            if($source === 'dynamic') {
+                $value = FieldValueParser::getValue($request_data, $field);
+            }
+
+            if (false !== strpos(FieldValueParser::getFieldValue($field['fields'], 'value'), '%%')) {
+
+                $value = (new DynamicSourcesParser())->parse(
+                    FieldValueParser::getFieldValue($field['fields'], 'value'),
+                    FieldValueParser::getFieldValue($field['fields'], 'type')
+                );
+
             }
 
             if (! $value) {
                 continue;
             }
 
-            if ($field['fields'][IRouteCallback::CUSTOM_FIELD_GROUP_KEY]['value']) {
-                if (! isset($groups[$field['fields'][IRouteCallback::CUSTOM_FIELD_GROUP_KEY]['value']]['relation'])) {
-                    $groups[$field['fields'][IRouteCallback::CUSTOM_FIELD_GROUP_KEY]['value']]['relation']
+            $cfGroup = FieldValueParser::getFieldValue($field['fields'], 'queryGroup');
+            $key     = FieldValueParser::getFieldValue($field['fields'], 'customFieldName');
+            $compare = FieldValueParser::getFieldValue($field['fields'], 'compare');
+
+            if ($cfGroup) {
+                if (! isset($groups[$cfGroup]['relation'])) {
+                    $groups[$cfGroup]['relation']
                         = (new MetaGroupRelation())->get(
                             $endpoint['queryGroups'],
-                            $field['fields'][6]['value']
+                            $cfGroup
                         );
                 }
-                $groups[$field['fields'][IRouteCallback::CUSTOM_FIELD_GROUP_KEY]['value']][]
+
+                $groups[$cfGroup][]
                     = array(
-                    'key'     => $field['fields'][IRouteCallback::CUSTOM_FIELD_KEY]['value'],
+                    'key'     => $key,
                     'value'   => $value,
-                    'compare' => $field['fields'][IRouteCallback::CUSTOM_FIELD_COMPARE_KEY]['value'],
+                    'compare' => $compare,
                     );
             } else {
                 $no_group[] = array(
-                    'key'     => $field['fields'][IRouteCallback::CUSTOM_FIELD_KEY]['value'],
+                    'key'     => $key,
                     'value'   => $value,
-                    'compare' => $field['fields'][IRouteCallback::CUSTOM_FIELD_COMPARE_KEY]['value'],
+                    'compare' => $compare,
                 );
             }
         }

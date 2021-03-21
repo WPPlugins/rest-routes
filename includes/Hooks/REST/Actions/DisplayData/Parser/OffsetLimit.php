@@ -2,8 +2,8 @@
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
-use RestRoutes\Hooks\REST\Actions\IRouteCallback;
 
 class OffsetLimit implements ICallbackParser
 {
@@ -46,20 +46,20 @@ class OffsetLimit implements ICallbackParser
         $fields,
         $field
     ) {
-        if ($fields[0]['fields'][0]['value'] === '') {
+        if (FieldValueParser::getFieldValue($fields[0]['fields'], 'source') === '') {
             if ($field === 'posts_per_page') {
                 $args['posts_per_page'] = -1;
             }
             return $args;
         }
 
-        $value = $data->get_param($fields[0]['fields'][2]['value']);
+        $value = $data->get_param(FieldValueParser::getFieldValue($fields[0]['fields'], 'parameters'));
 
         if (
-            $fields[0]['fields'][IRouteCallback::SOURCE_TYPE]['value']
+            FieldValueParser::getFieldValue($fields[0]['fields'], 'source')
             === 'fixedValue'
         ) {
-            $value = $fields[0]['fields'][IRouteCallback::FIXED_VALUE]['value'];
+            $value = FieldValueParser::getFieldValue($fields[0]['fields'], 'value');
         }
 
         if ($field === 'posts_per_page') {

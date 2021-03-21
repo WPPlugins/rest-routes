@@ -30,6 +30,10 @@ class RouteFactory
 
         $settings = get_post_meta($routePost->ID, CustomRoutes::ROUTE_SETTINGS, true);
 
+        if (!is_array($settings) || !$settings) {
+            return null;
+        }
+
         $routeObj->setEndpoints($this->getEndpoints($settings));
         $routeObj->setNamespace($settings['namespace']);
         $routeObj->setRestBase($settings['routeName']);

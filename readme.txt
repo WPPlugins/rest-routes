@@ -3,7 +3,7 @@ Contributors: wp-making, freemius
 Donate link:
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
-Tested up to: 5.5.1
+Tested up to: 5.7
 Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -82,6 +82,24 @@ https://youtu.be/amfbMOr-jVE
 4. All the available Endpoint Types (Pro)
 
 == Changelog ==
+
+= 4.12.0 =
+
+- FREE: Fixed bug when creating new custom endpoints
+- FREE: Improved performance
+
+= 4.11.0 =
+
+- PRO: Fixed issue in custom tables display route when trying to use Current User ID dynamic filter
+- PRO: Implemented a new source, request body, for custom table endpoints
+
+= 4.10.0 =
+
+- PRO: Added a few checks to avoid fatal error with malformed strings
+
+= 4.9.0 =
+
+- PRO: Fixed issue with custom table filter not allowing OR filters
 
 = 4.8.0 =
 

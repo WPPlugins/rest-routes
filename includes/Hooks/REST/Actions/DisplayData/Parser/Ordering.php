@@ -2,6 +2,7 @@
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
 use RestRoutes\Hooks\REST\Actions\IRouteCallback;
 
@@ -40,17 +41,17 @@ class Ordering implements ICallbackParser
         $fields,
         $field
     ) {
-        if ($fields[0]['fields'][0]['value'] === '') {
+        if (FieldValueParser::getFieldValue($fields[0]['fields'], 'source') === '') {
             return $args;
         }
 
-        $value = $data->get_param($fields[0]['fields'][2]['value']);
+        $value = FieldValueParser::getFieldValue($fields[0]['fields'], 'parameters');
 
         if (
-            $fields[0]['fields'][IRouteCallback::SOURCE_TYPE]['value']
+            FieldValueParser::getFieldValue($fields[0]['fields'], 'source')
             === 'fixedValue'
         ) {
-            $value = $fields[0]['fields'][IRouteCallback::FIXED_VALUE]['value'];
+            $value = FieldValueParser::getFieldValue($fields[0]['fields'], 'value');
         }
 
         if (! $value) {
@@ -58,7 +59,7 @@ class Ordering implements ICallbackParser
         }
 
         if ($value === 'custom_field') {
-            $args['meta_key'] = $fields[0]['fields'][3]['value'];
+            $args['meta_key'] = FieldValueParser::getFieldValue($fields[0]['fields'], 'customFieldOrderBy');
             $args['orderby'] = 'meta_value';
         } else {
             $args[$field] = $value;

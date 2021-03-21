@@ -23,6 +23,12 @@ class RoutesCollection
         $routes = [];
 
         foreach ($routes_posts as $route_post) {
+            $route = $this->routeFactory->create(null, $route_post);
+
+            if (!$route) {
+                continue;
+            }
+
             $routes[] = $this->routeFactory->create(null, $route_post);
         }
 

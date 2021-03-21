@@ -1,12 +1,12 @@
 <?php
 
 /*
-Plugin Name: Rest Routes – Custom Endpoints for WP REST API
+Plugin Name: Rest Routes
 Plugin URI: https://www.restroutes.com
 Description: Extend the WP REST API by creating unlimited advanced custom routes for your site.
-Author: Rest Routes
+Author: Rest Routes – Custom Endpoints for WP REST API
 Author URI: https://www.restroutes.com
-Version: 4.8.0
+Version: 4.12.0
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
