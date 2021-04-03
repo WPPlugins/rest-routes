@@ -83,7 +83,7 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
-= 4.21.0 =
+= 4.23.0 =
 
 - FREE/PRO: Fixed problem with malformed strings in endpoint
 - FREE/PRO: Fixed problem with fixed filter values
