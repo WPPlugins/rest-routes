@@ -83,6 +83,16 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
+= 4.14.0 =
+
+- FREE/PRO: Fixed problem with malformed strings in endpoint
+- FREE/PRO: Fixed problem with fixed filter values
+- FREE/PRO: Fixed problem with the URL of fresh custom endpoints when saving
+- FREE/PRO: Fixed bug in the enqueuing of Rest Routes scripts
+- FREE/PRO: Fixed bug in the Save button on RTL
+- PRO: Added filter for changing the custom table database
+- PRO: Added parent fields as output options
+
 = 4.12.0 =
 
 - FREE: Fixed bug when creating new custom endpoints

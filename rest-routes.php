@@ -1,12 +1,12 @@
 <?php
 
 /*
-Plugin Name: Rest Routes
+Plugin Name: Rest Routes – Custom Endpoints for WP REST API
 Plugin URI: https://www.restroutes.com
 Description: Extend the WP REST API by creating unlimited advanced custom routes for your site.
-Author: Rest Routes – Custom Endpoints for WP REST API
+Author: Rest Routes
 Author URI: https://www.restroutes.com
-Version: 4.12.0
+Version: 4.14.0
 */
 if ( !defined( 'ABSPATH' ) ) {
     exit;
@@ -15,13 +15,13 @@ if ( !defined( 'ABSPATH' ) ) {
 if ( function_exists( 'rrp_fs' ) ) {
     rrp_fs()->set_basename( false, __FILE__ );
 } else {
-    
+
     if ( !function_exists( 'rrp_fs' ) ) {
         // Create a helper function for easy SDK access.
         function rrp_fs()
         {
             global  $rrp_fs ;
-            
+
             if ( !isset( $rrp_fs ) ) {
                 // Include Freemius SDK.
                 require_once dirname( __FILE__ ) . '/freemius/start.php';
@@ -42,16 +42,16 @@ if ( function_exists( 'rrp_fs' ) ) {
                     'is_live'        => true,
                 ) );
             }
-            
+
             return $rrp_fs;
         }
-        
+
         // Init Freemius.
         rrp_fs();
         // Signal that SDK was initiated.
         do_action( 'rrp_fs_loaded' );
     }
-    
+
     $rest_routes_url = untrailingslashit( plugin_dir_url( __FILE__ ) );
     define( 'REST_ROUTES_PLUGIN_PATH', __DIR__ );
     define( 'REST_ROUTES_PLUGIN_URL', $rest_routes_url );
