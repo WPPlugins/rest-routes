@@ -37,7 +37,9 @@ class Scripts implements  IHook
         
         if ( 'edit-rest-route' === $_GET['page'] ) {
             wp_localize_script( 'custom-route', 'routeSettings', get_post_meta( $_GET['id'], CustomRoutes::ROUTE_SETTINGS ) );
-            wp_localize_script( 'custom-route', 'routeId', $_GET['id'] );
+            wp_localize_script( 'custom-route', 'routeId', [
+                'id' => $_GET['id'],
+            ] );
         }
     
     }

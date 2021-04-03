@@ -10,6 +10,7 @@ return array(
     'RestRoutes\\Capabilities\\CapList' => $baseDir . '/includes/Capabilities/CapList.php',
     'RestRoutes\\Compatibility\\ACF' => $baseDir . '/includes/Compatibility/ACF.php',
     'RestRoutes\\Compatibility\\ToolsetTypes' => $baseDir . '/includes/Compatibility/ToolsetTypes.php',
+    'RestRoutes\\CustomTable\\DbConnection' => $baseDir . '/includes/CustomTable/DbConnection.php',
     'RestRoutes\\Helpers\\ColumnParser' => $baseDir . '/includes/Helpers/ColumnParser.php',
     'RestRoutes\\Helpers\\DynamicSourcesParser' => $baseDir . '/includes/Helpers/DynamicSourcesParser.php',
     'RestRoutes\\Helpers\\EndpointFinder' => $baseDir . '/includes/Helpers/EndpointFinder.php',

@@ -2,6 +2,8 @@
 
 namespace RestRoutes\Repository;
 
+use RestRoutes\CustomTable\DbConnection;
+
 class CustomTable
 {
 
@@ -14,6 +16,8 @@ class CustomTable
 
     public function getAllTablesWithColumns()
     {
+        $this->wpdb = (new DbConnection($this->wpdb))->create();
+
         $res = [];
         foreach ($this->getAllTables() as $table) {
             $res[$table] = $this->getColumnsFromTable($table);

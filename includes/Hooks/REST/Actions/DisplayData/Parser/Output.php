@@ -25,14 +25,34 @@ class Output
     private function buildOutputFields(array $output, \WP_Post $post)
     {
         $response = [];
+        $original_post = $post;
+
         foreach ($output as $outputField) {
-            $this->buildPostFormat($response, $outputField, $post);
-            $this->buildPostFields($response, $outputField, $post);
-            $this->buildCustomFields($response, $outputField, $post->ID);
-            $this->buildTaxonomies($response, $outputField, $post->ID);
-            $this->buildFeaturedImage($response, $outputField, $post->ID);
-            $this->buildAttachments($response, $outputField, $post->ID);
-            $this->buildPostPermalink($response, $outputField, $post);
+
+            $prefix = '';
+
+            if (isset($outputField['name']) && strpos($outputField['name'], 'parent') === 0) {
+                $prefix = apply_filters('rest_routes_output_parent_field_prefix', 'parent_', $outputField, $post);
+                $post_parent = get_post($post->post_parent);
+
+                if (!$post_parent) {
+                    continue;
+                }
+
+                $post = $post_parent;
+
+                $outputField['name'] = str_replace('parent_', '', $outputField['name']);
+            }
+
+            $this->buildPostFormat($response, $outputField, $post, $prefix);
+            $this->buildPostFields($response, $outputField, $post, $prefix);
+            $this->buildCustomFields($response, $outputField, $post->ID, $prefix);
+            $this->buildTaxonomies($response, $outputField, $post->ID, $prefix);
+            $this->buildFeaturedImage($response, $outputField, $post->ID, $prefix);
+            $this->buildAttachments($response, $outputField, $post->ID, $prefix);
+            $this->buildPostPermalink($response, $outputField, $post, $prefix);
+
+            $post = $original_post;
         }
 
         return $response;
@@ -41,13 +61,14 @@ class Output
     private function buildPostFields(
         array &$response,
         array $outputField,
-        \WP_Post $post
+        \WP_Post $post,
+        string $prefix
     ) {
         if (! isset($post->{$outputField['name']})) {
             return $response;
         }
 
-        $response[$outputField['name']] = $post->{$outputField['name']};
+        $response[$prefix . $outputField['name']] = $post->{$outputField['name']};
 
         return $response;
     }
@@ -55,7 +76,8 @@ class Output
     private function buildPostFormat(
         array &$response,
         array $outputField,
-        \WP_Post $post
+        \WP_Post $post,
+        string $prefix
     ) {
         if ($outputField['name'] !== 'post_format') {
             return $response;
@@ -67,7 +89,7 @@ class Output
             return $response;
         }
 
-        $response[$outputField['name']] = $post_format;
+        $response[$prefix . $outputField['name']] = $post_format;
 
         return $response;
     }
@@ -75,7 +97,8 @@ class Output
     private function buildPostPermalink(
         array &$response,
         array $outputField,
-        \WP_Post $post
+        \WP_Post $post,
+        string $prefix
     ) {
         if ($outputField['name'] !== 'permalink') {
             return $response;
@@ -87,7 +110,7 @@ class Output
             return $response;
         }
 
-        $response[$outputField['name']] = $permalink;
+        $response[$prefix . $outputField['name']] = $permalink;
 
         return $response;
     }
@@ -95,7 +118,8 @@ class Output
     private function buildCustomFields(
         array &$response,
         array $outputField,
-        $post_id
+        $post_id,
+        string $prefix
     ) {
         if ( ! in_array( $outputField['name'], [ 'custom-field', 'custom-field-toolset' ] ) ) {
             return $response;
@@ -109,7 +133,7 @@ class Output
         $customFieldVal = apply_filters('rest_routes_output_custom_field', $customFieldVal, $outputField, $post_id);
 
         if ($customFieldVal) {
-            $response[FieldValueParser::getFieldValue($outputField['fields'], 'customFieldName')] = $customFieldVal;
+            $response[$prefix . FieldValueParser::getFieldValue($outputField['fields'], 'customFieldName')] = $customFieldVal;
         }
 
         return $response;
@@ -118,7 +142,8 @@ class Output
     private function buildTaxonomies(
         array &$response,
         array $outputField,
-        $post_id
+        $post_id,
+        string $prefix
     ) {
         if ($outputField['name'] !== 'taxonomy') {
             return $response;
@@ -141,7 +166,7 @@ class Output
                 $term
             );
             $this->buildTermCustomFields($outputField, $term);
-            $response[FieldValueParser::getFieldValue($outputField['fields'], 'taxonomy')][] = $termsOutput;
+            $response[$prefix . FieldValueParser::getFieldValue($outputField['fields'], 'taxonomy')][] = $termsOutput;
         }
 
         return $response;
@@ -183,13 +208,14 @@ class Output
     private function buildFeaturedImage(
         array &$response,
         array $outputField,
-        $post_id
+        $post_id,
+        string $prefix
     ) {
         if ($outputField['name'] !== 'featured_image') {
             return $response;
         }
 
-        $response['featured_image'] = get_the_post_thumbnail_url($post_id);
+        $response[$prefix . 'featured_image'] = get_the_post_thumbnail_url($post_id);
 
         return $response;
     }
@@ -197,7 +223,8 @@ class Output
     private function buildAttachments(
         array &$response,
         array $outputField,
-        $post_id
+        $post_id,
+        string $prefix
     ) {
         if (
             ! in_array(
@@ -212,9 +239,9 @@ class Output
             return $response;
         }
 
-        $this->buildMedia('image', 'attached_images', $post_id, $response);
-        $this->buildMedia('audio', 'attached_audios', $post_id, $response);
-        $this->buildMedia('video', 'attached_videos', $post_id, $response);
+        $this->buildMedia('image', 'attached_images', $post_id, $response, $prefix);
+        $this->buildMedia('audio', 'attached_audios', $post_id, $response, $prefix);
+        $this->buildMedia('video', 'attached_videos', $post_id, $response, $prefix);
 
         return $response;
     }
@@ -223,14 +250,15 @@ class Output
         $type,
         $property_name,
         $post_id,
-        array &$response
+        array &$response,
+        string $prefix
     ) {
         $attachments = get_attached_media($type, $post_id);
 
         if ($attachments) {
-            $response[$property_name] = [];
+            $response[$prefix . $property_name] = [];
             foreach ($attachments as $attachment) {
-                $response[$property_name][] = $attachment->guid;
+                $response[$prefix . $property_name][] = $attachment->guid;
             }
         }
 

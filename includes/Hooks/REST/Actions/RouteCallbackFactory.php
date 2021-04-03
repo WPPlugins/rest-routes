@@ -2,6 +2,7 @@
 
 namespace RestRoutes\Hooks\REST\Actions;
 
+use RestRoutes\CustomTable\DbConnection;
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreateCustomTable\QueryBuilder as CreateTableQueryBuilder;
 use RestRoutes\Hooks\REST\Actions\EditCustomTable\QueryBuilder as EditTableQueryBuilder;
@@ -96,13 +97,13 @@ class RouteCallbackFactory
                     new EndpointFinder()
                 );
             case self::CUSTOM_TABLES_DISPLAY:
-                return new DisplayCustomTableCallback(new EndpointFinder(), new QueryBuilder($wpdb));
+                return new DisplayCustomTableCallback(new EndpointFinder(), new QueryBuilder((new DbConnection($wpdb))->create()));
             case self::CUSTOM_TABLES_CREATE:
-                return new CreateCustomTableCallback(new EndpointFinder(), new CreateTableQueryBuilder($wpdb));
+                return new CreateCustomTableCallback(new EndpointFinder(), new CreateTableQueryBuilder((new DbConnection($wpdb))->create()));
             case self::CUSTOM_TABLES_EDIT:
-                return new EditCustomTableCallback(new EndpointFinder(), new EditTableQueryBuilder($wpdb));
+                return new EditCustomTableCallback(new EndpointFinder(), new EditTableQueryBuilder((new DbConnection($wpdb))->create()));
             case self::CUSTOM_TABLES_DELETE:
-                return new DeleteCustomTableCallback(new EndpointFinder(), new DeleteTableQueryBuilder($wpdb));
+                return new DeleteCustomTableCallback(new EndpointFinder(), new DeleteTableQueryBuilder((new DbConnection($wpdb))->create()));
             default:
                 return null;
         }

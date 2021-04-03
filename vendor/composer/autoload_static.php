@@ -25,6 +25,7 @@ class ComposerStaticInitf8f061ffd51544a41b067a779c6e7aaa
         'RestRoutes\\Capabilities\\CapList' => __DIR__ . '/../..' . '/includes/Capabilities/CapList.php',
         'RestRoutes\\Compatibility\\ACF' => __DIR__ . '/../..' . '/includes/Compatibility/ACF.php',
         'RestRoutes\\Compatibility\\ToolsetTypes' => __DIR__ . '/../..' . '/includes/Compatibility/ToolsetTypes.php',
+        'RestRoutes\\CustomTable\\DbConnection' => __DIR__ . '/../..' . '/includes/CustomTable/DbConnection.php',
         'RestRoutes\\Helpers\\ColumnParser' => __DIR__ . '/../..' . '/includes/Helpers/ColumnParser.php',
         'RestRoutes\\Helpers\\DynamicSourcesParser' => __DIR__ . '/../..' . '/includes/Helpers/DynamicSourcesParser.php',
         'RestRoutes\\Helpers\\EndpointFinder' => __DIR__ . '/../..' . '/includes/Helpers/EndpointFinder.php',
