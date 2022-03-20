@@ -3,7 +3,7 @@ Contributors: wp-making, freemius
 Donate link:
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
-Tested up to: 5.7
+Tested up to: 5.9.2
 Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -83,7 +83,11 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
-= 4.23.0 =
+= 4.24 =
+
+- FREE/PRO: Security Fixes
+
+= 4.13.0 =
 
 - FREE/PRO: Fixed problem with malformed strings in endpoint
 - FREE/PRO: Fixed problem with fixed filter values

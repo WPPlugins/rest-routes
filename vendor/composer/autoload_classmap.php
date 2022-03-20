@@ -6,6 +6,7 @@ $vendorDir = dirname(dirname(__FILE__));
 $baseDir = dirname($vendorDir);
 
 return array(
+    'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
     'RestRoutes\\Bootstrap\\App' => $baseDir . '/includes/Bootstrap/App.php',
     'RestRoutes\\Capabilities\\CapList' => $baseDir . '/includes/Capabilities/CapList.php',
     'RestRoutes\\Compatibility\\ACF' => $baseDir . '/includes/Compatibility/ACF.php',

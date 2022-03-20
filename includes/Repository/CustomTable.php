@@ -78,8 +78,8 @@ class CustomTable
         return array_filter(
             $tables,
             static function ($table) use ($tablesToExclude) {
-                return ! in_array($table['table_name'], $tablesToExclude, true)
-                    && false === strpos($table['table_name'], 'INNODB');
+                return ! in_array($table, $tablesToExclude, true)
+                    && false === strpos($table, 'INNODB');
             }
         );
     }
