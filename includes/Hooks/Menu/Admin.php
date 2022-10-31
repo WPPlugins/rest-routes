@@ -1,5 +1,6 @@
 <?php
 
+declare ( strict_types = 1 );
 namespace RestRoutes\Hooks\Menu;
 
 use  RestRoutes\Hooks\IHook ;
@@ -8,46 +9,52 @@ class Admin implements  IHook
 {
     public function registerHooks()
     {
-        add_action( 'admin_menu', array( $this, 'addMenus' ) );
-        add_action( 'admin_menu', array( $this, 'fixRoutesLink' ) );
-        add_action( 'network_admin_menu', array( $this, 'addMenus' ) );
-        add_action( 'network_admin_menu', array( $this, 'fixRoutesLink' ) );
+        add_action( 'admin_menu', [ $this, 'addMenus' ] );
+        add_action( 'admin_menu', [ $this, 'fixRoutesLink' ] );
+        add_action( 'network_admin_menu', [ $this, 'addMenus' ] );
+        add_action( 'network_admin_menu', [ $this, 'fixRoutesLink' ] );
     }
     
     public function addMenus()
     {
         $menuTitle = 'Rest Routes';
+        /** @phpstan-ignore-next-line */
         add_menu_page(
             $menuTitle,
             $menuTitle,
             'manage_options',
             'rest-routes-main',
-            array( $this, 'main' ),
+            [ $this, 'main' ],
             'dashicons-share'
         );
+        /** @phpstan-ignore-next-line */
         add_submenu_page(
             'rest-routes-main',
             'Rest Routes: Routes',
             'Routes',
             'manage_options',
             'my-routes',
+            /** @phpstan-ignore-next-line */
             'my-routes-callback'
         );
+        /** @phpstan-ignore-next-line */
         add_submenu_page(
             'rest-routes-main',
             'Rest Routes: Add New Route',
             'Add New Route',
             'manage_options',
             'rest-routes-add-new',
-            array( $this, 'render' )
+            [ $this, 'render' ]
         );
+        /** @phpstan-ignore-next-line */
         add_submenu_page(
+            /** @phpstan-ignore-next-line */
             null,
             'Rest Routes: Edit Route',
             'Rest Routes: Edit Route',
             'manage_options',
             'edit-rest-route',
-            array( $this, 'render' )
+            [ $this, 'render' ]
         );
     }
     
@@ -59,6 +66,7 @@ class Admin implements  IHook
     public function main()
     {
         $menuTitle = 'Rest Routes';
+        // @codingStandardsIgnoreStart
         $content = '
           <div class="wrap">
           <div style="float: left; width: 50%; background-color: white; border: 1px solid darkgray; padding: 15px; margin-right: 10px">
@@ -68,19 +76,19 @@ class Admin implements  IHook
               <a class="button button-secondary button-hero" href="' . admin_url( 'edit.php' ) . '?post_type=' . CustomRoutes::ROUTE_CPT . '">My Routes</a>
               <br />
               <br />
-              
+
               <h3>Front-end Developers</h3>
               <p>If you are a WordPress front-end developer or a mobile developer that uses WordPress as a back-end service you would take a lot from Rest Routes. You can build your front-end applications using any framework of your choice (React, Vue, etc.) and then use Rest Routes to design the custom endpoints that they will consume without the need of touching PHP code for it.</p>
-              
+
               <h3>Integration with third-party APIs</h3>
               <p>This plugin is recommended for you that is developing WordPress applications that need to communicate with external servers. You can easily build custom routes that will both expose data to the third-party server and populate data into your WordPress application database.</p>
-              
+
               <h3>WordPress Headless Applications</h3>
               <p>If you are simply using the WordPress as a back-end application, which means that you are not using anything related to the front-end of the WordPress, such as Themes, then this plugin is fully recommended for you. You can easily build custom routes that will let you expose your back-end data and also populate existing database tables.</p>
-              
+
               <hr>
               <h3>Documentation & Help</h3>
-              <p>All the features are fully covered in our <a href="https://rest-routes-documentation.readthedocs.io/en/latest/" target="_blank">Documentation</a>. 
+              <p>All the features are fully covered in our <a href="https://rest-routes-documentation.readthedocs.io/en/latest/" target="_blank">Documentation</a>.
               If you need any further assistance you can reach us through the <a href="' . admin_url( 'admin.php?page=rest-routes-main-contact' ) . '" target="_blank">Contact Us</a> page or writing to hello@restroutes.com.</p>
               <p>Make sure to subscribe to <a href="https://restroutes.com/blog/" target="_blank">Our Blog</a> to receive hints, updates and announcements.</p>
              </div>
@@ -92,6 +100,7 @@ class Admin implements  IHook
               </div>
           </div>
         ';
+        // @codingStandardsIgnoreEnd
         echo  $content ;
     }
     

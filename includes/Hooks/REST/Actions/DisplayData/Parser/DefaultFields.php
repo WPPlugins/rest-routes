@@ -1,15 +1,15 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Helpers\Normalizer;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
-use RestRoutes\Hooks\REST\Actions\IRouteCallback;
 
 class DefaultFields implements ICallbackParser
 {
-
     public function parse(
         array $args,
         \WP_REST_Request $request_data,

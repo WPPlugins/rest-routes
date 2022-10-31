@@ -1,10 +1,11 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Capabilities;
 
 class CapList
 {
-
     public function get()
     {
         $roles        = get_editable_roles();

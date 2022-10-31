@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\PostType;
 
 use RestRoutes\Hooks\IHook;
@@ -7,7 +9,6 @@ use RestRoutes\Hooks\REST\CustomRoutes;
 
 class Registration implements IHook
 {
-
     public function registerHooks()
     {
         add_action('init', array($this, 'registerPostType'));
@@ -48,6 +49,7 @@ class Registration implements IHook
             'supports'           => array('title')
         );
 
+        /** @phpstan-ignore-next-line */
         register_post_type(CustomRoutes::ROUTE_CPT, $args);
     }
 }

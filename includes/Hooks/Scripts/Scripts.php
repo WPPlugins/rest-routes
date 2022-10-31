@@ -1,5 +1,6 @@
 <?php
 
+declare ( strict_types = 1 );
 namespace RestRoutes\Hooks\Scripts;
 
 use  RestRoutes\Capabilities\CapList ;

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\DisplayData;
 
 use RestRoutes\Helpers\EndpointFinder;
@@ -8,7 +10,6 @@ use RestRoutes\Hooks\REST\Actions\IRouteCallback;
 
 class Callback implements IRouteCallback
 {
-
     private $queryBuilder;
     private $endpointFinder;
 

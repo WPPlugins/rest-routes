@@ -1,10 +1,12 @@
 <?php
 
+declare ( strict_types = 1 );
 namespace RestRoutes\Bootstrap;
 
 use  RestRoutes\Capabilities\CapList ;
 use  RestRoutes\Compatibility\ACF ;
 use  RestRoutes\Compatibility\ToolsetTypes ;
+use  RestRoutes\Compatibility\WPRestCache ;
 use  RestRoutes\Helpers\RouteFactory ;
 use  RestRoutes\Helpers\RoutesCollection ;
 use  RestRoutes\Hooks\Menu\Admin ;
@@ -28,7 +30,6 @@ class App
             new CustomRoutes( new RoutesCollection( new RouteFactory() ) ),
             new Registration(),
             new PostLinks(),
-            new RouteDuplication(),
             new CustomTables( new CustomTable( $wpdb ) )
         ];
         foreach ( $hooks as $hook ) {

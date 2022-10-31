@@ -1,14 +1,14 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
-use RestRoutes\Hooks\REST\Actions\IRouteCallback;
 
 class Ordering implements ICallbackParser
 {
-
     public function parse(
         array $args,
         \WP_REST_Request $request_data,
@@ -54,7 +54,8 @@ class Ordering implements ICallbackParser
             $value = FieldValueParser::getFieldValue($fields[0]['fields'], 'value');
         }
 
-        if (! $value) {
+        if (!$value) {
+            $args['order'] = 'asc';
             return $args;
         }
 

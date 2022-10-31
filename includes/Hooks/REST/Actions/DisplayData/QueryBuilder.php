@@ -1,10 +1,12 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\DisplayData;
 
+use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\Output;
 use RestRoutes\Hooks\REST\Actions\IQueryBuilder;
 use RestRoutes\Models\Endpoint;
-use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\Output;
 
 class QueryBuilder implements IQueryBuilder
 {
@@ -15,13 +17,14 @@ class QueryBuilder implements IQueryBuilder
         $this->queryObjects = $queryObjects;
     }
 
-    public function getResults($data, Endpoint $endpoint)
+    public function getResults($request, Endpoint $endpoint)
     {
-        $query = new \WP_Query($this->parseArguments($data, $endpoint));
+        $query = new \WP_Query($this->parseArguments($request, $endpoint));
 
         return (new Output())->build(
             $endpoint->getDisplayData()[0],
-            $query->get_posts()
+            $query->get_posts(),
+            $request
         );
     }
 

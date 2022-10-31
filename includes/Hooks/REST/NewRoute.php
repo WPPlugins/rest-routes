@@ -1,12 +1,13 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST;
 
 use RestRoutes\Hooks\IHook;
 
 class NewRoute extends \WP_REST_Controller implements IHook
 {
-
     public function __construct()
     {
         $this->namespace = 'rest-routes/v2';

@@ -1,12 +1,13 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST;
 
 use RestRoutes\Repository\CustomTable;
 
 class CustomTables extends \WP_REST_Controller
 {
-
     private $customTableRepository;
 
     public function __construct(CustomTable $customTableRepository)

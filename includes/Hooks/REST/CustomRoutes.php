@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST;
 
 use RestRoutes\Helpers\RoutesCollection;
@@ -8,9 +10,8 @@ use RestRoutes\Models\Route;
 
 class CustomRoutes implements IHook
 {
-
-    const ROUTE_CPT      = 'rest-route';
-    const ROUTE_SETTINGS = 'rest_route_settings';
+    public const ROUTE_CPT      = 'rest-route';
+    public const ROUTE_SETTINGS = 'rest_route_settings';
 
     private $routesCollection;
 

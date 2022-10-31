@@ -1,10 +1,11 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\CreateTaxonomies;
 
 class TaxonomyCreation
 {
-
     public function create($endpoint, \WP_REST_Request $request_data)
     {
         $defaultFields = array();

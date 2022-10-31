@@ -1,12 +1,13 @@
 <?php
 
-namespace RestRoutes\Helpers;
+declare(strict_types=1);
 
+namespace RestRoutes\Helpers;
 
 class OutputSorter
 {
-
-    public static function sort($arr) {
+    public static function sort($arr)
+    {
         usort($arr, static function ($a, $b) {
             if (!isset($a['fields'], $b['fields'])) {
                 return 0;

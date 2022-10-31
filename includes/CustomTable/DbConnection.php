@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\CustomTable;
 
 class DbConnection
@@ -15,12 +17,14 @@ class DbConnection
     {
         $customConnection = apply_filters('rest_routes_custom_table_db_credentials', []);
 
-        if(isset(
-            $customConnection['username'],
-            $customConnection['password'],
-            $customConnection['database'],
-            $customConnection['host']
-        )) {
+        if (
+            isset(
+                $customConnection['username'],
+                $customConnection['password'],
+                $customConnection['database'],
+                $customConnection['host']
+            )
+        ) {
             return new \wpdb(
                 $customConnection['username'],
                 $customConnection['password'],

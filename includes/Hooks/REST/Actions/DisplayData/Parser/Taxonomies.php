@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
 use RestRoutes\Helpers\Normalizer;
@@ -9,7 +11,6 @@ use RestRoutes\Hooks\REST\Actions\IRouteCallback;
 
 class Taxonomies implements ICallbackParser
 {
-
     public function parse(
         array $args,
         \WP_REST_Request $request_data,

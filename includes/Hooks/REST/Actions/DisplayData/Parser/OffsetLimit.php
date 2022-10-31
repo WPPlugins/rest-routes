@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
 use RestRoutes\Helpers\FieldValueParser;
@@ -7,7 +9,6 @@ use RestRoutes\Hooks\REST\Actions\ICallbackParser;
 
 class OffsetLimit implements ICallbackParser
 {
-
     public function parse(
         array $args,
         \WP_REST_Request $request_data,

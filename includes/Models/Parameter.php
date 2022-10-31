@@ -1,10 +1,11 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Models;
 
 class Parameter
 {
-
     private $default;
     private $required;
     private $name;

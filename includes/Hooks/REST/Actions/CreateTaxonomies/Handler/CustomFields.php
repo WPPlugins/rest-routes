@@ -1,10 +1,11 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\CreateTaxonomies\Handler;
 
 class CustomFields implements IHandler
 {
-
     public function run(array $createTaxonomy, \WP_REST_Request $data, $term_id, $type = 'post')
     {
         foreach ($createTaxonomy['customFields'] as $customField) {

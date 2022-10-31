@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Compatibility;
 
 use RestRoutes\Helpers\RouteFactory;

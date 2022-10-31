@@ -1,10 +1,11 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Helpers;
 
 class ColumnParser
 {
-
     public static function getColumns($fields, $request, $group)
     {
         $columns = self::buildColumns($fields, $request, $group);
@@ -26,13 +27,13 @@ class ColumnParser
         foreach ($fields[ $group ] as $field) {
             $value = FieldValueParser::getValue($request, $field);
 
-            if ( isset( $field['fields'][4] ) && $field['fields'][4] ) {
-                if ( $field['fields'][4]['value'] === 'json' ) {
-                    $value = json_encode( $value );
+            if (isset($field['fields'][4]) && $field['fields'][4]) {
+                if ($field['fields'][4]['value'] === 'json') {
+                    $value = json_encode($value);
                 }
 
-                if ( $field['fields'][4]['value'] === 'serialized' ) {
-                    $value = serialize( $value );
+                if ($field['fields'][4]['value'] === 'serialized') {
+                    $value = serialize($value);
                 }
             }
 

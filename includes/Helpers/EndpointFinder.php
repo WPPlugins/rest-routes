@@ -1,12 +1,11 @@
 <?php
 
-namespace RestRoutes\Helpers;
+declare(strict_types=1);
 
-use RestRoutes\Models\Route;
+namespace RestRoutes\Helpers;
 
 class EndpointFinder
 {
-
     public function getByMethod($route, $method)
     {
         $routeObject = (new RouteFactory())->create($route);

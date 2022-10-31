@@ -1,10 +1,11 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Models;
 
 class Route
 {
-
     private $namespace;
     private $restBase;
     private $endpoints;

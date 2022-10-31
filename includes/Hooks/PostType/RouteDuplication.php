@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\PostType;
 
 use RestRoutes\Hooks\IHook;
@@ -7,7 +9,6 @@ use RestRoutes\Hooks\REST\CustomRoutes;
 
 class RouteDuplication implements IHook
 {
-
     public function registerHooks()
     {
         add_filter(

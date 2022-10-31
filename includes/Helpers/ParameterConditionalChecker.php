@@ -1,19 +1,33 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Helpers;
 
 class ParameterConditionalChecker
 {
     public function conditionalMatched(array $outputField, \WP_REST_Request $request): bool
     {
-        $conditionalComparison = FieldValueParser::getFieldValue($outputField['fields'], 'compare');
-        $conditionalValue      = FieldValueParser::getFieldValue($outputField['fields'], 'conditionalValue');
+        $conditionalComparison = FieldValueParser::getFieldValue(
+            $outputField['fields'],
+            'compare'
+        );
 
-        if (!$conditionalValue || !$conditionalComparison) {
+        $conditionalValue = FieldValueParser::getFieldValue(
+            $outputField['fields'],
+            'conditionalValue'
+        );
+
+        if ($conditionalValue === '' || $conditionalComparison === '') {
             return true;
         }
 
-        $parameter = $request->get_param(FieldValueParser::getFieldValue($outputField['fields'], 'parameters'));
+        $parameter = $request->get_param(
+            FieldValueParser::getFieldValueByLabel(
+                $outputField['fields'],
+                'Conditional Parameter'
+            )
+        );
 
         switch ($conditionalComparison) {
             case '=':

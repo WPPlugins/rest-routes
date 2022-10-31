@@ -1,10 +1,12 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Hooks\REST\Actions\CreateTaxonomies;
 
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreateTaxonomies\Handler\CustomFields;
-use RestRoutes\Hooks\REST\Actions\CreateTaxonomies\TaxonomyCreation;
+use WP_REST_Request;
 
 class Callback
 {
@@ -15,15 +17,22 @@ class Callback
         $this->endpointFinder = $endpointFinder;
     }
 
-    public function getCallback(\WP_REST_Request $data)
+    public function getCallback(WP_REST_Request $data)
     {
-        $endpoint = $this->endpointFinder->getByMethod($data->get_route(), $data->get_method());
+        $endpoint = $this->endpointFinder->getByMethod(
+            $data->get_route(),
+            $data->get_method()
+        );
 
-        if (! $endpoint) {
+        if (!$endpoint) {
             wp_send_json_error(['error' => 'Endpoint could not be found']);
         }
 
-        do_action('rest_routes_before_create_taxonomies_callback', $data, $endpoint);
+        do_action(
+            'rest_routes_before_create_taxonomies_callback',
+            $data,
+            $endpoint
+        );
 
         $term_id = 0;
 
@@ -36,21 +45,42 @@ class Callback
 
             $term_id = $term_id['term_id'] ?? 0;
 
-            if (! $term_id) {
-                wp_send_json_error(['error' => 'Taxonomy term could not be created']);
+            if (!$term_id) {
+                wp_send_json_error(
+                    ['error' => 'Taxonomy term could not be created']
+                );
             }
 
-            $shouldRunCustomFields = apply_filters('rest_routes_should_process_cf_on_taxonomy_creation', true, $endpoint, $data, $term_id);
+            $shouldRunCustomFields = apply_filters(
+                'rest_routes_should_process_cf_on_taxonomy_creation',
+                true,
+                $endpoint,
+                $data,
+                $term_id
+            );
 
             if ($shouldRunCustomFields) {
                 (new CustomFields())->run($createTaxonomy, $data, $term_id);
             }
         }
 
-        do_action('rest_routes_after_create_taxonomies_callback', $data, $endpoint, $term_id);
+        do_action(
+            'rest_routes_after_create_taxonomies_callback',
+            $data,
+            $endpoint,
+            $term_id
+        );
 
-        $result = [ 'message' => 'Taxonomy created', 'id' => $term_id ];
+        $result = ['message' => 'Taxonomy created', 'id' => $term_id];
 
-        wp_send_json_success(apply_filters('rest_routes_create_taxonomy_result', $result, $endpoint, $data, $term_id));
+        wp_send_json_success(
+            apply_filters(
+                'rest_routes_create_taxonomy_result',
+                $result,
+                $endpoint,
+                $data,
+                $term_id
+            )
+        );
     }
 }

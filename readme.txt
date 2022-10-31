@@ -3,7 +3,7 @@ Contributors: wp-making, freemius
 Donate link:
 Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
 Requires at least: 4.4
-Tested up to: 5.9.2
+Tested up to: 6.0
 Stable tag: 4.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -83,7 +83,26 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
-= 4.24 =
+= 5.1.0 =
+
+- FREE: Upgrade of free version + opened many premium features
+
+= 5.0.1 =
+
+- PRO: Added missing codemirror assets
+
+= 5.0.0 =
+
+- PRO: Added new endpoint type, Custom SQL Query
+- PRO: Added new endpoint type, REST API call
+- PRO: Added conditional display for output of fields
+- PRO: Enhanced support to ACF
+- PRO: Added possibility to change the order of fields in the output
+- PRO: Added parent taxonomy in the Display Taxonomies output
+- PRO: Added collapsible options for fields in filter and output
+- PRO: Several bug fixes
+
+= 4.17.1 =
 
 - FREE/PRO: Security Fixes
 

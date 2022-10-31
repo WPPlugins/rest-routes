@@ -79,7 +79,7 @@ class CustomFields implements ICallbackParser
                             'key'     => $key,
                             'value'   => $val,
                             'compare' => $compare,
-	                        'type'    => $type,
+                            'type'    => $type,
                         ];
                 } else {
                     $no_group[] = [

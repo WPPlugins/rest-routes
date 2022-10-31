@@ -1,16 +1,17 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Helpers;
 
+use RestRoutes\Hooks\REST\Actions\RouteCallbackFactory;
 use RestRoutes\Hooks\REST\CustomRoutes;
 use RestRoutes\Models\Endpoint;
 use RestRoutes\Models\Parameter;
 use RestRoutes\Models\Route;
-use RestRoutes\Hooks\REST\Actions\RouteCallbackFactory;
 
 class RouteFactory
 {
-
     public function create($route = null, $routePost = null)
     {
         if (! $route && ! $routePost) {
@@ -65,6 +66,14 @@ class RouteFactory
                 $endpointObj->setDisplayTaxonomies($endpoint['displayTaxonomies']);
             }
 
+            if ('create_taxonomies' === $endpointObj->getAction()) {
+                $endpointObj->setCreateTaxonomies($endpoint['createTaxonomies']);
+            }
+
+            if ('edit_taxonomies' === $endpointObj->getAction()) {
+                $endpointObj->setCreateTaxonomies($endpoint['editTaxonomies']);
+            }
+
             if ('display_custom_table' === $endpointObj->getAction()) {
                 $endpointObj->setDisplayCustomTable($endpoint['displayCustomTable']);
             }
@@ -101,6 +110,14 @@ class RouteFactory
                 $endpointObj->setCreateUsers($endpoint['createUsers']);
             }
 
+            if ('rest_api_call' === $endpointObj->getAction()) {
+                $endpointObj->setRestApiCall($endpoint['restApiCall']);
+            }
+
+            if ('custom_sql_query' === $endpointObj->getAction()) {
+                $endpointObj->setCustomSQLQuery($endpoint['customSQLQuery']);
+            }
+
             $endpointObj->setEnabled($endpoint['enabled']);
 
             $endpointObj->setCallback(array(
@@ -134,12 +151,30 @@ class RouteFactory
                 if ('number' === $parameter['type']) {
                     $parameter_obj->setValidateCallback(
                         static function ($param) {
+                            if (empty($param)) {
+                                return true;
+                            }
+
+                            if (is_array($param)) {
+                                $res = array_filter($param, static function ($item) {
+                                    return is_numeric($item);
+                                });
+
+                                if ($res) {
+                                    return true;
+                                }
+                            }
+
                             return is_numeric($param);
                         }
                     );
                 } elseif ('boolean' === $parameter['type']) {
                     $parameter_obj->setValidateCallback(
                         static function ($param) {
+                            if ($param === '') {
+                                return true;
+                            }
+
                             return in_array($param, array('true', 'false'));
                         }
                     );

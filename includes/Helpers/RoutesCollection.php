@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Helpers;
 
 use RestRoutes\Hooks\REST\CustomRoutes;

@@ -1,12 +1,13 @@
 <?php
 
+declare(strict_types=1);
+
 namespace RestRoutes\Repository;
 
 use RestRoutes\CustomTable\DbConnection;
 
 class CustomTable
 {
-
     private $wpdb;
 
     public function __construct(\wpdb $wpdb)
@@ -81,18 +82,6 @@ class CustomTable
                 return ! in_array($table, $tablesToExclude, true)
                     && false === strpos($table, 'INNODB');
             }
-        );
-    }
-
-    private function extractTableName($tables)
-    {
-        return array_values(
-            array_map(
-                static function ($table) {
-                    return $table['table_name'];
-                },
-                $tables
-            )
         );
     }
 
