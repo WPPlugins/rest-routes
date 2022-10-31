@@ -83,6 +83,10 @@ https://youtu.be/amfbMOr-jVE
 
 == Changelog ==
 
+= 5.1.2 =
+
+- FREE: Added missing files
+
 = 5.1.1 =
 
 - FREE: Added missing files
