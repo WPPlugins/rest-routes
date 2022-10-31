@@ -5,7 +5,7 @@
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
-        'reference' => '212333e0fe9343007bbcd318e96c0760533e7526',
+        'reference' => '74859a3a5b4e2900222f02f10bc1bab28ded0a1a',
         'name' => 'adriano/rest-routes-pro',
         'dev' => false,
     ),
@@ -16,7 +16,7 @@
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
-            'reference' => '212333e0fe9343007bbcd318e96c0760533e7526',
+            'reference' => '74859a3a5b4e2900222f02f10bc1bab28ded0a1a',
             'dev_requirement' => false,
         ),
         'guzzlehttp/guzzle' => array(
