@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "nl_NL",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Select a parameter": [
+        "Selecteer een parameter"
+      ],
+      "Source": [
+        "Bron"
+      ],
+      "Select a source": [
+        "Selecteer een bron"
+      ],
+      "Parameter": [
+        "Parameter"
+      ],
+      "Endpoint Visibility": [
+        "Zichtbaarheid van endpoint"
+      ],
+      "Switch on/off this particular endpoint": [
+        "Dit endpoint in-/uitschakelen"
+      ],
+      "Remove Endpoint": [
+        "Endpoint verwijderen"
+      ],
+      "Create Entries on Custom Tables": [
+        "Items in aangepaste tabellen aanmaken"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "Gebruik deze actie wanneer je gegevens in een aangepaste databasetabel wilt invoegen."
+      ],
+      "Display Taxonomies": [
+        "Taxonomieën weergeven"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "Gebruik deze actie wanneer je taxonomietermen en term-metavelden wilt uitvoeren."
+      ],
+      "Value": [
+        "Waarde"
+      ],
+      "Type to store": [
+        "Op te slaan type"
+      ],
+      "Select a data type": [
+        "Selecteer een gegevenstype"
+      ],
+      "Select a column:": [
+        "Selecteer een kolom:"
+      ],
+      "Select a field": [
+        "Selecteer een veld"
+      ],
+      "Add a column": [
+        "Kolom toevoegen"
+      ],
+      "Columns (%d)": [
+        "Kolommen (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "Bepaal in deze sectie hoe de kolommen van de aangepaste tabel worden bijgewerkt."
+      ],
+      "Custom SQL Query": [
+        "Aangepaste SQL-query"
+      ],
+      "This is a dangerous endpoint type!": [
+        "Dit is een gevaarlijk endpointtype!"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "Je moet zeker weten wat je doet. Met dit endpoint kun je zowel afzonderlijke items als reeksen items in elke databasetabel bijwerken, zelfs in de standaardtabellen van WordPress. Let dus goed op de query die je schrijft: met verkeerde query's kun je je site volledig onbruikbaar maken."
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "Dit is een zeer geavanceerd endpointtype. Het is bedoeld voor developers om aangepaste SQL-query's te schrijven die door het endpoint worden uitgevoerd. Als je een aangepaste SELECT-query schrijft, worden de resultaten van de query teruggegeven."
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "Als je niet weet wat je doet, kies dan een ander endpointtype."
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "Je kunt placeholders gebruiken om URL-parameters in je aangepaste SQL-query in te voegen. Omsluit de parameter hiervoor met %, bijvoorbeeld ID = %post_id%, waarbij post_id je aangepaste URL-parameter voor het endpoint is."
+      ],
+      "Custom field": [
+        "Aangepast veld"
+      ],
+      "Custom field name": [
+        "Naam van aangepast veld"
+      ],
+      "Custom Fields (%d)": [
+        "Aangepaste velden (%d)"
+      ],
+      "Add custom field": [
+        "Aangepast veld toevoegen"
+      ],
+      "Request Body": [
+        "Verzoekbody"
+      ],
+      "Here you can compose the body of the request.": [
+        "Hier kun je de body van het verzoek samenstellen."
+      ],
+      "Add request body": [
+        "Verzoekbody toevoegen"
+      ],
+      "Edit Post": [
+        "Bericht bewerken"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "Gebruik deze actie als je via dit endpoint een bericht, de gekoppelde taxonomieën en aangepaste velden wilt bewerken"
+      ],
+      "Default Fields (%d)": [
+        "Standaardvelden (%d)"
+      ],
+      "Add a filter": [
+        "Filter toevoegen"
+      ],
+      "User ID in": [
+        "Gebruikers-ID in"
+      ],
+      "Roles in": [
+        "Rollen in"
+      ],
+      "Blog ID": [
+        "Blog-ID"
+      ],
+      "Has Published Posts": [
+        "Heeft gepubliceerde berichten"
+      ],
+      "User ID not in": [
+        "Gebruikers-ID niet in"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Voeg in deze sectie een filter toe voor een of meer standaardgebruikersvelden. Je kunt er een vaste waarde voor instellen of een al gedefinieerde parameter gebruiken."
+      ],
+      "%s is required": [
+        "%s is verplicht"
+      ],
+      "Saved Successfully": [
+        "Met succes opgeslagen"
+      ],
+      "Route already exists!": [
+        "Route bestaat al!"
+      ],
+      "Post title": [
+        "Berichttitel"
+      ],
+      "Post content": [
+        "Berichtinhoud"
+      ],
+      "Post excerpt": [
+        "Berichtsamenvatting"
+      ],
+      "Post date": [
+        "Berichtdatum"
+      ],
+      "Post password": [
+        "Berichtwachtwoord"
+      ],
+      "Post parent": [
+        "Bovenliggend bericht"
+      ],
+      "Menu order": [
+        "Menuvolgorde"
+      ],
+      "Post author": [
+        "Berichtauteur"
+      ],
+      "Field type": [
+        "Veldtype"
+      ],
+      "Select a field type": [
+        "Selecteer een veldtype"
+      ],
+      "Add": [
+        "Toevoegen"
+      ],
+      "Display Posts Data": [
+        "Berichtgegevens weergeven"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "Gebruik deze actie wanneer je berichten en aangepaste berichtvelden wilt uitvoeren."
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "Voegt een nieuw veld toe aan de uitvoer van je aangepaste endpoint. Dat kan een aangepast veld, een berichtveld, een veld van een aangepaste tabel enzovoort zijn."
+      ],
+      "Type": [
+        "Type"
+      ],
+      "Name": [
+        "Naam"
+      ],
+      "Remove": [
+        "Verwijderen"
+      ],
+      "Any type": [
+        "Elk type"
+      ],
+      "Number": [
+        "Getal"
+      ],
+      "String": [
+        "Tekenreeks"
+      ],
+      "Boolean": [
+        "Boolean"
+      ],
+      "Required?": [
+        "Verplicht?"
+      ],
+      "Default": [
+        "Standaard"
+      ],
+      "Editing route: %s": [
+        "Route bewerken: %s"
+      ],
+      "Adding new route": [
+        "Nieuwe route toevoegen"
+      ],
+      "User role": [
+        "Gebruikersrol"
+      ],
+      "User login": [
+        "Gebruikersnaam"
+      ],
+      "User email": [
+        "E-mailadres van gebruiker"
+      ],
+      "User ID": [
+        "Gebruikers-ID"
+      ],
+      "User nice name": [
+        "Nicename van gebruiker"
+      ],
+      "User URL": [
+        "URL van gebruiker"
+      ],
+      "User registered": [
+        "Gebruiker geregistreerd op"
+      ],
+      "User status": [
+        "Gebruikersstatus"
+      ],
+      "User display name": [
+        "Weergavenaam van gebruiker"
+      ],
+      "Post ID": [
+        "Bericht-ID"
+      ],
+      "Page ID": [
+        "Pagina-ID"
+      ],
+      "Page name": [
+        "Paginanaam"
+      ],
+      "Post parent ID": [
+        "ID van bovenliggend bericht"
+      ],
+      "Post parent ID NOT": [
+        "ID van bovenliggend bericht NIET"
+      ],
+      "Post ID NOT": [
+        "Bericht-ID NIET"
+      ],
+      "Author ID": [
+        "Auteur-ID"
+      ],
+      "Author name": [
+        "Auteursnaam"
+      ],
+      "Author name NOT": [
+        "Auteursnaam NIET"
+      ],
+      "Post search": [
+        "Berichtzoekopdracht"
+      ],
+      "Post date exactly": [
+        "Exacte berichtdatum"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "Waarde: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "Parameter (YYYY-mm-dd)"
+      ],
+      "Post date before": [
+        "Berichtdatum vóór"
+      ],
+      "Post date after": [
+        "Berichtdatum na"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Voeg in deze sectie een filter toe voor een of meer standaardberichtvelden. Je kunt er een vaste waarde voor instellen of een al gedefinieerde parameter gebruiken."
+      ],
+      "Select a filter type:": [
+        "Selecteer een filtertype:"
+      ],
+      "Method": [
+        "Methode"
+      ],
+      "Namespace": [
+        "Namespace"
+      ],
+      "Route name": [
+        "Routenaam"
+      ],
+      "Taxonomy": [
+        "Taxonomie"
+      ],
+      "Select a taxonomy": [
+        "Selecteer een taxonomie"
+      ],
+      "Post IDs": [
+        "Bericht-ID’s"
+      ],
+      "Value (separated by comma)": [
+        "Waarde (gescheiden door komma's)"
+      ],
+      "Hide empty": [
+        "Lege verbergen"
+      ],
+      "Include term IDs": [
+        "Term-ID’s opnemen"
+      ],
+      "Exclude term IDs": [
+        "Term-ID’s uitsluiten"
+      ],
+      "Term names": [
+        "Termnamen"
+      ],
+      "Term slugs": [
+        "Term-slugs"
+      ],
+      "Term taxonomy IDs": [
+        "Term-taxonomie-ID’s"
+      ],
+      "Hierarchical": [
+        "Hiërarchisch"
+      ],
+      "Search": [
+        "Zoeken"
+      ],
+      "Name like": [
+        "Naam zoals"
+      ],
+      "Description like": [
+        "Beschrijving zoals"
+      ],
+      "Child of": [
+        "Onderliggend van"
+      ],
+      "Parent": [
+        "Bovenliggend item"
+      ],
+      "Childless": [
+        "Zonder onderliggende items"
+      ],
+      "Cache domain": [
+        "Cachedomein"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Voeg in deze sectie een filter toe voor een of meer standaardtaxonomievelden. Je kunt er een vaste waarde voor instellen of een al gedefinieerde parameter gebruiken."
+      ],
+      "Limit & Offset": [
+        "Limiet en offset"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "Gebruik deze sectie om het aantal weer te geven items te beperken (limiet) en items over te slaan (offset)."
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "Deze sectie is ook erg handig als je paginering aan je endpoint wilt toevoegen."
+      ],
+      "Offset": [
+        "Offset"
+      ],
+      "Items Per Page": [
+        "Items per pagina"
+      ],
+      "Perform Custom External Requests": [
+        "Aangepaste externe verzoeken uitvoeren"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "Gebruik deze actie als je via je eigen endpoint een REST-aanroep wilt uitvoeren. Dit is erg handig wanneer je een dienst van derden moet informeren als een bepaalde actie is voltooid."
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "Je hebt momenteel een aantal aangepaste parameters die in deze sectie kunnen worden gebruikt. Overal waar je het woord \"Bron\" ziet, kun je de optie \"Aangepaste parameter\" selecteren en vervolgens een van je aangepaste parameters kiezen:"
+      ],
+      "Request Parameter": [
+        "Verzoekparameter"
+      ],
+      "Parameter Name": [
+        "Parameternaam"
+      ],
+      "Request Parameters": [
+        "Verzoekparameters"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "Hier definieer je de aangepaste queryparameters die je met het verzoek wilt meesturen. Voeg hiervoor zoveel verzoekparameters toe als je wilt om de verzoek-URL samen te stellen."
+      ],
+      "Add a request parameter": [
+        "Verzoekparameter toevoegen"
+      ],
+      "Term": [
+        "Term"
+      ],
+      "Custom Field Name": [
+        "Naam van aangepast veld"
+      ],
+      "Custom Field Value": [
+        "Waarde van aangepast veld"
+      ],
+      "Taxonomies (%d)": [
+        "Taxonomieën (%d)"
+      ],
+      "Add term": [
+        "Term toevoegen"
+      ],
+      "Fields to display in the output: (%d)": [
+        "Velden om in de uitvoer te tonen: (%d)"
+      ],
+      "Add field": [
+        "Veld toevoegen"
+      ],
+      "Custom field name display": [
+        "Weergavenaam van aangepast veld"
+      ],
+      "Should skip the first level on arrays": [
+        "Eerste niveau van arrays overslaan"
+      ],
+      "Select an option": [
+        "Selecteer een optie"
+      ],
+      "Request Response": [
+        "Antwoord op verzoek"
+      ],
+      "Normal Field": [
+        "Normaal veld"
+      ],
+      "Field Name": [
+        "Veldnaam"
+      ],
+      "Field Value": [
+        "Veldwaarde"
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "De hele route in-/uitschakelen"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "Je gebruikt de basisversie van Rest Routes. Upgrade nu om alle krachtige functies van Rest Routes Pro te ontgrendelen!"
+      ],
+      "Save": [
+        "Opslaan"
+      ],
+      "Add new endpoint": [
+        "Nieuw endpoint toevoegen"
+      ],
+      "Post date GMT": [
+        "Berichtdatum (GMT)"
+      ],
+      "Post status": [
+        "Berichtstatus"
+      ],
+      "Comment status": [
+        "Reactiestatus"
+      ],
+      "Ping status": [
+        "Pingstatus"
+      ],
+      "Post name": [
+        "Berichtnaam (slug)"
+      ],
+      "To ping": [
+        "Te pingen"
+      ],
+      "Pinged": [
+        "Gepingd"
+      ],
+      "Post modified": [
+        "Bericht gewijzigd"
+      ],
+      "Post modified GMT": [
+        "Bericht gewijzigd (GMT)"
+      ],
+      "Post content filtered": [
+        "Gefilterde berichtinhoud"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "Permalink"
+      ],
+      "Post type": [
+        "Berichttype"
+      ],
+      "Post mime type": [
+        "MIME-type van bericht"
+      ],
+      "Comment count": [
+        "Aantal reacties"
+      ],
+      "Post format": [
+        "Berichtindeling"
+      ],
+      "Parent post: Post ID": [
+        "Bovenliggend bericht: Bericht-ID"
+      ],
+      "Parent post: Post title": [
+        "Bovenliggend bericht: Berichttitel"
+      ],
+      "Parent post: Post author": [
+        "Bovenliggend bericht: Berichtauteur"
+      ],
+      "Parent post: Post date": [
+        "Bovenliggend bericht: Berichtdatum"
+      ],
+      "Parent post: Post date GMT": [
+        "Bovenliggend bericht: Berichtdatum (GMT)"
+      ],
+      "Parent post: Post content": [
+        "Bovenliggend bericht: Berichtinhoud"
+      ],
+      "Parent post: Post excerpt": [
+        "Bovenliggend bericht: Berichtsamenvatting"
+      ],
+      "Parent post: Post status": [
+        "Bovenliggend bericht: Berichtstatus"
+      ],
+      "Parent post: Comment status": [
+        "Bovenliggend bericht: Reactiestatus"
+      ],
+      "Parent post: Ping status": [
+        "Bovenliggend bericht: Pingstatus"
+      ],
+      "Parent post: Post password": [
+        "Bovenliggend bericht: Berichtwachtwoord"
+      ],
+      "Parent post: Post name": [
+        "Bovenliggend bericht: Berichtnaam (slug)"
+      ],
+      "Parent post: To ping": [
+        "Bovenliggend bericht: Te pingen"
+      ],
+      "Parent post: Pinged": [
+        "Bovenliggend bericht: Gepingd"
+      ],
+      "Parent post: Post modified": [
+        "Bovenliggend bericht: Bericht gewijzigd"
+      ],
+      "Parent post: Post modified GMT": [
+        "Bovenliggend bericht: Bericht gewijzigd (GMT)"
+      ],
+      "Parent post: Post content filtered": [
+        "Bovenliggend bericht: Gefilterde berichtinhoud"
+      ],
+      "Parent post: Post parent": [
+        "Bovenliggend bericht: Bovenliggend bericht"
+      ],
+      "Parent post: GUID": [
+        "Bovenliggend bericht: GUID"
+      ],
+      "Parent post: Permalink": [
+        "Bovenliggend bericht: Permalink"
+      ],
+      "Parent post: Menu order": [
+        "Bovenliggend bericht: Menuvolgorde"
+      ],
+      "Parent post: Post type": [
+        "Bovenliggend bericht: Berichttype"
+      ],
+      "Parent post: Post mime type": [
+        "Bovenliggend bericht: MIME-type van bericht"
+      ],
+      "Parent post: Comment count": [
+        "Bovenliggend bericht: Aantal reacties"
+      ],
+      "Parent post: Post format": [
+        "Bovenliggend bericht: Berichtindeling"
+      ],
+      "Parent post: Custom field": [
+        "Hoofdbericht: aangepast veld"
+      ],
+      "Custom field (Toolset Types)": [
+        "Aangepast veld (Toolset Types)"
+      ],
+      "Format": [
+        "Formaat"
+      ],
+      "Fields": [
+        "Velden"
+      ],
+      "Term fields (separated by comma)": [
+        "Termvelden (gescheiden door komma's)"
+      ],
+      "Parent post: Taxonomy": [
+        "Hoofdbericht: taxonomie"
+      ],
+      "Featured image": [
+        "Uitgelichte afbeelding"
+      ],
+      "Attached images": [
+        "Bijgevoegde afbeeldingen"
+      ],
+      "Attached audios": [
+        "Bijgevoegde audio"
+      ],
+      "Attached videos": [
+        "Bijgevoegde video’s"
+      ],
+      "Parent post: Featured image": [
+        "Bovenliggend bericht: Uitgelichte afbeelding"
+      ],
+      "Parent post: Attached images": [
+        "Bovenliggend bericht: Bijgevoegde afbeeldingen"
+      ],
+      "Parent post: Attached audios": [
+        "Bovenliggend bericht: Bijgevoegde audio"
+      ],
+      "Parent post: Attached videos": [
+        "Bovenliggend bericht: Bijgevoegde video’s"
+      ],
+      "Pagination": [
+        "Paginering"
+      ],
+      "Page number": [
+        "Paginanummer"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "Hiermee wordt een aangepaste parameter met de naam \"page\" toegevoegd, waaraan je de veldbron kunt koppelen."
+      ],
+      "Add custom parameter": [
+        "Aangepaste parameter toevoegen"
+      ],
+      "Create Taxonomies": [
+        "Taxonomieën aanmaken"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "Gebruik deze actie als je via dit endpoint nieuwe taxonomieën en termvelden wilt aanmaken."
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Main relation type:": [
+        "Hoofdrelatietype:"
+      ],
+      "Filters (%d)": [
+        "Filters (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "Verfijn in deze sectie welke items worden verwijderd:"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "In de basisversie is het aantal aangepaste velden dat je kunt toevoegen beperkt tot %d. Neem Pro om onbeperkt filters op aangepaste velden toe te voegen."
+      ],
+      "Order by": [
+        "Sorteren op"
+      ],
+      "Order": [
+        "Volgorde"
+      ],
+      "Select an order": [
+        "Selecteer een volgorde"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "Gebruik deze actie als je via dit endpoint nieuwe berichten, taxonomieën en aangepaste velden wilt aanmaken"
+      ],
+      "Create Users": [
+        "Gebruikers aanmaken"
+      ],
+      "Table Selection": [
+        "Tabelselectie"
+      ],
+      "Select a database table:": [
+        "Selecteer een databasetabel:"
+      ],
+      "Select a method": [
+        "Selecteer een methode"
+      ],
+      "Readable (GET)": [
+        "Leesbaar (GET)"
+      ],
+      "Creatable (POST)": [
+        "Aanmaakbaar (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "Bewerkbaar (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "Verwijderbaar (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "Kies hieronder een van de beschikbare methoden. Vergeet niet de goede REST-praktijken voor HTTP-methoden te volgen."
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "Bepaal in deze sectie hoe de kolommen van het nieuwe item in je aangepaste tabel worden gevuld."
+      ],
+      "The ID of the post you want to edit:": [
+        "De ID van het bericht dat je wilt bewerken:"
+      ],
+      "The ID of the user you want to edit:": [
+        "De ID van de gebruiker die je wilt bewerken:"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "Basisauthenticatie"
+      ],
+      "User": [
+        "Gebruiker"
+      ],
+      "Password": [
+        "Wachtwoord"
+      ],
+      "Type the desired SQL query below": [
+        "Typ hieronder de gewenste SQL-query"
+      ],
+      "Select a value": [
+        "Selecteer een waarde"
+      ],
+      "Table": [
+        "Tabel"
+      ],
+      "Select a table": [
+        "Selecteer een tabel"
+      ],
+      "Display Custom Table": [
+        "Aangepaste tabel weergeven"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "Gebruik deze actie wanneer je gegevens uit aangepaste databasetabellen wilt uitvoeren."
+      ],
+      "Term ID": [
+        "Term-ID"
+      ],
+      "Slug": [
+        "Slug"
+      ],
+      "Count": [
+        "Aantal"
+      ],
+      "Fixed value": [
+        "Vaste waarde"
+      ],
+      "Custom Parameter": [
+        "Aangepaste parameter"
+      ],
+      "Dynamic": [
+        "Dynamisch"
+      ],
+      "Request body": [
+        "Verzoekbody"
+      ],
+      "Raw": [
+        "Onbewerkt"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "Geserialiseerd"
+      ],
+      "Current user: id": [
+        "Huidige gebruiker: ID"
+      ],
+      "Current user: login": [
+        "Huidige gebruiker: gebruikersnaam"
+      ],
+      "Current user: email": [
+        "Huidige gebruiker: e-mailadres"
+      ],
+      "Current user: first name": [
+        "Huidige gebruiker: voornaam"
+      ],
+      "Current user: last name": [
+        "Huidige gebruiker: achternaam"
+      ],
+      "Current user: display name": [
+        "Huidige gebruiker: weergavenaam"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "Datum (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "Datum (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "Datum: huidige tijdstempel"
+      ],
+      "Day: current day (d)": [
+        "Dag: huidige dag (d)"
+      ],
+      "Day: current day text (D)": [
+        "Dag: huidige dag als tekst (D)"
+      ],
+      "Day (j)": [
+        "Dag (j)"
+      ],
+      "Day (l)": [
+        "Dag (l)"
+      ],
+      "Day (N)": [
+        "Dag (N)"
+      ],
+      "Day (S)": [
+        "Dag (S)"
+      ],
+      "Day (w)": [
+        "Dag (w)"
+      ],
+      "Day (z)": [
+        "Dag (z)"
+      ],
+      "Week (W)": [
+        "Week (W)"
+      ],
+      "Month (F)": [
+        "Maand (F)"
+      ],
+      "Month (m)": [
+        "Maand (m)"
+      ],
+      "Month (M)": [
+        "Maand (M)"
+      ],
+      "Month (n)": [
+        "Maand (n)"
+      ],
+      "Month (t)": [
+        "Maand (t)"
+      ],
+      "Year (L)": [
+        "Jaar (L)"
+      ],
+      "Year (o)": [
+        "Jaar (o)"
+      ],
+      "Year (Y)": [
+        "Jaar (Y)"
+      ],
+      "Year (y)": [
+        "Jaar (y)"
+      ],
+      "Time (a)": [
+        "Tijd (a)"
+      ],
+      "Time (A)": [
+        "Tijd (A)"
+      ],
+      "Time (B)": [
+        "Tijd (B)"
+      ],
+      "Time (g)": [
+        "Tijd (g)"
+      ],
+      "Time (G)": [
+        "Tijd (G)"
+      ],
+      "Time (h)": [
+        "Tijd (h)"
+      ],
+      "Time (H)": [
+        "Tijd (H)"
+      ],
+      "Time (i)": [
+        "Tijd (i)"
+      ],
+      "Time (s)": [
+        "Tijd (s)"
+      ],
+      "Time (u)": [
+        "Tijd (u)"
+      ],
+      "Timezone (e)": [
+        "Tijdzone (e)"
+      ],
+      "Timezone (I)": [
+        "Tijdzone (I)"
+      ],
+      "Timezone (O)": [
+        "Tijdzone (O)"
+      ],
+      "Timezone (P)": [
+        "Tijdzone (P)"
+      ],
+      "Timezone (T)": [
+        "Tijdzone (T)"
+      ],
+      "Timezone (u)": [
+        "Tijdzone (u)"
+      ],
+      "Yes": [
+        "Ja"
+      ],
+      "No": [
+        "Nee"
+      ],
+      "Publish": [
+        "Gepubliceerd"
+      ],
+      "Draft": [
+        "Concept"
+      ],
+      "Future": [
+        "Ingepland"
+      ],
+      "Pending": [
+        "Wachtend op beoordeling"
+      ],
+      "Private": [
+        "Privé"
+      ],
+      "Trash": [
+        "Prullenbak"
+      ],
+      "Auto-Draft": [
+        "Automatisch concept"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User password": [
+        "Gebruikerswachtwoord"
+      ],
+      "User nicename": [
+        "Nicename van gebruiker"
+      ],
+      "Equal to (=)": [
+        "Gelijk aan (=)"
+      ],
+      "Different (!=)": [
+        "Niet gelijk aan (!=)"
+      ],
+      "Less than (<)": [
+        "Kleiner dan (<)"
+      ],
+      "Greater than (>)": [
+        "Groter dan (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "Groter dan of gelijk aan (>=)"
+      ],
+      "Less or equal (<=)": [
+        "Kleiner dan of gelijk aan (<=)"
+      ],
+      "Like": [
+        "Lijkt op (LIKE)"
+      ],
+      "Not like": [
+        "Lijkt niet op (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "Niet in"
+      ],
+      "Between": [
+        "Tussen"
+      ],
+      "Not between": [
+        "Niet tussen"
+      ],
+      "Not exists": [
+        "Bestaat niet"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "Lijkt op (gescheiden door komma's)"
+      ],
+      "Not like (comma separated)": [
+        "Lijkt niet op (gescheiden door komma's)"
+      ],
+      "IN (comma separated)": [
+        "IN (gescheiden door komma's)"
+      ],
+      "Not in (comma separated)": [
+        "Niet in (gescheiden door komma's)"
+      ],
+      "In": [
+        "In"
+      ],
+      "Numeric": [
+        "Numeriek"
+      ],
+      "Binary": [
+        "Binair"
+      ],
+      "Character": [
+        "Teken"
+      ],
+      "Date": [
+        "Datum"
+      ],
+      "Date and time": [
+        "Datum en tijd"
+      ],
+      "Decimal": [
+        "Decimaal"
+      ],
+      "Signed": [
+        "Met teken"
+      ],
+      "Time": [
+        "Tijd"
+      ],
+      "Unsigned": [
+        "Zonder teken"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "ASC"
+      ],
+      "DESC": [
+        "DESC"
+      ],
+      "Author": [
+        "Auteur"
+      ],
+      "Title": [
+        "Titel"
+      ],
+      "Modified": [
+        "Gewijzigd"
+      ],
+      "Rand": [
+        "Willekeurig"
+      ],
+      "Relevance": [
+        "Relevantie"
+      ],
+      "Menu Order": [
+        "Menuvolgorde"
+      ],
+      "Custom Field": [
+        "Aangepast veld"
+      ],
+      "Term taxonomy ID": [
+        "Termtaxonomie-ID"
+      ],
+      "Custom Parameters (%d)": [
+        "Aangepaste parameters (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "Definieer aangepaste parameters voor je endpoint. Met deze aangepaste parameters vang je invoer van eindgebruikers op en gebruik je die in de instellingen van je endpoint."
+      ],
+      "Add new parameter": [
+        "Nieuwe parameter toevoegen"
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "In de basisversie is de uitvoer beperkt tot %d. Neem Pro om onbeperkt velden uit te voeren."
+      ],
+      "Compare": [
+        "Vergelijken"
+      ],
+      "Select a comparison type": [
+        "Selecteer een vergelijkingstype"
+      ],
+      "Query Group": [
+        "Querygroep"
+      ],
+      "Select a group": [
+        "Selecteer een groep"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "Voeg in deze sectie een of meer filters op aangepaste velden toe aan je endpoint. Je kunt een vaste waarde instellen of een al gedefinieerde parameter kiezen."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "Als je voorwaarden wilt groeperen, maak dan een querygroep en koppel daarna je metavelden eraan."
+      ],
+      "Add custom field filter": [
+        "Filter op aangepast veld toevoegen"
+      ],
+      "Conditional Display": [
+        "Voorwaardelijke weergave"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "Je moet ten minste één aangepaste parameter toevoegen om de voorwaardelijke functie te gebruiken"
+      ],
+      "Conditional Parameter": [
+        "Voorwaardelijke parameter"
+      ],
+      "Conditional value": [
+        "Voorwaardelijke waarde"
+      ],
+      "Strip HTML tags": [
+        "HTML-tags verwijderen"
+      ],
+      "Trim the text": [
+        "Witruimte aan begin en einde verwijderen"
+      ],
+      "Dynamic Value": [
+        "Dynamische waarde"
+      ],
+      "Select a dynamic field": [
+        "Selecteer een dynamisch veld"
+      ],
+      "Select a post type": [
+        "Selecteer een berichttype"
+      ],
+      "Select a status": [
+        "Selecteer een status"
+      ],
+      "Roles": [
+        "Rollen"
+      ],
+      "Select a role": [
+        "Selecteer een rol"
+      ],
+      "Display Users": [
+        "Gebruikers weergeven"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "Gebruik deze actie wanneer je gebruikers en gebruikersmetavelden wilt uitvoeren."
+      ],
+      "Term group": [
+        "Termgroep"
+      ],
+      "Taxonomy ID": [
+        "Taxonomie-ID"
+      ],
+      "Description": [
+        "Beschrijving"
+      ],
+      "Basic Information": [
+        "Basisinformatie"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "Stel de basisgegevens van het REST-verzoek in, zoals methode en authenticatietype."
+      ],
+      "Create": [
+        "Aanmaken"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het aanmaken van een bericht"
+      ],
+      "Display": [
+        "Weergeven"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het weergeven van berichten"
+      ],
+      "Edit": [
+        "Bewerken"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het bewerken van een bericht"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het aanmaken van taxonomietermen"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het weergeven van taxonomietermen"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het aanmaken van gebruikers"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het weergeven van gebruikers"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het bewerken van gebruikers"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het invoegen van gegevens in willekeurige aangepaste databasetabellen"
+      ],
+      "Delete": [
+        "Verwijderen"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het verwijderen van gegevens uit aangepaste databasetabellen"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het weergeven van gegevens uit je aangepaste databasetabellen"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "Gebruik deze actie als je een endpoint wilt maken voor het bewerken van gegevens uit aangepaste databasetabellen"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "Met deze actie kun je aangepaste SQL-query's uitvoeren om tabelitems weer te geven, bij te werken, aan te maken of te verwijderen"
+      ],
+      "REST API call": [
+        "REST API-aanroep"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "Endpointtype"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "Hier bepaal je de kern van je endpoint. Met deze optie ontgrendel je functies die bedoeld zijn voor een bepaald soort endpoint."
+      ],
+      "Posts": [
+        "Berichten"
+      ],
+      "Taxonomies": [
+        "Taxonomieën"
+      ],
+      "Users": [
+        "Gebruikers"
+      ],
+      "Custom Table": [
+        "Aangepaste tabel"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "Geavanceerd"
+      ],
+      "Request Header": [
+        "Verzoekheader"
+      ],
+      "Header name": [
+        "Headernaam"
+      ],
+      "Request Headers": [
+        "Verzoekheaders"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "Hier kun je headers voor je verzoek instellen. Als je authenticatieheaders moet meesturen, doe je dat hier."
+      ],
+      "Add a request header": [
+        "Verzoekheader toevoegen"
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "Voeg in deze sectie een of meer aangepaste taxonomiefilters toe aan je endpoint. Je kunt een vaste waarde instellen of een al gedefinieerde parameter kiezen."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "Als je voorwaarden wilt groeperen, maak dan een querygroep en koppel daarna je termen eraan."
+      ],
+      "Add term filter": [
+        "Termfilter toevoegen"
+      ],
+      "Please choose a table first!": [
+        "Kies eerst een tabel!"
+      ],
+      "Create Posts": [
+        "Berichten aanmaken"
+      ],
+      "Do you to append it to already associated terms?": [
+        "Wil je dit toevoegen aan de al gekoppelde termen?"
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "In de basisversie is het aantal aangepaste URL-parameters dat je kunt toevoegen beperkt tot %d. Neem Pro om onbeperkt aangepaste URL-parameters toe te voegen."
+      ],
+      "Namespace:": [
+        "Namespace:"
+      ],
+      "For example: v1/my-company": [
+        "Bijvoorbeeld: v1/my-company"
+      ],
+      "Route Name:": [
+        "Routenaam:"
+      ],
+      "For example: products/list": [
+        "Bijvoorbeeld: products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "URL van aangepast endpoint (na opslaan):"
+      ],
+      "Loading more options...": [
+        "Meer opties laden..."
+      ],
+      "User Password": [
+        "Gebruikerswachtwoord"
+      ],
+      "Edit User": [
+        "Gebruiker bewerken"
+      ],
+      "Everyone is allowed": [
+        "Iedereen heeft toegang"
+      ],
+      "Define the privacy": [
+        "Privacy instellen"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "Is dit endpoint beveiligd? Zo ja, kies wie er toegang toe heeft."
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "Houd er rekening mee dat je een plugin van derden nodig hebt om het authenticatieproces te beheren."
+      ],
+      "Edit Custom Table": [
+        "Aangepaste tabel bewerken"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Je moet zeker weten wat je doet. Met dit endpoint kun je zowel afzonderlijke items als reeksen items in elke databasetabel bijwerken, zelfs in de standaardtabellen van WordPress. Let daarom vooral op de sectie Filters en maak altijd een back-up van de database."
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "Gebruik deze actie wanneer je gegevens uit een aangepaste databasetabel wilt bewerken."
+      ],
+      "Delete Custom Table": [
+        "Verwijderen uit aangepaste tabel"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Je moet zeker weten wat je doet. Met dit endpoint kun je zowel afzonderlijke items als reeksen items uit elke databasetabel verwijderen, zelfs uit de standaardtabellen van WordPress. Let daarom vooral op de sectie Filters en maak altijd een back-up van de database."
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "Gebruik deze actie wanneer je items uit een aangepaste databasetabel wilt verwijderen."
+      ],
+      "Group": [
+        "Groep"
+      ],
+      "Group name": [
+        "Groepsnaam"
+      ],
+      "Relation": [
+        "Relatie"
+      ],
+      "Query Groups (%d)": [
+        "Querygroepen (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "Querygroepen worden gebruikt om metavelden te groeperen, zodat je geneste queryniveaus kunt maken."
+      ],
+      "Add a group": [
+        "Groep toevoegen"
+      ],
+      "Term name": [
+        "Termnaam"
+      ],
+      "Term slug": [
+        "Term-slug"
+      ],
+      "Term description": [
+        "Termbeschrijving"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "Verfijn in deze sectie je query door filters voor de tabelkolommen toe te voegen."
+      ],
+      "Relation Type:": [
+        "Relatietype:"
+      ],
+      "cap": [
+        "bevoegdheid"
+      ],
+      "params:": [
+        "parameters:"
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

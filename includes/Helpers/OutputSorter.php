@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class OutputSorter
 {
     public static function sort($arr)
@@ -13,8 +17,8 @@ class OutputSorter
                 return 0;
             }
 
-            $positionA = (int) (FieldValueParser::getFieldValue($a['fields'], 'position') ?: 999);
-            $positionB = (int) (FieldValueParser::getFieldValue($b['fields'], 'position') ?: 999);
+            $positionA = (int) (($a['order'] ?? '') !== '' ? $a['order'] : 999);
+            $positionB = (int) (($b['order'] ?? '') !== '' ? $b['order'] : 999);
 
             if ($positionA === $positionB) {
                 return 0;

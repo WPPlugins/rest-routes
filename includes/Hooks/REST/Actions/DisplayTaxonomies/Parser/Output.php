@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayTaxonomies\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Helpers\OutputSorter;
 use RestRoutes\Helpers\ParameterConditionalChecker;
@@ -11,7 +15,7 @@ use WP_REST_Request;
 
 class Output
 {
-    const DEFAULT_FIELDS_WP_POST
+    public const DEFAULT_FIELDS_WP_POST
         = array(
             'term_id',
             'name',

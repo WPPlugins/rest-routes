@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\CreatePosts;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class PostCreation
 {
     public function create($endpoint, \WP_REST_Request $request_data)

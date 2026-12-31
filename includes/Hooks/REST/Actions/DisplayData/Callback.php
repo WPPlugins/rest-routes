@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\IQueryBuilder;
 use RestRoutes\Hooks\REST\Actions\IRouteCallback;

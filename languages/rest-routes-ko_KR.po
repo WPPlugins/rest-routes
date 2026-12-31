@@ -1,0 +1,3328 @@
+# Copyright (C) 2026 Rest Routes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rest Routes 5.6.0\n"
+"Report-Msgid-Bugs-To: https://www.restroutes.com\n"
+"POT-Creation-Date: 2026-12-31T08:32:30+00:00\n"
+"PO-Revision-Date: 2026-12-31 08:14+0000\n"
+"Last-Translator: Rest Routes\n"
+"Language-Team: Rest Routes\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: rest-routes\n"
+"X-Generator: rest-routes i18n-json-to-po\n"
+
+#. Plugin Name of the plugin
+#: rest-routes.php:3
+msgid "Rest Routes – Custom Endpoints for the REST API"
+msgstr "Rest Routes – REST API용 사용자 정의 엔드포인트"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: rest-routes.php:4 rest-routes.php:7
+msgid "https://www.restroutes.com"
+msgstr "https://www.restroutes.com"
+
+#. Description of the plugin
+#: rest-routes.php:5
+msgid ""
+"Extend the WordPress REST API by creating unlimited advanced custom routes "
+"for your site."
+msgstr ""
+"고급 사용자 정의 라우트를 무제한으로 만들어 사이트의 WordPress REST API를 확"
+"장하세요."
+
+#. Author of the plugin
+#: rest-routes.php:6 includes/Hooks/Abilities/Registration.php:42
+#: includes/Hooks/Menu/Admin.php:35
+msgid "Rest Routes"
+msgstr "Rest Routes"
+
+#: includes/AI/Providers/AnthropicProvider.php:73
+msgid "Anthropic request failed."
+msgstr "Anthropic 요청에 실패했습니다."
+
+#: includes/AI/Providers/AnthropicProvider.php:90
+#: includes/AI/Providers/OpenAIProvider.php:77
+#: includes/AI/Providers/OpenAIProvider.php:128
+msgid "The AI provider returned an empty response."
+msgstr "AI 제공업체가 빈 응답을 반환했습니다."
+
+#: includes/AI/Providers/AnthropicProvider.php:102
+#: includes/AI/Providers/OpenAIProvider.php:174
+msgid "The AI provider returned invalid JSON."
+msgstr "AI 제공업체가 잘못된 JSON을 반환했습니다."
+
+#: includes/AI/Providers/OpenAIProvider.php:63
+#: includes/AI/Providers/OpenAIProvider.php:119
+msgid "OpenAI request failed."
+msgstr "OpenAI 요청에 실패했습니다."
+
+#: includes/AI/RouteGenerator.php:72
+msgid ""
+"You must consent to sending prompts and site context to your configured AI "
+"provider."
+msgstr ""
+"프롬프트와 사이트 컨텍스트를 설정한 AI 제공업체로 전송하는 데 동의해야 합니"
+"다."
+
+#: includes/AI/RouteGenerator.php:85
+msgid "Configure an AI API key before generating routes."
+msgstr "라우트를 생성하기 전에 AI API 키를 설정하세요."
+
+#: includes/AI/RouteGenerator.php:94
+msgid "AI generation rate limit exceeded. Try again later."
+msgstr "AI 생성 요청 한도를 초과했습니다. 잠시 후 다시 시도하세요."
+
+#: includes/AI/RouteGenerator.php:160
+msgid "AI generation failed after retries."
+msgstr "여러 번 다시 시도했지만 AI 생성에 실패했습니다."
+
+#: includes/Authoring/RouteRepository.php:80
+msgid "Route not found."
+msgstr "라우트를 찾을 수 없습니다."
+
+#: includes/Authoring/RouteRepository.php:238
+msgid "A route with this namespace and name already exists."
+msgstr "이 네임스페이스와 이름을 가진 라우트가 이미 있습니다."
+
+#: includes/Hooks/Abilities/Registration.php:43
+msgid "Author and validate custom REST API routes."
+msgstr "사용자 정의 REST API 라우트를 작성하고 검증합니다."
+
+#: includes/Hooks/Abilities/Registration.php:63
+msgid "Get Rest Routes schema"
+msgstr "Rest Routes 스키마 가져오기"
+
+#: includes/Hooks/Abilities/Registration.php:64
+msgid "Returns the JSON Schema for rest_route_settings."
+msgstr "rest_route_settings의 JSON Schema를 반환합니다."
+
+#: includes/Hooks/Abilities/Registration.php:93
+msgid "Validate Rest Routes config"
+msgstr "Rest Routes 구성 검증"
+
+#: includes/Hooks/Abilities/Registration.php:94
+msgid "Dry-run validation of a rest_route_settings object."
+msgstr "rest_route_settings 객체를 시험 실행으로 검증합니다."
+
+#: includes/Hooks/Abilities/Registration.php:136
+msgid "List Rest Routes"
+msgstr "Rest Routes 목록"
+
+#: includes/Hooks/Abilities/Registration.php:137
+msgid "List custom routes (id, namespace, routeName, enabled)."
+msgstr ""
+"사용자 정의 라우트 목록을 표시합니다 (id, namespace, routeName, enabled)."
+
+#: includes/Hooks/Abilities/Registration.php:159
+msgid "Get Rest Route"
+msgstr "Rest Route 가져오기"
+
+#: includes/Hooks/Abilities/Registration.php:160
+msgid "Fetch full settings for a route by ID."
+msgstr "ID로 라우트의 전체 설정을 가져옵니다."
+
+#: includes/Hooks/Abilities/Registration.php:189
+msgid "Get Rest Routes site context"
+msgstr "Rest Routes 사이트 컨텍스트 가져오기"
+
+#: includes/Hooks/Abilities/Registration.php:190
+msgid "Post types, taxonomies, and hints for route generation."
+msgstr "라우트 생성에 사용되는 글 유형, 택소노미, 힌트입니다."
+
+#: includes/Hooks/Abilities/Registration.php:212
+msgid "Create Rest Route"
+msgstr "Rest Route 만들기"
+
+#: includes/Hooks/Abilities/Registration.php:213
+msgid "Create a validated custom route from rest_route_settings JSON."
+msgstr "rest_route_settings JSON으로 검증된 사용자 정의 라우트를 만듭니다."
+
+#: includes/Hooks/Abilities/Registration.php:247
+msgid "Update Rest Route"
+msgstr "Rest Route 업데이트"
+
+#: includes/Hooks/Abilities/Registration.php:248
+msgid "Update a route with validated rest_route_settings JSON."
+msgstr "검증된 rest_route_settings JSON으로 라우트를 업데이트합니다."
+
+#: includes/Hooks/CLI/Commands.php:113
+msgid "Valid."
+msgstr "유효합니다."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:159
+#, php-format
+msgid "Created route %d."
+msgstr "%d번 라우트를 만들었습니다."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:194
+#, php-format
+msgid "Updated route %d."
+msgstr "%d번 라우트를 업데이트했습니다."
+
+#: includes/Hooks/CLI/Commands.php:209
+msgid "Missing capability rest_routes_manage_routes."
+msgstr "rest_routes_manage_routes 권한이 없습니다."
+
+#: includes/Hooks/CLI/Commands.php:231
+msgid "This command requires Rest Routes Pro."
+msgstr "이 명령을 사용하려면 Rest Routes Pro가 필요합니다."
+
+#: includes/Hooks/CLI/Commands.php:244
+msgid "Pass --file=path/to/route.json"
+msgstr "--file=path/to/route.json 옵션을 전달하세요"
+
+#. translators: %s: file path
+#: includes/Hooks/CLI/Commands.php:253
+#, php-format
+msgid "File is not readable: %s"
+msgstr "파일을 읽을 수 없습니다: %s"
+
+#: includes/Hooks/CLI/Commands.php:262
+msgid "Invalid JSON in file."
+msgstr "파일의 JSON이 잘못되었습니다."
+
+#: includes/Hooks/Menu/Admin.php:32
+msgid "Rest Routes Pro"
+msgstr "Rest Routes Pro"
+
+#: includes/Hooks/Menu/Admin.php:56
+msgid "Rest Routes: Routes"
+msgstr "Rest Routes: 라우트"
+
+#: includes/Hooks/Menu/Admin.php:57
+msgid "Routes"
+msgstr "라우트"
+
+#: includes/Hooks/Menu/Admin.php:67
+msgid "Rest Routes: Add New Route"
+msgstr "Rest Routes: 새 라우트 추가"
+
+#: includes/Hooks/Menu/Admin.php:68 includes/Hooks/Menu/Admin.php:141
+#: includes/Hooks/PostType/Registration.php:29
+msgid "Add New Route"
+msgstr "새 라우트 추가"
+
+#: includes/Hooks/Menu/Admin.php:78 includes/Hooks/Menu/Admin.php:79
+msgid "Rest Routes: Edit Route"
+msgstr "Rest Routes: 라우트 편집"
+
+#. translators: %s: plugin name (Rest Routes or Rest Routes Pro).
+#: includes/Hooks/Menu/Admin.php:102
+#, php-format
+msgid "Welcome to %s"
+msgstr "%s에 오신 것을 환영합니다"
+
+#. translators: 1: documentation URL, 2: contact page URL.
+#: includes/Hooks/Menu/Admin.php:108
+#, php-format
+msgid ""
+"All the features are fully covered in our <a href=\"%1$s\" "
+"target=\"_blank\">Documentation</a>. If you need any further assistance you "
+"can reach us through the <a href=\"%2$s\" target=\"_blank\">Contact Us</a> "
+"page or writing to hello@restroutes.com."
+msgstr ""
+"모든 기능은 <a href=\"%1$s\" target=\"_blank\">문서</a>에서 자세히 설명하고 "
+"있습니다. 추가 지원이 필요하면 <a href=\"%2$s\" target=\"_blank\">문의하기</"
+"a> 페이지를 이용하거나 hello@restroutes.com으로 메일을 보내주세요."
+
+#. translators: %s: blog URL.
+#: includes/Hooks/Menu/Admin.php:121
+#, php-format
+msgid ""
+"Make sure to subscribe to <a href=\"%s\" target=\"_blank\">Our Blog</a> to "
+"receive hints, updates and announcements."
+msgstr ""
+"팁, 업데이트, 공지사항을 받아보려면 <a href=\"%s\" target=\"_blank\">블로그</"
+"a>를 구독하세요."
+
+#: includes/Hooks/Menu/Admin.php:136
+msgid "Manage your routes or create a fresh one."
+msgstr "라우트를 관리하거나 새로 만들어 보세요."
+
+#: includes/Hooks/Menu/Admin.php:143
+msgid "My Routes"
+msgstr "내 라우트"
+
+#: includes/Hooks/Menu/Admin.php:147
+msgid "Front-end Developers"
+msgstr "프런트엔드 개발자"
+
+#: includes/Hooks/Menu/Admin.php:148
+msgid ""
+"If you are a WordPress front-end developer or a mobile developer that uses "
+"WordPress as a back-end service you would take a lot from Rest Routes. You "
+"can build your front-end applications using any framework of your choice "
+"(React, Vue, etc.) and then use Rest Routes to design the custom endpoints "
+"that they will consume without the need of touching PHP code for it."
+msgstr ""
+"WordPress 프런트엔드 개발자이거나 WordPress를 백엔드 서비스로 사용하는 모바"
+"일 개발자라면 Rest Routes에서 많은 도움을 받을 수 있습니다. 원하는 프레임워크"
+"(React, Vue 등)로 프런트엔드 애플리케이션을 만든 다음, PHP 코드를 건드리지 않"
+"고 Rest Routes로 해당 애플리케이션이 사용할 사용자 정의 엔드포인트를 설계할 "
+"수 있습니다."
+
+#: includes/Hooks/Menu/Admin.php:158
+msgid "Integration with third-party APIs"
+msgstr "타사 API 연동"
+
+#: includes/Hooks/Menu/Admin.php:159
+msgid ""
+"This plugin is recommended for you that is developing WordPress applications "
+"that need to communicate with external servers. You can easily build custom "
+"routes that will both expose data to the third-party server and populate "
+"data into your WordPress application database."
+msgstr ""
+"이 플러그인은 외부 서버와 통신해야 하는 WordPress 애플리케이션을 개발하는 분"
+"께 추천합니다. 타사 서버에 데이터를 노출하고 WordPress 애플리케이션 데이터베"
+"이스에 데이터를 채우는 사용자 정의 라우트를 손쉽게 만들 수 있습니다."
+
+#: includes/Hooks/Menu/Admin.php:167
+msgid "WordPress Headless Applications"
+msgstr "WordPress 헤드리스 애플리케이션"
+
+#: includes/Hooks/Menu/Admin.php:168
+msgid ""
+"If you are simply using the WordPress as a back-end application, which means "
+"that you are not using anything related to the front-end of the WordPress, "
+"such as Themes, then this plugin is fully recommended for you. You can "
+"easily build custom routes that will let you expose your back-end data and "
+"also populate existing database tables."
+msgstr ""
+"WordPress를 백엔드 애플리케이션으로만 사용하는 경우, 즉 테마와 같은 "
+"WordPress 프런트엔드 기능을 전혀 사용하지 않는 경우라면 이 플러그인을 적극 추"
+"천합니다. 백엔드 데이터를 노출하고 기존 데이터베이스 테이블에 데이터를 채우"
+"는 사용자 정의 라우트를 손쉽게 만들 수 있습니다."
+
+#: includes/Hooks/Menu/Admin.php:178
+msgid "Documentation & Help"
+msgstr "문서 및 도움말"
+
+#: includes/Hooks/Menu/Admin.php:183
+msgid "Using the Custom SQL Query endpoint type"
+msgstr "사용자 정의 SQL 쿼리 엔드포인트 유형 사용하기"
+
+#: includes/Hooks/Menu/Admin.php:188
+msgid ""
+"Showing custom post types / custom fields and filtering through URL parameter"
+msgstr "사용자 정의 글 유형 / 사용자 정의 필드 표시 및 URL 매개변수로 필터링"
+
+#: includes/Hooks/Menu/Admin.php:193
+msgid "Creating custom post types / custom fields"
+msgstr "사용자 정의 글 유형 / 사용자 정의 필드 만들기"
+
+#: includes/Hooks/Menu/Admin.php:216
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:36
+#: includes/Hooks/Menu/AiBuilderPage.php:117
+#: includes/Hooks/Menu/AiBuilderPage.php:138
+msgid "AI Route Builder"
+msgstr "AI 라우트 빌더"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:37
+msgid "AI Builder"
+msgstr "AI 빌더"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:88
+msgid "Request failed"
+msgstr "요청 실패"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:89
+msgid "API key is saved (hidden). Enter a new key to replace it."
+msgstr "API 키가 저장되어 있습니다(숨김). 교체하려면 새 키를 입력하세요."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:93
+msgid "No API key saved yet."
+msgstr "저장된 API 키가 없습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:94
+msgid "Saving…"
+msgstr "저장 중…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:95
+msgid "Saved."
+msgstr "저장했습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:96
+msgid "Generating…"
+msgstr "생성 중…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:97
+msgid "Preview ready."
+msgstr "미리보기가 준비되었습니다."
+
+#. translators: %d: saved route post ID
+#: includes/Hooks/Menu/AiBuilderPage.php:99
+#, php-format
+msgid "Saved route #%d."
+msgstr "라우트 #%d을(를) 저장했습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:100
+msgid "enabled:"
+msgstr "사용:"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:110
+msgid "You do not have permission to access this page."
+msgstr "이 페이지에 접근할 권한이 없습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:119
+msgid "The AI Route Builder is available in Rest Routes Pro."
+msgstr "AI 라우트 빌더는 Rest Routes Pro에서 사용할 수 있습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:131
+msgid ""
+"GET published products, filter by category slug param, return title and "
+"featured image; require edit_posts"
+msgstr ""
+"게시된 상품을 GET으로 가져오고, 카테고리 슬러그 매개변수로 필터링하여 제목과 "
+"특성 이미지를 반환. edit_posts 권한 필요"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:142
+msgid ""
+"Describe the endpoint you want. Preview the validated JSON, then save. "
+"Custom SQL is never generated."
+msgstr ""
+"원하는 엔드포인트를 설명하세요. 검증된 JSON을 미리 본 다음 저장할 수 있습니"
+"다. 사용자 정의 SQL은 절대 생성되지 않습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:156
+msgid "Provider settings (BYO key)"
+msgstr "제공업체 설정(자체 키 사용)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:161
+msgid ""
+"Keys are encrypted at rest and never sent back to the browser after save. "
+"Prompts go only to the provider you configure — Rest Routes does not host an "
+"LLM proxy."
+msgstr ""
+"키는 암호화하여 저장되며 저장 후에는 브라우저로 다시 전송되지 않습니다. 프롬"
+"프트는 설정한 제공업체에만 전송됩니다. Rest Routes는 LLM 프록시를 운영하지 않"
+"습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:172
+msgid "Provider"
+msgstr "제공업체"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:179
+msgid "OpenAI-compatible"
+msgstr "OpenAI 호환"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:186
+msgid "Anthropic"
+msgstr "Anthropic"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:194
+msgid "Model"
+msgstr "모델"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:209
+msgid "Base URL (optional)"
+msgstr "기본 URL(선택 사항)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:224
+msgid "API key"
+msgstr "API 키"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:239
+msgid "Consent"
+msgstr "동의"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:246
+msgid ""
+"I understand prompts and site context (post types, taxonomies) will be sent "
+"to my configured AI provider."
+msgstr ""
+"프롬프트와 사이트 컨텍스트(글 유형, 택소노미)가 설정한 AI 제공업체로 전송된다"
+"는 것을 이해했습니다."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:262
+msgid "Save AI settings"
+msgstr "AI 설정 저장"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:269
+msgid "Build with AI"
+msgstr "AI로 만들기"
+
+#. translators: %d: route ID
+#: includes/Hooks/Menu/AiBuilderPage.php:275
+#, php-format
+msgid ""
+"Iterating on route #%d. Clear the route ID below to create a new route "
+"instead."
+msgstr ""
+"라우트 #%d을(를) 수정하는 중입니다. 새 라우트를 만들려면 아래의 라우트 ID를 "
+"지우세요."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:287
+msgid "Existing route ID (optional)"
+msgstr "기존 라우트 ID(선택 사항)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:302
+msgid "Describe the route"
+msgstr "라우트 설명"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:317
+msgid "Generate preview"
+msgstr "미리보기 생성"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:322
+msgid "Preview"
+msgstr "미리보기"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:327
+msgid "View JSON"
+msgstr "JSON 보기"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:337
+msgid "Save route"
+msgstr "라우트 저장"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:345
+msgid "Open in visual editor"
+msgstr "비주얼 편집기에서 열기"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:386
+msgid "Want help authoring this route?"
+msgstr "이 라우트를 작성하는 데 도움이 필요하신가요?"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:388
+msgid "Edit with AI"
+msgstr "AI로 편집"
+
+#: includes/Hooks/PostType/Registration.php:24
+msgctxt "post type general name"
+msgid "Routes"
+msgstr "라우트"
+
+#: includes/Hooks/PostType/Registration.php:25
+msgctxt "post type singular name"
+msgid "Route"
+msgstr "라우트"
+
+#: includes/Hooks/PostType/Registration.php:26
+msgctxt "admin menu"
+msgid "Routes"
+msgstr "라우트"
+
+#: includes/Hooks/PostType/Registration.php:27
+msgctxt "add new on admin bar"
+msgid "Route"
+msgstr "라우트"
+
+#: includes/Hooks/PostType/Registration.php:28
+msgctxt "book"
+msgid "Add New"
+msgstr "새로 추가"
+
+#: includes/Hooks/PostType/Registration.php:30
+msgid "New Route"
+msgstr "새 라우트"
+
+#: includes/Hooks/PostType/Registration.php:31
+msgid "Edit Route"
+msgstr "라우트 편집"
+
+#: includes/Hooks/PostType/Registration.php:32
+msgid "View Route"
+msgstr "라우트 보기"
+
+#: includes/Hooks/PostType/Registration.php:33
+msgid "All Routes"
+msgstr "모든 라우트"
+
+#: includes/Hooks/PostType/Registration.php:34
+msgid "Search Routes"
+msgstr "라우트 검색"
+
+#: includes/Hooks/PostType/Registration.php:35
+msgid "Parent Routes:"
+msgstr "상위 라우트:"
+
+#: includes/Hooks/PostType/Registration.php:36
+msgid "No routes found."
+msgstr "라우트를 찾을 수 없습니다."
+
+#: includes/Hooks/PostType/Registration.php:37
+msgid "No routes found in Trash."
+msgstr "휴지통에 라우트가 없습니다."
+
+#: includes/Hooks/PostType/Registration.php:42
+msgid "Description."
+msgstr "설명."
+
+#: includes/Hooks/PostType/RouteDuplication.php:42
+msgid "Duplicate this item"
+msgstr "이 항목 복제"
+
+#: includes/Hooks/PostType/RouteDuplication.php:43
+msgid "Duplicate"
+msgstr "복제"
+
+#: includes/Hooks/PostType/RouteDuplication.php:52
+msgid "Sorry, you are not allowed to duplicate routes."
+msgstr "라우트를 복제할 권한이 없습니다."
+
+#: includes/Hooks/PostType/RouteDuplication.php:61
+msgid "No post to duplicate has been supplied!"
+msgstr "복제할 글이 지정되지 않았습니다!"
+
+#: includes/Hooks/PostType/RouteDuplication.php:83
+msgid "Invalid route to duplicate."
+msgstr "복제할 수 없는 잘못된 라우트입니다."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:33
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:32
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:32
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:31
+#: includes/Hooks/REST/Actions/DeleteCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/DisplayCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:34
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:31
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:33
+msgid "Endpoint could not be found"
+msgstr "엔드포인트를 찾을 수 없습니다"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:44
+msgid ""
+"There was a problem while trying to insert a new entity. Please double-check "
+"your custom route settings and see if you are not missing something."
+msgstr ""
+"새 항목을 삽입하는 중 문제가 발생했습니다. 사용자 정의 라우트 설정을 다시 확"
+"인하고 누락된 것이 없는지 살펴보세요."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:35
+#: includes/Hooks/REST/Actions/DisplayCustomTable/QueryBuilder.php:47
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:34
+msgid "Please choose a valid table."
+msgstr "올바른 테이블을 선택하세요."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:52
+msgid "Please provide at least one valid column to insert."
+msgstr "삽입할 올바른 열을 하나 이상 지정하세요."
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:45
+msgid "Post could not be created"
+msgstr "글을 만들 수 없습니다"
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:82
+msgid "Post created"
+msgstr "글을 만들었습니다"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:54
+msgid "Taxonomy term could not be created"
+msgstr "택소노미 텀을 만들 수 없습니다"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:82
+msgid "Taxonomy created"
+msgstr "택소노미를 만들었습니다"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:48
+msgid "User could not be created"
+msgstr "사용자를 만들 수 없습니다"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:68
+msgid "User created"
+msgstr "사용자를 만들었습니다"
+
+#: includes/Hooks/REST/Actions/CreateUsers/UserCreation.php:39
+msgid "Password is a required parameter"
+msgstr "비밀번호는 필수 매개변수입니다"
+
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:75
+msgid "Multiple SQL statements are not allowed."
+msgstr "여러 개의 SQL 문은 허용되지 않습니다."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:35
+msgid ""
+"You want to delete items from a custom table but forgot to choose a valid "
+"table."
+msgstr ""
+"사용자 정의 테이블에서 항목을 삭제하려 하지만 올바른 테이블을 선택하지 않았습"
+"니다."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:49
+msgid "Delete requires at least one WHERE filter."
+msgstr "삭제하려면 WHERE 필터가 하나 이상 필요합니다."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:58
+msgid "No data has been updated"
+msgstr "업데이트된 데이터가 없습니다"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:44
+msgid "Please provide at least one column to update."
+msgstr "업데이트할 열을 하나 이상 지정하세요."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:56
+msgid "Update requires at least one WHERE filter."
+msgstr "업데이트하려면 WHERE 필터가 하나 이상 필요합니다."
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:46
+msgid "Post could not be updated"
+msgstr "글을 업데이트할 수 없습니다"
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:78
+msgid "Post updated"
+msgstr "글을 업데이트했습니다"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:43
+msgid "User could not be updated"
+msgstr "사용자를 업데이트할 수 없습니다"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:63
+msgid "User updated"
+msgstr "사용자를 업데이트했습니다"
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:56
+msgid "Invalid HTTP method configured for REST API call."
+msgstr "REST API 호출에 설정된 HTTP 메서드가 잘못되었습니다."
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:64
+msgid "Invalid or disallowed outbound URL configured for REST API call."
+msgstr "REST API 호출에 설정된 외부 URL이 잘못되었거나 허용되지 않습니다."
+
+#: includes/Hooks/REST/AuthoringController.php:209
+msgid "Sorry, you are not allowed to manage Rest Routes."
+msgstr "Rest Routes를 관리할 권한이 없습니다."
+
+#: includes/Hooks/REST/AuthoringController.php:228
+msgid ""
+"Creating and updating routes via the authoring API requires Rest Routes Pro."
+msgstr ""
+"작성 API를 통해 라우트를 만들고 업데이트하려면 Rest Routes Pro가 필요합니다."
+
+#: includes/Hooks/REST/AuthoringController.php:328
+msgid "Pass confirm=1 to apply updates via the authoring API."
+msgstr "작성 API를 통해 업데이트를 적용하려면 confirm=1을 전달하세요."
+
+#: includes/Hooks/REST/AuthoringController.php:429
+msgid "Prompt is required."
+msgstr "프롬프트를 입력해야 합니다."
+
+#: includes/Hooks/REST/AuthoringController.php:496
+msgid "AI Builder requires Pro."
+msgstr "AI 빌더를 사용하려면 Pro가 필요합니다."
+
+#: includes/Hooks/REST/CustomTables.php:92
+msgid "Sorry, you are not allowed to access custom table schema."
+msgstr "사용자 정의 테이블 스키마에 접근할 권한이 없습니다."
+
+#: includes/Hooks/REST/NewRoute.php:97
+msgid "Sorry, you are not allowed to view routes."
+msgstr "라우트를 볼 권한이 없습니다."
+
+#: includes/Hooks/REST/NewRoute.php:105
+msgid "Sorry, you are not allowed to create new routes."
+msgstr "새 라우트를 만들 권한이 없습니다."
+
+#: includes/Hooks/REST/NewRoute.php:114
+msgid "Cannot create existing route."
+msgstr "이미 있는 라우트는 만들 수 없습니다."
+
+#: includes/Hooks/REST/NewRoute.php:123
+msgid "Invalid settings"
+msgstr "잘못된 설정"
+
+#: includes/Repository/CustomTable.php:103
+msgid "Invalid table name."
+msgstr "테이블 이름이 잘못되었습니다."
+
+#: includes/Repository/CustomTable.php:113
+msgid "Table is not in the allowlist of known tables."
+msgstr "테이블이 알려진 테이블의 허용 목록에 없습니다."
+
+#: includes/Schema/RouteSettingsValidator.php:35
+msgid "Route settings must be an object."
+msgstr "라우트 설정은 객체여야 합니다."
+
+#: includes/Schema/RouteSettingsValidator.php:102
+msgid "Route settings failed schema validation."
+msgstr "라우트 설정이 스키마 검증에 실패했습니다."
+
+#: assets/ai-builder/ai-builder.js:131
+msgid "cap"
+msgstr "권한"
+
+#: assets/ai-builder/ai-builder.js:135
+msgid "params:"
+msgstr "매개변수:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:14
+msgid "Namespace:"
+msgstr "네임스페이스:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:21
+msgid "For example: v1/my-company"
+msgstr "예: v1/my-company"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:25
+msgid "Route Name:"
+msgstr "라우트 이름:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:32
+msgid "For example: products/list"
+msgstr "예: products/list"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:36
+msgid "Custom endpoint URL (after save):"
+msgstr "사용자 정의 엔드포인트 URL(저장 후):"
+
+#. translators: %d: maximum custom field filters in free
+#: src/js/components/customRoute/ClassicCustomFieldsNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d Custom Field. Get "
+"Pro to add unlimited custom field filters."
+msgstr ""
+"기본 버전에서는 사용자 정의 필드를 %d개만 추가할 수 있습니다. 사용자 정의 필"
+"드 필터를 무제한으로 추가하려면 Pro를 구매하세요."
+
+#. translators: %d: maximum URL custom parameters in free
+#: src/js/components/customRoute/ClassicCustomParametersNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d URL custom "
+"parameter. Get Pro to add unlimited URL custom parameters."
+msgstr ""
+"기본 버전에서는 URL 사용자 정의 매개변수를 %d개만 추가할 수 있습니다. URL 사"
+"용자 정의 매개변수를 무제한으로 추가하려면 Pro를 구매하세요."
+
+#. translators: %d: maximum output fields in free
+#: src/js/components/customRoute/ClassicOutputNotice.js:11
+msgid ""
+"Through the basic version you are limited to output only %d. Get Pro to "
+"output unlimited fields."
+msgstr ""
+"기본 버전에서는 %d개만 출력할 수 있습니다. 필드를 무제한으로 출력하려면 Pro"
+"를 구매하세요."
+
+#: src/js/components/customRoute/customRoute.js:177
+#: src/js/components/customRoute/customRoute.js:224
+msgid "createPost"
+msgstr "createPost"
+
+#: src/js/components/customRoute/customRoute.js:250
+#: src/js/components/customRoute/customRoute.js:258
+msgid "mainRelationType"
+msgstr "mainRelationType"
+
+#: src/js/components/customRoute/customRoute.js:284
+msgid "Switch on/off the whole route"
+msgstr "전체 라우트 켜기/끄기"
+
+#: src/js/components/customRoute/customRoute.js:295
+msgid ""
+"You are using a basic version of Rest Routes. Upgrade now for unlocking all "
+"the powerful features of Rest Routes Pro!"
+msgstr ""
+"Rest Routes 기본 버전을 사용 중입니다. 지금 업그레이드하여 Rest Routes Pro의 "
+"강력한 기능을 모두 사용해 보세요!"
+
+#: src/js/components/customRoute/customRoute.js:301
+msgid "Save"
+msgstr "저장"
+
+#: src/js/components/customRoute/customRoute.js:302
+msgid "Add new endpoint"
+msgstr "새 엔드포인트 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:13
+#: src/js/components/customRoute/Endpoints/Action/Action.js:30
+#: src/js/components/customRoute/Endpoints/Action/Action.js:42
+#: src/js/components/customRoute/Endpoints/Action/Action.js:59
+msgid "Create"
+msgstr "만들기"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:15
+msgid "Use this action if you want to create an endpoint for creating a post"
+msgstr "글을 작성하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:18
+#: src/js/components/customRoute/Endpoints/Action/Action.js:35
+#: src/js/components/customRoute/Endpoints/Action/Action.js:47
+#: src/js/components/customRoute/Endpoints/Action/Action.js:69
+msgid "Display"
+msgstr "표시"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:20
+msgid "Use this action if you want to create an endpoint for displaying posts"
+msgstr "글을 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:23
+#: src/js/components/customRoute/Endpoints/Action/Action.js:52
+#: src/js/components/customRoute/Endpoints/Action/Action.js:74
+msgid "Edit"
+msgstr "편집"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:25
+msgid "Use this action if you want to create an endpoint for editing a post"
+msgstr "글을 편집하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:32
+msgid ""
+"Use this action if you want to create an endpoint for creating taxonomy terms"
+msgstr "택소노미 텀을 만드는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:37
+msgid ""
+"Use this action if you want to create an endpoint for displaying taxonomy "
+"terms"
+msgstr "택소노미 텀을 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:44
+msgid "Use this action if you want to create an endpoint creating users"
+msgstr "사용자를 만드는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:49
+msgid "Use this action if you want to create an endpoint for displaying users"
+msgstr "사용자를 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:54
+msgid "Use this action if you want to create an endpoint for editing users"
+msgstr "사용자를 편집하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:61
+msgid ""
+"Use this action if you want to create an endpoint for inserting data into "
+"any custom database tables"
+msgstr ""
+"사용자 정의 데이터베이스 테이블에 데이터를 삽입하는 엔드포인트를 만들려면 이 "
+"작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:64
+msgid "Delete"
+msgstr "삭제"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:66
+msgid ""
+"Use this action if you want to create an endpoint for deleting data from "
+"custom database tables"
+msgstr ""
+"사용자 정의 데이터베이스 테이블에서 데이터를 삭제하는 엔드포인트를 만들려면 "
+"이 작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:71
+msgid ""
+"Use this action if you want to create an endpoint for displaying data from "
+"your custom database tables"
+msgstr ""
+"사용자 정의 데이터베이스 테이블의 데이터를 표시하는 엔드포인트를 만들려면 이 "
+"작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:76
+#: src/js/components/customRoute/Endpoints/Action/Action.js:88
+msgid ""
+"Use this action if you want to create an endpoint for editing data from "
+"custom database tables"
+msgstr ""
+"사용자 정의 데이터베이스 테이블의 데이터를 편집하는 엔드포인트를 만들려면 이 "
+"작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:81
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:50
+msgid "Custom SQL Query"
+msgstr "사용자 정의 SQL 쿼리"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:83
+msgid ""
+"This action can be used to perform custom SQL queries to display, update, "
+"create or delete table entries"
+msgstr ""
+"이 작업은 사용자 정의 SQL 쿼리를 실행하여 테이블 항목을 표시, 업데이트, 생성 "
+"또는 삭제하는 데 사용할 수 있습니다"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:86
+msgid "REST API call"
+msgstr "REST API 호출"
+
+#. translators: 1: label, 2: value
+#: src/js/components/customRoute/Endpoints/Action/Action.js:109
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:126
+msgid "Endpoint Type"
+msgstr "엔드포인트 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:128
+msgid ""
+"Here is where you define the heart of your endpoint. This option will unlock "
+"you features that are supposed to be used to a particular kind of endpoint."
+msgstr ""
+"여기에서 엔드포인트의 핵심을 정의합니다. 이 옵션에 따라 특정 종류의 엔드포인"
+"트에서 사용하는 기능이 활성화됩니다."
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:130
+msgid "Posts"
+msgstr "글"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:133
+msgid "Taxonomies"
+msgstr "택소노미"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:136
+msgid "Users"
+msgstr "사용자"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:139
+msgid "Custom Table"
+msgstr "사용자 정의 테이블"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:140
+#: src/js/components/customRoute/Endpoints/Action/Action.js:143
+msgid "(PRO)"
+msgstr "(PRO)"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:142
+msgid "Advanced"
+msgstr "고급"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:13
+msgid "Create Entries on Custom Tables"
+msgstr "사용자 정의 테이블에 항목 만들기"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to insert data into any custom "
+"database table."
+msgstr ""
+"사용자 정의 데이터베이스 테이블에 데이터를 삽입하려면 이 작업을 사용하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:60
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:74
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:146
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:192
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:201
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:233
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:251
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:269
+msgid "Value"
+msgstr "값"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:36
+msgid "Type to store"
+msgstr "저장할 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:37
+msgid "Select a data type"
+msgstr "데이터 유형 선택"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:45
+msgid "Default Fields (%d)"
+msgstr "기본 필드 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for define how the columns of the new entry will be "
+"populated on your custom table."
+msgstr ""
+"이 섹션에서는 사용자 정의 테이블의 새 항목에서 열이 채워지는 방식을 정의합니"
+"다."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:62
+msgid "Select a column:"
+msgstr "열 선택:"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:41
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:108
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:228
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:69
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:78
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:63
+msgid "Select a field"
+msgstr "필드 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:75
+msgid "Add a column"
+msgstr "열 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateData.js:11
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:14
+msgid "Create Posts"
+msgstr "글 만들기"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:17
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:16
+msgid ""
+"Use this action if you want to create new posts through this particular "
+"endpoint, as well as taxonomies and custom fields"
+msgstr ""
+"이 엔드포인트를 통해 새 글과 택소노미, 사용자 정의 필드를 만들려면 이 작업을 "
+"사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:94
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:35
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:19
+msgid "Custom field"
+msgstr "사용자 정의 필드"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:120
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:42
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:423
+msgid "Custom field name"
+msgstr "사용자 정의 필드 이름"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:37
+msgid "Custom Fields (%d)"
+msgstr "사용자 정의 필드 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:42
+msgid "Add custom field"
+msgstr "사용자 정의 필드 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:26
+msgid "Post title"
+msgstr "게시물 제목"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:26
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:32
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:27
+msgid "Post content"
+msgstr "게시물 내용"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:28
+msgid "Post excerpt"
+msgstr "게시물 요약"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:30
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:29
+msgid "Post date"
+msgstr "게시물 날짜"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:30
+msgid "Post password"
+msgstr "게시물 비밀번호"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:30
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:31
+msgid "Post parent"
+msgstr "상위 게시물"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:31
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:47
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:32
+msgid "Menu order"
+msgstr "메뉴 순서"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:29
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:37
+msgid "Post author"
+msgstr "글 작성자"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:39
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:38
+msgid "Field type"
+msgstr "필드 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:39
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:155
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:191
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:50
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:40
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:49
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:39
+msgid "Select a field type"
+msgstr "필드 유형 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:61
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:59
+msgid "Add"
+msgstr "추가"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:16
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:16
+msgid "Term"
+msgstr "텀"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:134
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:143
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:179
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:27
+msgid "Taxonomy"
+msgstr "택소노미"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:144
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:180
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:28
+msgid "Select a taxonomy"
+msgstr "택소노미 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:48
+msgid "Custom Field Name"
+msgstr "사용자 정의 필드 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:55
+msgid "Custom Field Value"
+msgstr "사용자 정의 필드 값"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:52
+msgid "Taxonomies (%d)"
+msgstr "택소노미 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:70
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:60
+msgid "Add term"
+msgstr "텀 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:13
+msgid "Create Taxonomies"
+msgstr "택소노미 만들기"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:16
+msgid ""
+"Use this action if you want to create new taxonomies through this particular "
+"endpoint, as well as term fields."
+msgstr ""
+"이 엔드포인트를 통해 새 택소노미와 텀 필드를 만들려면 이 작업을 사용하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:25
+msgid "Term name"
+msgstr "텀 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:26
+msgid "Term slug"
+msgstr "텀 슬러그"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:27
+msgid "Term description"
+msgstr "텀 설명"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:13
+msgid "Create Users"
+msgstr "사용자 만들기"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:16
+msgid "User role"
+msgstr "사용자 역할"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:39
+msgid "User Password"
+msgstr "사용자 비밀번호"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid "This is a dangerous endpoint type!"
+msgstr "위험한 엔드포인트 유형입니다!"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention to the query you are writing, you "
+"may turn your site completely unusable when using wrong queries."
+msgstr ""
+"수행하려는 작업을 정확히 알고 있어야 합니다. 이 엔드포인트는 WordPress 기본 "
+"테이블을 포함한 모든 데이터베이스 테이블에서 단일 항목이나 일정 범위의 항목"
+"을 업데이트할 수 있습니다. 잘못된 쿼리를 사용하면 사이트를 전혀 사용할 수 없"
+"게 될 수 있으므로 작성하는 쿼리에 주의하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"This a very advanced endpoint type. It should be used by developers in order "
+"to write custom SQL queries that will be executed by the endpoint. If you "
+"write a custom SELECT query, the results of the query will be returned."
+msgstr ""
+"매우 고급 수준의 엔드포인트 유형입니다. 엔드포인트가 실행할 사용자 정의 SQL "
+"쿼리를 작성하려는 개발자가 사용해야 합니다. 사용자 정의 SELECT 쿼리를 작성하"
+"면 쿼리 결과가 반환됩니다."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"If you don't know what you are doing, please choose another endpoint type."
+msgstr "무엇을 하는지 잘 모르겠다면 다른 엔드포인트 유형을 선택하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:57
+msgid ""
+"You can use placeholders for replacing URL parameters into your custom SQL "
+"query. For this, you must wrap it with %, like ID = %post_id% - where "
+"post_id is your custom URL parameter for the endpoint."
+msgstr ""
+"자리표시자를 사용하여 URL 매개변수를 사용자 정의 SQL 쿼리에 대입할 수 있습니"
+"다. 매개변수 이름을 %로 감싸야 합니다. 예를 들어 ID = %post_id%에서 post_id"
+"는 엔드포인트의 사용자 정의 URL 매개변수입니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:13
+msgid "Delete Custom Table"
+msgstr "사용자 정의 테이블에서 삭제"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you delete "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"수행하려는 작업을 정확히 알고 있어야 합니다. 이 엔드포인트는 WordPress 기본 "
+"테이블을 포함한 모든 데이터베이스 테이블에서 단일 항목이나 일정 범위의 항목"
+"을 삭제할 수 있습니다. 특히 필터 섹션에 주의하고 항상 데이터베이스를 백업하세"
+"요."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to delete entries from a custom "
+"database table."
+msgstr ""
+"사용자 정의 데이터베이스 테이블에서 항목을 삭제하려면 이 작업을 사용하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:74
+msgid "Compare"
+msgstr "비교"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:75
+msgid "Select a comparison type"
+msgstr "비교 유형 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for refining your query by adding filters for the table "
+"columns."
+msgstr "이 섹션에서 테이블 열에 필터를 추가하여 쿼리를 세분화하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:64
+msgid "Relation Type:"
+msgstr "관계 유형:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:78
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:55
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:514
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:528
+msgid "AND"
+msgstr "AND"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:79
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:56
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:518
+msgid "OR"
+msgstr "OR"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:85
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:117
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:74
+msgid "Add a filter"
+msgstr "필터 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:16
+msgid "Display Custom Table"
+msgstr "사용자 정의 테이블 표시"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:19
+msgid ""
+"This action should be used whenever you want to output data from custom "
+"database tables."
+msgstr ""
+"사용자 정의 데이터베이스 테이블의 데이터를 출력하려면 이 작업을 사용하세요."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:225
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:75
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:60
+msgid "Fields to display in the output: (%d)"
+msgstr "출력에 표시할 필드: (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:53
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:238
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:72
+msgid "Add field"
+msgstr "필드 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:30
+msgid "Table Selection"
+msgstr "테이블 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:32
+msgid "Select a database table:"
+msgstr "데이터베이스 테이블 선택:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:568
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:31
+msgid "Type"
+msgstr "유형"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:54
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:50
+msgid "Query Group"
+msgstr "쿼리 그룹"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:51
+msgid "Select a group"
+msgstr "그룹 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:70
+msgid ""
+"Use this section for adding one or more custom field filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"이 섹션에서 엔드포인트에 사용자 정의 필드 필터를 하나 이상 추가하세요. 고정값"
+"을 설정하거나 이미 정의한 매개변수를 선택할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:72
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your meta fields."
+msgstr ""
+"일부 조건을 묶어야 한다면 쿼리 그룹을 만든 다음 메타 필드를 연결하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:53
+msgid "Main relation type:"
+msgstr "기본 관계 유형:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:83
+msgid "Add custom field filter"
+msgstr "사용자 정의 필드 필터 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:14
+msgid "Post ID"
+msgstr "글 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:29
+msgid "Page ID"
+msgstr "페이지 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:30
+msgid "Page name"
+msgstr "페이지 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:31
+msgid "Post parent ID"
+msgstr "상위 게시물 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:32
+msgid "Post parent ID NOT"
+msgstr "상위 게시물 ID 제외"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:33
+msgid "Post ID NOT"
+msgstr "게시물 ID 제외"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:34
+msgid "Author ID"
+msgstr "작성자 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:35
+msgid "Author name"
+msgstr "작성자 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:36
+msgid "Author name NOT"
+msgstr "작성자 이름 제외"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:37
+msgid "Post search"
+msgstr "게시물 검색"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:40
+msgid "Post date exactly"
+msgstr "정확한 글 작성일"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:61
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:79
+msgid "Value: (YYYY-mm-dd)"
+msgstr "값: (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:83
+msgid "Parameter (YYYY-mm-dd)"
+msgstr "매개변수 (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:70
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:88
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:37
+msgid "Select a parameter"
+msgstr "매개변수 선택"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:58
+msgid "Post date before"
+msgstr "이전에 작성된 글"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:76
+msgid "Post date after"
+msgstr "이후에 작성된 글"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:102
+msgid ""
+"Use this section for adding a filter for one or more default post fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"이 섹션에서 하나 이상의 기본 글 필드에 대한 필터를 추가하세요. 고정값을 설정"
+"하거나 이미 정의한 매개변수를 사용할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:106
+msgid "Select a filter type:"
+msgstr "필터 유형 선택:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:18
+msgid "Display Posts Data"
+msgstr "글 데이터 표시"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:21
+msgid ""
+"This action should be used whenever you want to output posts as well as post "
+"custom fields."
+msgstr "글과 글의 사용자 정의 필드를 출력하려면 이 작업을 사용하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:34
+msgid "Limit & Offset"
+msgstr "제한 및 오프셋"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:35
+msgid ""
+"Use this section for limiting (Limit) the number of items you want to "
+"display and for skipping (Offset) items."
+msgstr ""
+"이 섹션에서 표시할 항목 수를 제한(Limit)하고 항목을 건너뛸 수(Offset) 있습니"
+"다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:36
+msgid ""
+"This section is very useful also in case you want to add pagination to your "
+"endpoint."
+msgstr ""
+"엔드포인트에 페이지네이션을 추가하려는 경우에도 매우 유용한 섹션입니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:40
+msgid "Offset"
+msgstr "오프셋"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:48
+msgid "Items Per Page"
+msgstr "페이지당 항목 수"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:237
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:415
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:524
+#: src/js/store/reducers/subFields.js:99
+msgid "Order by"
+msgstr "정렬 기준"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:216
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:301
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:394
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:503
+#: src/js/store/reducers/subFields.js:78
+msgid "Order"
+msgstr "정렬 순서"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:31
+msgid "Post date GMT"
+msgstr "게시물 날짜(GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:242
+msgid "Post status"
+msgstr "글 상태"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:35
+msgid "Comment status"
+msgstr "댓글 상태"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:36
+msgid "Ping status"
+msgstr "핑 상태"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:38
+msgid "Post name"
+msgstr "게시물 이름(슬러그)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:39
+msgid "To ping"
+msgstr "핑할 대상"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:40
+msgid "Pinged"
+msgstr "핑됨"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:41
+msgid "Post modified"
+msgstr "게시물 수정"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:42
+msgid "Post modified GMT"
+msgstr "게시물 수정(GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:43
+msgid "Post content filtered"
+msgstr "필터링된 게시물 내용"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:45
+msgid "GUID"
+msgstr "GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:46
+msgid "Permalink"
+msgstr "고유주소"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:224
+msgid "Post type"
+msgstr "글 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:49
+msgid "Post mime type"
+msgstr "게시물 MIME 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:50
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:588
+msgid "Comment count"
+msgstr "댓글 수"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:51
+msgid "Post format"
+msgstr "게시물 형식"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:53
+msgid "Parent post: Post ID"
+msgstr "상위 게시물: 게시물 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:54
+msgid "Parent post: Post title"
+msgstr "상위 게시물: 게시물 제목"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:55
+msgid "Parent post: Post author"
+msgstr "상위 게시물: 게시물 작성자"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:56
+msgid "Parent post: Post date"
+msgstr "상위 게시물: 게시물 날짜"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:57
+msgid "Parent post: Post date GMT"
+msgstr "상위 게시물: 게시물 날짜(GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:58
+msgid "Parent post: Post content"
+msgstr "상위 게시물: 게시물 내용"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:59
+msgid "Parent post: Post excerpt"
+msgstr "상위 게시물: 게시물 요약"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:60
+msgid "Parent post: Post status"
+msgstr "상위 게시물: 게시물 상태"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:61
+msgid "Parent post: Comment status"
+msgstr "상위 게시물: 댓글 상태"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:62
+msgid "Parent post: Ping status"
+msgstr "상위 게시물: 핑 상태"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:63
+msgid "Parent post: Post password"
+msgstr "상위 게시물: 게시물 비밀번호"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:64
+msgid "Parent post: Post name"
+msgstr "상위 게시물: 게시물 이름(슬러그)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:65
+msgid "Parent post: To ping"
+msgstr "상위 게시물: 핑할 대상"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:66
+msgid "Parent post: Pinged"
+msgstr "상위 게시물: 핑됨"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:67
+msgid "Parent post: Post modified"
+msgstr "상위 게시물: 게시물 수정"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:68
+msgid "Parent post: Post modified GMT"
+msgstr "상위 게시물: 게시물 수정(GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:69
+msgid "Parent post: Post content filtered"
+msgstr "상위 게시물: 필터링된 게시물 내용"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:70
+msgid "Parent post: Post parent"
+msgstr "상위 게시물: 상위 게시물"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:71
+msgid "Parent post: GUID"
+msgstr "상위 게시물: GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:72
+msgid "Parent post: Permalink"
+msgstr "상위 게시물: 고유주소"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:73
+msgid "Parent post: Menu order"
+msgstr "상위 게시물: 메뉴 순서"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:74
+msgid "Parent post: Post type"
+msgstr "상위 게시물: 게시물 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:75
+msgid "Parent post: Post mime type"
+msgstr "상위 게시물: 게시물 MIME 유형"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:76
+msgid "Parent post: Comment count"
+msgstr "상위 게시물: 댓글 수"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:77
+msgid "Parent post: Post format"
+msgstr "상위 게시물: 게시물 형식"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:81
+msgid "Parent post: Custom field"
+msgstr "상위 글: 사용자 정의 필드"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:107
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:49
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:48
+msgid "Custom field name display"
+msgstr "표시할 사용자 정의 필드 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:114
+msgid "Custom field (Toolset Types)"
+msgstr "사용자 정의 필드 (Toolset Types)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:127
+msgid "Format"
+msgstr "형식"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:154
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:190
+msgid "Fields"
+msgstr "필드"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:162
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:198
+msgid "Term fields (separated by comma)"
+msgstr "텀 필드(쉼표로 구분)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:170
+msgid "Parent post: Taxonomy"
+msgstr "상위 글: 택소노미"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:204
+msgid "Featured image"
+msgstr "대표 이미지"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:205
+msgid "Attached images"
+msgstr "첨부 이미지"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:206
+msgid "Attached audios"
+msgstr "첨부 오디오"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:207
+msgid "Attached videos"
+msgstr "첨부 동영상"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:209
+msgid "Parent post: Featured image"
+msgstr "상위 게시물: 대표 이미지"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:210
+msgid "Parent post: Attached images"
+msgstr "상위 게시물: 첨부 이미지"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:211
+msgid "Parent post: Attached audios"
+msgstr "상위 게시물: 첨부 오디오"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:212
+msgid "Parent post: Attached videos"
+msgstr "상위 게시물: 첨부 동영상"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:24
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:195
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:280
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:373
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:482
+msgid "Pagination"
+msgstr "페이지네이션"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:27
+msgid "Page number"
+msgstr "페이지 번호"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:36
+msgid ""
+"This will add a custom parameter called \"page\" that can be used by you to "
+"connect the field source with this custom parameter."
+msgstr ""
+"\"page\"라는 사용자 정의 매개변수가 추가됩니다. 필드 소스를 이 사용자 정의 매"
+"개변수에 연결하여 사용할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:44
+msgid "Add custom parameter"
+msgstr "사용자 정의 매개변수 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:32
+msgid "Group"
+msgstr "그룹"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:40
+msgid "Group name"
+msgstr "그룹 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:49
+msgid "Relation"
+msgstr "관계"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:62
+msgid "Query Groups (%d)"
+msgstr "쿼리 그룹 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:64
+msgid ""
+"Query Groups are used for grouping meta fields, so you can have nested query "
+"levels."
+msgstr ""
+"쿼리 그룹은 메타 필드를 묶는 데 사용되며, 중첩된 쿼리 단계를 만들 수 있습니"
+"다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:67
+msgid "Add a group"
+msgstr "그룹 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:67
+msgid ""
+"Use this section for adding one or more custom taxonomy filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"이 섹션에서 엔드포인트에 사용자 정의 택소노미 필터를 하나 이상 추가하세요. 고"
+"정값을 설정하거나 이미 정의한 매개변수를 선택할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:69
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your terms."
+msgstr "일부 조건을 묶어야 한다면 쿼리 그룹을 만든 다음 텀을 연결하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:80
+msgid "Add term filter"
+msgstr "텀 필터 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+msgid "Post IDs"
+msgstr "게시물 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Value (separated by comma)"
+msgstr "값(쉼표로 구분)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:113
+msgid "Hide empty"
+msgstr "빈 항목 숨기기"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+msgid "Include term IDs"
+msgstr "포함할 텀 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+msgid "Exclude term IDs"
+msgstr "제외할 텀 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+msgid "Term names"
+msgstr "텀 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+msgid "Term slugs"
+msgstr "텀 슬러그"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Term taxonomy IDs"
+msgstr "텀 택소노미 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:50
+msgid "Hierarchical"
+msgstr "Hierarchical"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:51
+msgid "Search"
+msgstr "검색"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:52
+msgid "Name like"
+msgstr "이름 유사"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:53
+msgid "Description like"
+msgstr "설명 유사"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:54
+msgid "Child of"
+msgstr "하위 항목"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:580
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:626
+msgid "Parent"
+msgstr "상위"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:56
+msgid "Childless"
+msgstr "하위 항목 없음"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:57
+msgid "Cache domain"
+msgstr "캐시 도메인"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:68
+msgid ""
+"Use this section for adding a filter for one or more default taxonomy "
+"fields. You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"이 섹션에서 하나 이상의 기본 택소노미 필드에 대한 필터를 추가하세요. 고정값"
+"을 설정하거나 이미 정의한 매개변수를 사용할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:17
+msgid "Display Taxonomies"
+msgstr "택소노미 표시"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:20
+msgid ""
+"This action should be used whenever you want to output term taxonomies as "
+"well as term meta fields."
+msgstr "택소노미 텀과 텀 메타 필드를 출력하려면 이 작업을 사용하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:26
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:274
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:606
+msgid "Term ID"
+msgstr "텀 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:278
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:292
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:564
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:610
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:30
+msgid "Name"
+msgstr "이름"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:282
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:614
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:622
+msgid "Slug"
+msgstr "슬러그"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:29
+msgid "Term group"
+msgstr "텀 그룹"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:30
+msgid "Taxonomy ID"
+msgstr "택소노미 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:31
+msgid "Description"
+msgstr "설명"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:618
+msgid "Count"
+msgstr "개수"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:29
+msgid "User ID in"
+msgstr "사용자 ID 포함"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:37
+msgid "Roles in"
+msgstr "역할 포함"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:38
+msgid "Blog ID"
+msgstr "블로그 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:39
+msgid "Has Published Posts"
+msgstr "게시된 글 있음"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:40
+msgid "User ID not in"
+msgstr "사용자 ID 제외"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:50
+msgid ""
+"Use this section for adding a filter for one or more default user fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"이 섹션에서 하나 이상의 기본 사용자 필드에 대한 필터를 추가하세요. 고정값을 "
+"설정하거나 이미 정의한 매개변수를 사용할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:17
+msgid "Display Users"
+msgstr "사용자 표시"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:20
+msgid ""
+"This action should be used whenever you want to output users as well as user "
+"meta fields."
+msgstr "사용자와 사용자 메타 필드를 출력하려면 이 작업을 사용하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:58
+msgid "Should skip the first level on arrays"
+msgstr "배열의 첫 번째 단계 건너뛰기"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:59
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:102
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:114
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:129
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:186
+msgid "Select an option"
+msgstr "옵션 선택"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:57
+msgid "Columns (%d)"
+msgstr "열 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:59
+msgid ""
+"Use this section for define how the columns of the custom table will be "
+"updated."
+msgstr ""
+"이 섹션에서는 사용자 정의 테이블의 열이 업데이트되는 방식을 정의합니다."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:14
+msgid "Edit Custom Table"
+msgstr "사용자 정의 테이블 편집"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"수행하려는 작업을 정확히 알고 있어야 합니다. 이 엔드포인트는 WordPress 기본 "
+"테이블을 포함한 모든 데이터베이스 테이블에서 단일 항목이나 일정 범위의 항목"
+"을 업데이트할 수 있습니다. 특히 필터 섹션에 주의하고 항상 데이터베이스를 백업"
+"하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:17
+msgid ""
+"This action should be used whenever you want to edit data from a custom "
+"database table."
+msgstr ""
+"사용자 정의 데이터베이스 테이블의 데이터를 편집하려면 이 작업을 사용하세요."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:47
+msgid "Filters (%d)"
+msgstr "필터 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:49
+msgid "Use this section for refining the entries that will be deleted:"
+msgstr "이 섹션에서 삭제할 항목을 세분화하세요:"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:14
+msgid "Edit Post"
+msgstr "글 편집"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:16
+msgid ""
+"Use this action if you want to edit a post through this particular endpoint, "
+"as well as attached taxonomies and custom fields"
+msgstr ""
+"이 엔드포인트를 통해 글과 연결된 택소노미, 사용자 정의 필드를 편집하려면 이 "
+"작업을 사용하세요"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:54
+msgid "Do you to append it to already associated terms?"
+msgstr "이미 연결된 텀에 추가하시겠습니까?"
+
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:13
+msgid "Edit User"
+msgstr "사용자 편집"
+
+#: src/js/components/customRoute/Endpoints/Action/Field.js:101
+msgid "Loading more options..."
+msgstr "옵션을 더 불러오는 중..."
+
+#: src/js/components/customRoute/Endpoints/Action/FieldGroups.js:87
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:39
+msgid "Remove"
+msgstr "제거"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:23
+msgid "Basic Information"
+msgstr "기본 정보"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:24
+msgid ""
+"Configure the basic information of the REST request, such as method and "
+"authentication type."
+msgstr "메서드와 인증 유형 등 REST 요청의 기본 정보를 설정합니다."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:17
+msgid "Request Header"
+msgstr "요청 헤더"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:23
+msgid "Header name"
+msgstr "헤더 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:39
+msgid "Request Headers"
+msgstr "요청 헤더"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:40
+msgid ""
+"Here you can define headers for your request. If you need to pass "
+"authentication headers then here is the place."
+msgstr ""
+"여기에서 요청의 헤더를 정의할 수 있습니다. 인증 헤더를 전달해야 한다면 여기"
+"에 입력하세요."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:45
+msgid "Add a request header"
+msgstr "요청 헤더 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:23
+msgid "Request Response"
+msgstr "요청 응답"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:26
+msgid "Normal Field"
+msgstr "일반 필드"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:32
+msgid "Field Name"
+msgstr "필드 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:39
+msgid "Field Value"
+msgstr "필드 값"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:16
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:22
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:36
+msgid "Request Body"
+msgstr "요청 본문"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:37
+msgid "Here you can compose the body of the request."
+msgstr "여기에서 요청 본문을 작성할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:42
+msgid "Add request body"
+msgstr "요청 본문 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:17
+msgid "Request Parameter"
+msgstr "요청 매개변수"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:23
+msgid "Parameter Name"
+msgstr "매개변수 이름"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:38
+msgid "Request Parameters"
+msgstr "요청 매개변수"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:39
+msgid ""
+"Here you should define custom query parameters you want to send along with "
+"the request. For this, you should add as many Request Parameters as you wish "
+"in order to compose request URL."
+msgstr ""
+"여기에서 요청과 함께 보낼 사용자 정의 쿼리 매개변수를 정의하세요. 요청 URL을 "
+"구성하는 데 필요한 만큼 요청 매개변수를 추가할 수 있습니다."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:44
+msgid "Add a request parameter"
+msgstr "요청 매개변수 추가"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:18
+msgid "Perform Custom External Requests"
+msgstr "사용자 정의 외부 요청 실행"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:21
+msgid ""
+"Use this action if you want to perform a REST call through your own "
+"endpoint. This can be very handy when you need to notify a third party "
+"service when certain action is done."
+msgstr ""
+"자체 엔드포인트를 통해 REST 호출을 수행하려면 이 작업을 사용하세요. 특정 작업"
+"이 완료되었을 때 타사 서비스에 알려야 하는 경우 매우 유용합니다."
+
+#: src/js/components/customRoute/Endpoints/CustomTableNotice.js:8
+msgid "Please choose a table first!"
+msgstr "먼저 테이블을 선택하세요!"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:27
+msgid "Fixed value"
+msgstr "고정값"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:12
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:30
+msgid "Custom Parameter"
+msgstr "사용자 정의 매개변수"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:17
+msgid "Dynamic"
+msgstr "동적"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:21
+msgid "Request body"
+msgstr "요청 본문"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:37
+msgid "Raw"
+msgstr "원본"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:41
+msgid "JSON"
+msgstr "JSON"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:45
+msgid "Serialized"
+msgstr "직렬화"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:51
+msgid "Current user: id"
+msgstr "현재 사용자: ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:55
+msgid "Current user: login"
+msgstr "현재 사용자: 로그인 아이디"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:59
+msgid "Current user: email"
+msgstr "현재 사용자: 이메일"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:63
+msgid "Current user: first name"
+msgstr "현재 사용자: 이름"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:67
+msgid "Current user: last name"
+msgstr "현재 사용자: 성"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:71
+msgid "Current user: display name"
+msgstr "현재 사용자: 공개 이름"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:75
+msgid "Date (YYYY-mm-dd)"
+msgstr "날짜 (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:79
+msgid "Date (YYYY-mm-dd hh:mm:ss)"
+msgstr "날짜 (YYYY-mm-dd hh:mm:ss)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:83
+msgid "Date: current timestamp"
+msgstr "날짜: 현재 타임스탬프"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:87
+msgid "Day: current day (d)"
+msgstr "일: 오늘 (d)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:91
+msgid "Day: current day text (D)"
+msgstr "일: 오늘의 텍스트 표기 (D)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:95
+msgid "Day (j)"
+msgstr "일 (j)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:99
+msgid "Day (l)"
+msgstr "일 (l)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:103
+msgid "Day (N)"
+msgstr "일 (N)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:107
+msgid "Day (S)"
+msgstr "일 (S)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:111
+msgid "Day (w)"
+msgstr "일 (w)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:115
+msgid "Day (z)"
+msgstr "일 (z)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:120
+msgid "Week (W)"
+msgstr "주 (W)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:125
+msgid "Month (F)"
+msgstr "월 (F)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:129
+msgid "Month (m)"
+msgstr "월 (m)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:133
+msgid "Month (M)"
+msgstr "월 (M)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:137
+msgid "Month (n)"
+msgstr "월 (n)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:141
+msgid "Month (t)"
+msgstr "월 (t)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:146
+msgid "Year (L)"
+msgstr "연도 (L)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:150
+msgid "Year (o)"
+msgstr "연도 (o)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:154
+msgid "Year (Y)"
+msgstr "연도 (Y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:158
+msgid "Year (y)"
+msgstr "연도 (y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:163
+msgid "Time (a)"
+msgstr "시간 (a)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:167
+msgid "Time (A)"
+msgstr "시간 (A)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:171
+msgid "Time (B)"
+msgstr "시간 (B)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:175
+msgid "Time (g)"
+msgstr "시간 (g)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:179
+msgid "Time (G)"
+msgstr "시간 (G)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:183
+msgid "Time (h)"
+msgstr "시간 (h)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:187
+msgid "Time (H)"
+msgstr "시간 (H)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:191
+msgid "Time (i)"
+msgstr "시간 (i)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:195
+msgid "Time (s)"
+msgstr "시간 (s)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:199
+msgid "Time (u)"
+msgstr "시간 (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:204
+msgid "Timezone (e)"
+msgstr "시간대 (e)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:208
+msgid "Timezone (I)"
+msgstr "시간대 (I)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:212
+msgid "Timezone (O)"
+msgstr "시간대 (O)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:216
+msgid "Timezone (P)"
+msgstr "시간대 (P)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:220
+msgid "Timezone (T)"
+msgstr "시간대 (T)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:224
+msgid "Timezone (u)"
+msgstr "시간대 (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:230
+msgid "Yes"
+msgstr "예"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:234
+msgid "No"
+msgstr "아니요"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:241
+msgid "Publish"
+msgstr "공개"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:245
+msgid "Draft"
+msgstr "임시글"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:249
+msgid "Future"
+msgstr "예약됨"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:253
+msgid "Pending"
+msgstr "검토 대기 중"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:257
+msgid "Private"
+msgstr "비공개"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:261
+msgid "Trash"
+msgstr "휴지통"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:265
+msgid "Auto-Draft"
+msgstr "자동 임시글"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:288
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:552
+msgid "ID"
+msgstr "ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:296
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:8
+msgid "User login"
+msgstr "사용자 로그인 아이디"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:300
+msgid "User password"
+msgstr "사용자 비밀번호"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:304
+msgid "User nicename"
+msgstr "사용자 nicename"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:308
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:20
+msgid "User email"
+msgstr "사용자 이메일"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:314
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:380
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:422
+msgid "Equal to (=)"
+msgstr "같음 (=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:318
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:384
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:426
+msgid "Different (!=)"
+msgstr "같지 않음 (!=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:388
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:430
+msgid "Less than (<)"
+msgstr "보다 작음 (<)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:326
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:392
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:434
+msgid "Greater than (>)"
+msgstr "보다 큼 (>)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:396
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:438
+msgid "Greater or equal than (>=)"
+msgstr "크거나 같음 (>=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:334
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:400
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:442
+msgid "Less or equal (<=)"
+msgstr "작거나 같음 (<=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:338
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:446
+msgid "Like"
+msgstr "유사 (LIKE)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:342
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:450
+msgid "Not like"
+msgstr "유사하지 않음 (NOT LIKE)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:346
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:524
+msgid "IN"
+msgstr "IN"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:350
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:458
+msgid "Not in"
+msgstr "포함되지 않음 (NOT IN)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:354
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:462
+msgid "Between"
+msgstr "범위 내 (BETWEEN)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:358
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:466
+msgid "Not between"
+msgstr "범위 밖 (NOT BETWEEN)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:362
+msgid "Not exists"
+msgstr "존재하지 않음"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:366
+msgid "REGEXP"
+msgstr "REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:370
+msgid "NOT REGEXP"
+msgstr "NOT REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:374
+msgid "RLIKE"
+msgstr "RLIKE"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:404
+msgid "Like (comma separated)"
+msgstr "유사 (쉼표로 구분)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:408
+msgid "Not like (comma separated)"
+msgstr "유사하지 않음 (쉼표로 구분)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:412
+msgid "IN (comma separated)"
+msgstr "IN (쉼표로 구분)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:416
+msgid "Not in (comma separated)"
+msgstr "포함되지 않음 (쉼표로 구분)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:454
+msgid "In"
+msgstr "포함"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:472
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:508
+msgid "Numeric"
+msgstr "숫자형"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:476
+msgid "Binary"
+msgstr "바이너리"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:480
+msgid "Character"
+msgstr "문자"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:484
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:572
+msgid "Date"
+msgstr "날짜"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:488
+msgid "Date and time"
+msgstr "날짜 및 시간"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:492
+msgid "Decimal"
+msgstr "십진수"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:496
+msgid "Signed"
+msgstr "부호 있음"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:500
+msgid "Time"
+msgstr "시간"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:504
+msgid "Unsigned"
+msgstr "부호 없음"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:532
+msgid "EXISTS"
+msgstr "EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:536
+msgid "NOT EXISTS"
+msgstr "NOT EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:542
+msgid "ASC"
+msgstr "오름차순 (ASC)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:546
+msgid "DESC"
+msgstr "내림차순 (DESC)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:556
+msgid "Author"
+msgstr "작성자"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:560
+msgid "Title"
+msgstr "제목"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:576
+msgid "Modified"
+msgstr "수정일"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:584
+msgid "Rand"
+msgstr "무작위"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:592
+msgid "Relevance"
+msgstr "관련성"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:596
+msgid "Menu Order"
+msgstr "메뉴 순서"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:600
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:642
+msgid "Custom Field"
+msgstr "사용자 정의 필드"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:630
+msgid "Term taxonomy ID"
+msgstr "텀 택소노미 ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:21
+msgid "Source"
+msgstr "소스"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:13
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:25
+msgid "Select a source"
+msgstr "소스 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:43
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:28
+msgid "Parameter"
+msgstr "매개변수"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:72
+msgid "Endpoint Visibility"
+msgstr "엔드포인트 공개 범위"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:74
+msgid "Switch on/off this particular endpoint"
+msgstr "이 엔드포인트 켜기/끄기"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:159
+msgid "Remove Endpoint"
+msgstr "엔드포인트 제거"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:10
+msgid "The ID of the post you want to edit:"
+msgstr "편집할 글의 ID:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:32
+msgid "The ID of the user you want to edit:"
+msgstr "편집할 사용자의 ID:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:4
+msgid "User ID"
+msgstr "사용자 ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:51
+#: src/js/store-basic/reducers/index.js:29 src/js/store/reducers/index.js:30
+msgid "Method"
+msgstr "메서드"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:62
+#: src/js/components/customRoute/Endpoints/Method/Method.js:14
+#: src/js/components/customRoute/Endpoints/Method/Method.js:39
+msgid "Select a method"
+msgstr "메서드 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:68
+msgid "URL"
+msgstr "URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:82
+msgid "Basic authentication"
+msgstr "기본 인증"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:88
+msgid "User"
+msgstr "사용자"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:96
+msgid "Password"
+msgstr "비밀번호"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:115
+msgid "Type the desired SQL query below"
+msgstr "아래에 원하는 SQL 쿼리를 입력하세요"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:217
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:302
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:395
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:504
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:525
+#: src/js/store/reducers/subFields.js:79 src/js/store/reducers/subFields.js:100
+msgid "Select an order"
+msgstr "정렬 순서 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:238
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:323
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:416
+msgid "Select a value"
+msgstr "값 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:447
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:552
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:578
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:606
+msgid "Table"
+msgstr "테이블"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:448
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:553
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:579
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:607
+msgid "Select a table"
+msgstr "테이블 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:45
+msgid "Conditional Display"
+msgstr "조건부 표시"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:55
+msgid ""
+"You will need to add at least one custom parameter in order to use the "
+"conditional feature"
+msgstr ""
+"조건부 기능을 사용하려면 사용자 정의 매개변수를 하나 이상 추가해야 합니다"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:66
+msgid "Conditional Parameter"
+msgstr "조건 매개변수"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:85
+msgid "Conditional value"
+msgstr "조건 값"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:101
+msgid "Strip HTML tags"
+msgstr "HTML 태그 제거"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:128
+msgid "Trim the text"
+msgstr "텍스트 자르기"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:138
+msgid "Dynamic Value"
+msgstr "동적 값"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:143
+msgid "Select a dynamic field"
+msgstr "동적 필드 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:234
+msgid "Select a post type"
+msgstr "글 유형 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:252
+msgid "Select a status"
+msgstr "상태 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:257
+msgid "Roles"
+msgstr "역할"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:270
+msgid "Select a role"
+msgstr "역할 선택"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:12
+msgid "User nice name"
+msgstr "사용자 nicename"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:24
+msgid "User URL"
+msgstr "사용자 URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:28
+msgid "User registered"
+msgstr "사용자 가입일"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:32
+msgid "User status"
+msgstr "사용자 상태"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:36
+msgid "User display name"
+msgstr "사용자 공개 이름"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:18
+msgid "Readable (GET)"
+msgstr "읽기 (GET)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:22
+msgid "Creatable (POST)"
+msgstr "생성 (POST)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:26
+msgid "Editable (PUT, PATCH)"
+msgstr "편집 (PUT, PATCH)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:30
+msgid "Deletable (DELETE)"
+msgstr "삭제 (DELETE)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:41
+msgid ""
+"Choose one of the available methods below. Do not forget to follow the good "
+"REST practices for HTTP methods."
+msgstr ""
+"아래의 사용 가능한 메서드 중 하나를 선택하세요. HTTP 메서드에 대한 REST 모범 "
+"사례를 따르는 것을 잊지 마세요."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:14
+msgid "Any type"
+msgstr "모든 유형"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:17
+msgid "Number"
+msgstr "숫자"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:20
+msgid "String"
+msgstr "문자열"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:23
+msgid "Boolean"
+msgstr "불리언"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:34
+msgid "Required?"
+msgstr "필수 여부"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:35
+msgid "Default"
+msgstr "기본값"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:17
+msgid "Custom Parameters (%d)"
+msgstr "사용자 정의 매개변수 (%d)"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:19
+msgid ""
+"Define custom parameters for your endpoint. Those custom parameters are a "
+"way to catch end user input and use it on your endpoint settings."
+msgstr ""
+"엔드포인트의 사용자 정의 매개변수를 정의하세요. 사용자 정의 매개변수는 최종 "
+"사용자의 입력을 받아 엔드포인트 설정에서 활용하는 수단입니다."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:26
+msgid "Add new parameter"
+msgstr "새 매개변수 추가"
+
+#: src/js/components/customRoute/Endpoints/Parameters/ParametersNotice.js:17
+msgid ""
+"You currently have some custom parameters that can be used in this section. "
+"Whenever you see the word \"Source\" you can select the option \"Custom "
+"Parameter\" and then choose one of your custom parameters:"
+msgstr ""
+"현재 이 섹션에서 사용할 수 있는 사용자 정의 매개변수가 있습니다. \"소스\"라"
+"는 항목이 보이면 \"사용자 정의 매개변수\" 옵션을 선택한 다음 아래 사용자 정"
+"의 매개변수 중 하나를 고를 수 있습니다:"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:15
+msgid "Everyone is allowed"
+msgstr "모든 사용자 허용"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:33
+msgid "Define the privacy"
+msgstr "공개 범위 설정"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:35
+msgid "Is this endpoint protected? If so, choose who can access it."
+msgstr ""
+"이 엔드포인트를 보호하시겠습니까? 그렇다면 접근할 수 있는 대상을 선택하세요."
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:36
+msgid ""
+"Bear in mind that you will need some third-party plugin for managing the "
+"authentication process."
+msgstr "인증 절차를 관리하려면 타사 플러그인이 필요하다는 점에 유의하세요."
+
+#. translators: %s: field label
+#: src/js/components/customRoute/Notices.js:8
+msgid "%s is required"
+msgstr "%s은(는) 필수 항목입니다"
+
+#: src/js/components/customRoute/Notices.js:9
+msgid "Saved Successfully"
+msgstr "저장했습니다"
+
+#: src/js/components/customRoute/Notices.js:10
+msgid "Route already exists!"
+msgstr "라우트가 이미 존재합니다!"
+
+#. translators: %s: namespace/route name
+#: src/js/components/customRoute/routeHeader.js:9
+msgid "Editing route: %s"
+msgstr "라우트 편집 중: %s"
+
+#: src/js/components/customRoute/routeHeader.js:10
+msgid "Adding new route"
+msgstr "새 라우트 추가 중"
+
+#: src/js/components/customRoute/Tooltips/OutputAddButtonTooltip.js:7
+msgid ""
+"Adds a new field in the output of your custom endpoint. That can be a custom "
+"field, post field, custom table field and so on."
+msgstr ""
+"사용자 정의 엔드포인트의 출력에 새 필드를 추가합니다. 사용자 정의 필드, 글 필"
+"드, 사용자 정의 테이블 필드 등이 될 수 있습니다."
+
+#: src/js/store-basic/reducers/index.js:22 src/js/store/reducers/index.js:23
+msgid "Namespace"
+msgstr "네임스페이스"
+
+#: src/js/store-basic/reducers/index.js:25 src/js/store/reducers/index.js:26
+msgid "Route name"
+msgstr "라우트 이름"
+
+#~ msgid "post_title"
+#~ msgstr "post_title"
+
+#~ msgid "rest-routes"
+#~ msgstr "rest-routes"
+
+#~ msgid "post_content"
+#~ msgstr "post_content"
+
+#~ msgid "post_excerpt"
+#~ msgstr "post_excerpt"
+
+#~ msgid "post_date"
+#~ msgstr "post_date"
+
+#~ msgid "post_password"
+#~ msgstr "post_password"
+
+#~ msgid "post_parent"
+#~ msgstr "post_parent"
+
+#~ msgid "menu_order"
+#~ msgstr "menu_order"
+
+#~ msgid "name"
+#~ msgstr "name"
+
+#~ msgid "slug"
+#~ msgstr "slug"
+
+#~ msgid "description"
+#~ msgstr "description"
+
+#~ msgid "user_pass"
+#~ msgstr "user_pass"
+
+#~ msgid "title"
+#~ msgstr "title"
+
+#~ msgid "post__in"
+#~ msgstr "post__in"
+
+#~ msgid "page_id"
+#~ msgstr "page_id"
+
+#~ msgid "pagename"
+#~ msgstr "pagename"
+
+#~ msgid "post_parent__in"
+#~ msgstr "post_parent__in"
+
+#~ msgid "post_parent__not_in"
+#~ msgstr "post_parent__not_in"
+
+#~ msgid "post__not_in"
+#~ msgstr "post__not_in"
+
+#~ msgid "author__in"
+#~ msgstr "author__in"
+
+#~ msgid "author_name"
+#~ msgstr "author_name"
+
+#~ msgid "author__not_in"
+#~ msgstr "author__not_in"
+
+#~ msgid "s"
+#~ msgstr "s"
+
+#~ msgid "post_author"
+#~ msgstr "post_author"
+
+#~ msgid "post_date_gmt"
+#~ msgstr "post_date_gmt"
+
+#~ msgid "post_status"
+#~ msgstr "post_status"
+
+#~ msgid "comment_status"
+#~ msgstr "comment_status"
+
+#~ msgid "ping_status"
+#~ msgstr "ping_status"
+
+#~ msgid "post_name"
+#~ msgstr "post_name"
+
+#~ msgid "to_ping"
+#~ msgstr "to_ping"
+
+#~ msgid "pinged"
+#~ msgstr "pinged"
+
+#~ msgid "post_modified"
+#~ msgstr "post_modified"
+
+#~ msgid "post_modified_gmt"
+#~ msgstr "post_modified_gmt"
+
+#~ msgid "post_content_filtered"
+#~ msgstr "post_content_filtered"
+
+#~ msgid "guid"
+#~ msgstr "guid"
+
+#~ msgid "permalink"
+#~ msgstr "permalink"
+
+#~ msgid "post_type"
+#~ msgstr "post_type"
+
+#~ msgid "post_mime_type"
+#~ msgstr "post_mime_type"
+
+#~ msgid "comment_count"
+#~ msgstr "comment_count"
+
+#~ msgid "post_format"
+#~ msgstr "post_format"
+
+#~ msgid "parent_ID"
+#~ msgstr "parent_ID"
+
+#~ msgid "parent_post_title"
+#~ msgstr "parent_post_title"
+
+#~ msgid "parent_post_author"
+#~ msgstr "parent_post_author"
+
+#~ msgid "parent_post_date"
+#~ msgstr "parent_post_date"
+
+#~ msgid "parent_post_date_gmt"
+#~ msgstr "parent_post_date_gmt"
+
+#~ msgid "parent_post_content"
+#~ msgstr "parent_post_content"
+
+#~ msgid "parent_post_excerpt"
+#~ msgstr "parent_post_excerpt"
+
+#~ msgid "parent_post_status"
+#~ msgstr "parent_post_status"
+
+#~ msgid "parent_comment_status"
+#~ msgstr "parent_comment_status"
+
+#~ msgid "parent_ping_status"
+#~ msgstr "parent_ping_status"
+
+#~ msgid "parent_post_password"
+#~ msgstr "parent_post_password"
+
+#~ msgid "parent_post_name"
+#~ msgstr "parent_post_name"
+
+#~ msgid "parent_to_ping"
+#~ msgstr "parent_to_ping"
+
+#~ msgid "parent_pinged"
+#~ msgstr "parent_pinged"
+
+#~ msgid "parent_post_modified"
+#~ msgstr "parent_post_modified"
+
+#~ msgid "parent_post_modified_gmt"
+#~ msgstr "parent_post_modified_gmt"
+
+#~ msgid "parent_post_content_filtered"
+#~ msgstr "parent_post_content_filtered"
+
+#~ msgid "parent_post_parent"
+#~ msgstr "parent_post_parent"
+
+#~ msgid "parent_guid"
+#~ msgstr "parent_guid"
+
+#~ msgid "parent_permalink"
+#~ msgstr "parent_permalink"
+
+#~ msgid "parent_menu_order"
+#~ msgstr "parent_menu_order"
+
+#~ msgid "parent_post_type"
+#~ msgstr "parent_post_type"
+
+#~ msgid "parent_post_mime_type"
+#~ msgstr "parent_post_mime_type"
+
+#~ msgid "parent_comment_count"
+#~ msgstr "parent_comment_count"
+
+#~ msgid "parent_post_format"
+#~ msgstr "parent_post_format"
+
+#~ msgid "parent_custom-field"
+#~ msgstr "parent_custom-field"
+
+#~ msgid "custom-field"
+#~ msgstr "custom-field"
+
+#~ msgid "custom-field-toolset"
+#~ msgstr "custom-field-toolset"
+
+#~ msgid "featured_image"
+#~ msgstr "featured_image"
+
+#~ msgid "attached_images"
+#~ msgstr "attached_images"
+
+#~ msgid "attached_audios"
+#~ msgstr "attached_audios"
+
+#~ msgid "attached_videos"
+#~ msgstr "attached_videos"
+
+#~ msgid "parent_featured_image"
+#~ msgstr "parent_featured_image"
+
+#~ msgid "parent_attached_images"
+#~ msgstr "parent_attached_images"
+
+#~ msgid "parent_attached_audios"
+#~ msgstr "parent_attached_audios"
+
+#~ msgid "parent_attached_videos"
+#~ msgstr "parent_attached_videos"
+
+#~ msgid "object_ids"
+#~ msgstr "object_ids"
+
+#~ msgid "hide_empty"
+#~ msgstr "hide_empty"
+
+#~ msgid "include"
+#~ msgstr "include"
+
+#~ msgid "exclude"
+#~ msgstr "exclude"
+
+#~ msgid "term_taxonomy_id"
+#~ msgstr "term_taxonomy_id"
+
+#~ msgid "search"
+#~ msgstr "search"
+
+#~ msgid "name__like"
+#~ msgstr "name__like"
+
+#~ msgid "description__like"
+#~ msgstr "description__like"
+
+#~ msgid "child_of"
+#~ msgstr "child_of"
+
+#~ msgid "parent"
+#~ msgstr "parent"
+
+#~ msgid "childless"
+#~ msgstr "childless"
+
+#~ msgid "cache_domain"
+#~ msgstr "cache_domain"
+
+#~ msgid "term_id"
+#~ msgstr "term_id"
+
+#~ msgid "term_group"
+#~ msgstr "term_group"
+
+#~ msgid "count"
+#~ msgstr "count"
+
+#~ msgid "checkboxes"
+#~ msgstr "checkboxes"
+
+#~ msgid "blog_id"
+#~ msgstr "blog_id"
+
+#~ msgid "has_published_posts"
+#~ msgstr "has_published_posts"
+
+#~ msgid "request_response"
+#~ msgstr "request_response"
+
+#~ msgid "request-body"
+#~ msgstr "request-body"

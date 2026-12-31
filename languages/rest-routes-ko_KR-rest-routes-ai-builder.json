@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "ko_KR",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Select a field": [
+        "필드 선택"
+      ],
+      "Fields to display in the output: (%d)": [
+        "출력에 표시할 필드: (%d)"
+      ],
+      "Add field": [
+        "필드 추가"
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "기본 버전에서는 %d개만 출력할 수 있습니다. 필드를 무제한으로 출력하려면 Pro를 구매하세요."
+      ],
+      "Everyone is allowed": [
+        "모든 사용자 허용"
+      ],
+      "Define the privacy": [
+        "공개 범위 설정"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "이 엔드포인트를 보호하시겠습니까? 그렇다면 접근할 수 있는 대상을 선택하세요."
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "인증 절차를 관리하려면 타사 플러그인이 필요하다는 점에 유의하세요."
+      ],
+      "Limit & Offset": [
+        "제한 및 오프셋"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "이 섹션에서 표시할 항목 수를 제한(Limit)하고 항목을 건너뛸 수(Offset) 있습니다."
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "엔드포인트에 페이지네이션을 추가하려는 경우에도 매우 유용한 섹션입니다."
+      ],
+      "Offset": [
+        "오프셋"
+      ],
+      "Items Per Page": [
+        "페이지당 항목 수"
+      ],
+      "%s is required": [
+        "%s은(는) 필수 항목입니다"
+      ],
+      "Saved Successfully": [
+        "저장했습니다"
+      ],
+      "Route already exists!": [
+        "라우트가 이미 존재합니다!"
+      ],
+      "Custom field": [
+        "사용자 정의 필드"
+      ],
+      "Custom field name": [
+        "사용자 정의 필드 이름"
+      ],
+      "Custom Fields (%d)": [
+        "사용자 정의 필드 (%d)"
+      ],
+      "Add custom field": [
+        "사용자 정의 필드 추가"
+      ],
+      "Request Response": [
+        "요청 응답"
+      ],
+      "Normal Field": [
+        "일반 필드"
+      ],
+      "Field Name": [
+        "필드 이름"
+      ],
+      "Field Value": [
+        "필드 값"
+      ],
+      "Default Fields (%d)": [
+        "기본 필드 (%d)"
+      ],
+      "Add": [
+        "추가"
+      ],
+      "User role": [
+        "사용자 역할"
+      ],
+      "Request Parameter": [
+        "요청 매개변수"
+      ],
+      "Parameter Name": [
+        "매개변수 이름"
+      ],
+      "Request Parameters": [
+        "요청 매개변수"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "여기에서 요청과 함께 보낼 사용자 정의 쿼리 매개변수를 정의하세요. 요청 URL을 구성하는 데 필요한 만큼 요청 매개변수를 추가할 수 있습니다."
+      ],
+      "Add a request parameter": [
+        "요청 매개변수 추가"
+      ],
+      "Custom field name display": [
+        "표시할 사용자 정의 필드 이름"
+      ],
+      "Parent": [
+        "상위"
+      ],
+      "Term ID": [
+        "텀 ID"
+      ],
+      "Name": [
+        "이름"
+      ],
+      "Slug": [
+        "슬러그"
+      ],
+      "Term group": [
+        "텀 그룹"
+      ],
+      "Taxonomy ID": [
+        "택소노미 ID"
+      ],
+      "Description": [
+        "설명"
+      ],
+      "Count": [
+        "개수"
+      ],
+      "Custom SQL Query": [
+        "사용자 정의 SQL 쿼리"
+      ],
+      "This is a dangerous endpoint type!": [
+        "위험한 엔드포인트 유형입니다!"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "수행하려는 작업을 정확히 알고 있어야 합니다. 이 엔드포인트는 WordPress 기본 테이블을 포함한 모든 데이터베이스 테이블에서 단일 항목이나 일정 범위의 항목을 업데이트할 수 있습니다. 잘못된 쿼리를 사용하면 사이트를 전혀 사용할 수 없게 될 수 있으므로 작성하는 쿼리에 주의하세요."
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "매우 고급 수준의 엔드포인트 유형입니다. 엔드포인트가 실행할 사용자 정의 SQL 쿼리를 작성하려는 개발자가 사용해야 합니다. 사용자 정의 SELECT 쿼리를 작성하면 쿼리 결과가 반환됩니다."
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "무엇을 하는지 잘 모르겠다면 다른 엔드포인트 유형을 선택하세요."
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "자리표시자를 사용하여 URL 매개변수를 사용자 정의 SQL 쿼리에 대입할 수 있습니다. 매개변수 이름을 %로 감싸야 합니다. 예를 들어 ID = %post_id%에서 post_id는 엔드포인트의 사용자 정의 URL 매개변수입니다."
+      ],
+      "Method": [
+        "메서드"
+      ],
+      "Namespace": [
+        "네임스페이스"
+      ],
+      "Route name": [
+        "라우트 이름"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "이 엔드포인트를 통해 글과 연결된 택소노미, 사용자 정의 필드를 편집하려면 이 작업을 사용하세요"
+      ],
+      "Edit User": [
+        "사용자 편집"
+      ],
+      "Should skip the first level on arrays": [
+        "배열의 첫 번째 단계 건너뛰기"
+      ],
+      "Select an option": [
+        "옵션 선택"
+      ],
+      "Editing route: %s": [
+        "라우트 편집 중: %s"
+      ],
+      "Adding new route": [
+        "새 라우트 추가 중"
+      ],
+      "Value": [
+        "값"
+      ],
+      "Select a column:": [
+        "열 선택:"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Add a filter": [
+        "필터 추가"
+      ],
+      "Main relation type:": [
+        "기본 관계 유형:"
+      ],
+      "Filters (%d)": [
+        "필터 (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "이 섹션에서 삭제할 항목을 세분화하세요:"
+      ],
+      "Namespace:": [
+        "네임스페이스:"
+      ],
+      "For example: v1/my-company": [
+        "예: v1/my-company"
+      ],
+      "Route Name:": [
+        "라우트 이름:"
+      ],
+      "For example: products/list": [
+        "예: products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "사용자 정의 엔드포인트 URL(저장 후):"
+      ],
+      "Post title": [
+        "게시물 제목"
+      ],
+      "Post content": [
+        "게시물 내용"
+      ],
+      "Post excerpt": [
+        "게시물 요약"
+      ],
+      "Post date": [
+        "게시물 날짜"
+      ],
+      "Post password": [
+        "게시물 비밀번호"
+      ],
+      "Post parent": [
+        "상위 게시물"
+      ],
+      "Menu order": [
+        "메뉴 순서"
+      ],
+      "Post author": [
+        "글 작성자"
+      ],
+      "Field type": [
+        "필드 유형"
+      ],
+      "Select a field type": [
+        "필드 유형 선택"
+      ],
+      "Custom Parameters (%d)": [
+        "사용자 정의 매개변수 (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "엔드포인트의 사용자 정의 매개변수를 정의하세요. 사용자 정의 매개변수는 최종 사용자의 입력을 받아 엔드포인트 설정에서 활용하는 수단입니다."
+      ],
+      "Add new parameter": [
+        "새 매개변수 추가"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "기본 버전에서는 사용자 정의 필드를 %d개만 추가할 수 있습니다. 사용자 정의 필드 필터를 무제한으로 추가하려면 Pro를 구매하세요."
+      ],
+      "cap": [
+        "권한"
+      ],
+      "params:": [
+        "매개변수:"
+      ],
+      "Term": [
+        "텀"
+      ],
+      "Taxonomy": [
+        "택소노미"
+      ],
+      "Select a taxonomy": [
+        "택소노미 선택"
+      ],
+      "Taxonomies (%d)": [
+        "택소노미 (%d)"
+      ],
+      "Add term": [
+        "텀 추가"
+      ],
+      "Do you to append it to already associated terms?": [
+        "이미 연결된 텀에 추가하시겠습니까?"
+      ],
+      "Loading more options...": [
+        "옵션을 더 불러오는 중..."
+      ],
+      "Display Users": [
+        "사용자 표시"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "사용자와 사용자 메타 필드를 출력하려면 이 작업을 사용하세요."
+      ],
+      "Basic Information": [
+        "기본 정보"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "메서드와 인증 유형 등 REST 요청의 기본 정보를 설정합니다."
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "이 엔드포인트를 통해 새 글과 택소노미, 사용자 정의 필드를 만들려면 이 작업을 사용하세요"
+      ],
+      "Create Users": [
+        "사용자 만들기"
+      ],
+      "Perform Custom External Requests": [
+        "사용자 정의 외부 요청 실행"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "자체 엔드포인트를 통해 REST 호출을 수행하려면 이 작업을 사용하세요. 특정 작업이 완료되었을 때 타사 서비스에 알려야 하는 경우 매우 유용합니다."
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "기본 버전에서는 URL 사용자 정의 매개변수를 %d개만 추가할 수 있습니다. URL 사용자 정의 매개변수를 무제한으로 추가하려면 Pro를 구매하세요."
+      ],
+      "Delete Custom Table": [
+        "사용자 정의 테이블에서 삭제"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "수행하려는 작업을 정확히 알고 있어야 합니다. 이 엔드포인트는 WordPress 기본 테이블을 포함한 모든 데이터베이스 테이블에서 단일 항목이나 일정 범위의 항목을 삭제할 수 있습니다. 특히 필터 섹션에 주의하고 항상 데이터베이스를 백업하세요."
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "사용자 정의 데이터베이스 테이블에서 항목을 삭제하려면 이 작업을 사용하세요."
+      ],
+      "Pagination": [
+        "페이지네이션"
+      ],
+      "Page number": [
+        "페이지 번호"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "\"page\"라는 사용자 정의 매개변수가 추가됩니다. 필드 소스를 이 사용자 정의 매개변수에 연결하여 사용할 수 있습니다."
+      ],
+      "Add custom parameter": [
+        "사용자 정의 매개변수 추가"
+      ],
+      "Type to store": [
+        "저장할 유형"
+      ],
+      "Select a data type": [
+        "데이터 유형 선택"
+      ],
+      "Add a column": [
+        "열 추가"
+      ],
+      "Columns (%d)": [
+        "열 (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "이 섹션에서는 사용자 정의 테이블의 열이 업데이트되는 방식을 정의합니다."
+      ],
+      "Compare": [
+        "비교"
+      ],
+      "Select a comparison type": [
+        "비교 유형 선택"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "이 섹션에서 테이블 열에 필터를 추가하여 쿼리를 세분화하세요."
+      ],
+      "Relation Type:": [
+        "관계 유형:"
+      ],
+      "Create": [
+        "만들기"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "글을 작성하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Display": [
+        "표시"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "글을 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Edit": [
+        "편집"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "글을 편집하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "택소노미 텀을 만드는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "택소노미 텀을 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "사용자를 만드는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "사용자를 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "사용자를 편집하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "사용자 정의 데이터베이스 테이블에 데이터를 삽입하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Delete": [
+        "삭제"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "사용자 정의 데이터베이스 테이블에서 데이터를 삭제하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "사용자 정의 데이터베이스 테이블의 데이터를 표시하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "사용자 정의 데이터베이스 테이블의 데이터를 편집하는 엔드포인트를 만들려면 이 작업을 사용하세요"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "이 작업은 사용자 정의 SQL 쿼리를 실행하여 테이블 항목을 표시, 업데이트, 생성 또는 삭제하는 데 사용할 수 있습니다"
+      ],
+      "REST API call": [
+        "REST API 호출"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "엔드포인트 유형"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "여기에서 엔드포인트의 핵심을 정의합니다. 이 옵션에 따라 특정 종류의 엔드포인트에서 사용하는 기능이 활성화됩니다."
+      ],
+      "Posts": [
+        "글"
+      ],
+      "Taxonomies": [
+        "택소노미"
+      ],
+      "Users": [
+        "사용자"
+      ],
+      "Custom Table": [
+        "사용자 정의 테이블"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "고급"
+      ],
+      "Select a parameter": [
+        "매개변수 선택"
+      ],
+      "Source": [
+        "소스"
+      ],
+      "Select a source": [
+        "소스 선택"
+      ],
+      "Parameter": [
+        "매개변수"
+      ],
+      "Endpoint Visibility": [
+        "엔드포인트 공개 범위"
+      ],
+      "Switch on/off this particular endpoint": [
+        "이 엔드포인트 켜기/끄기"
+      ],
+      "Remove Endpoint": [
+        "엔드포인트 제거"
+      ],
+      "Display Custom Table": [
+        "사용자 정의 테이블 표시"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "사용자 정의 데이터베이스 테이블의 데이터를 출력하려면 이 작업을 사용하세요."
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "전체 라우트 켜기/끄기"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "Rest Routes 기본 버전을 사용 중입니다. 지금 업그레이드하여 Rest Routes Pro의 강력한 기능을 모두 사용해 보세요!"
+      ],
+      "Save": [
+        "저장"
+      ],
+      "Add new endpoint": [
+        "새 엔드포인트 추가"
+      ],
+      "Please choose a table first!": [
+        "먼저 테이블을 선택하세요!"
+      ],
+      "Post ID": [
+        "글 ID"
+      ],
+      "Order by": [
+        "정렬 기준"
+      ],
+      "Order": [
+        "정렬 순서"
+      ],
+      "The ID of the post you want to edit:": [
+        "편집할 글의 ID:"
+      ],
+      "The ID of the user you want to edit:": [
+        "편집할 사용자의 ID:"
+      ],
+      "User ID": [
+        "사용자 ID"
+      ],
+      "Select a method": [
+        "메서드 선택"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "기본 인증"
+      ],
+      "User": [
+        "사용자"
+      ],
+      "Password": [
+        "비밀번호"
+      ],
+      "Type the desired SQL query below": [
+        "아래에 원하는 SQL 쿼리를 입력하세요"
+      ],
+      "Select an order": [
+        "정렬 순서 선택"
+      ],
+      "Select a value": [
+        "값 선택"
+      ],
+      "Table": [
+        "테이블"
+      ],
+      "Select a table": [
+        "테이블 선택"
+      ],
+      "Type": [
+        "유형"
+      ],
+      "Query Group": [
+        "쿼리 그룹"
+      ],
+      "Select a group": [
+        "그룹 선택"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "이 섹션에서 엔드포인트에 사용자 정의 필드 필터를 하나 이상 추가하세요. 고정값을 설정하거나 이미 정의한 매개변수를 선택할 수 있습니다."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "일부 조건을 묶어야 한다면 쿼리 그룹을 만든 다음 메타 필드를 연결하세요."
+      ],
+      "Add custom field filter": [
+        "사용자 정의 필드 필터 추가"
+      ],
+      "Create Taxonomies": [
+        "택소노미 만들기"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "이 엔드포인트를 통해 새 택소노미와 텀 필드를 만들려면 이 작업을 사용하세요."
+      ],
+      "Readable (GET)": [
+        "읽기 (GET)"
+      ],
+      "Creatable (POST)": [
+        "생성 (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "편집 (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "삭제 (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "아래의 사용 가능한 메서드 중 하나를 선택하세요. HTTP 메서드에 대한 REST 모범 사례를 따르는 것을 잊지 마세요."
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "현재 이 섹션에서 사용할 수 있는 사용자 정의 매개변수가 있습니다. \"소스\"라는 항목이 보이면 \"사용자 정의 매개변수\" 옵션을 선택한 다음 아래 사용자 정의 매개변수 중 하나를 고를 수 있습니다:"
+      ],
+      "Group": [
+        "그룹"
+      ],
+      "Group name": [
+        "그룹 이름"
+      ],
+      "Relation": [
+        "관계"
+      ],
+      "Query Groups (%d)": [
+        "쿼리 그룹 (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "쿼리 그룹은 메타 필드를 묶는 데 사용되며, 중첩된 쿼리 단계를 만들 수 있습니다."
+      ],
+      "Add a group": [
+        "그룹 추가"
+      ],
+      "Request Body": [
+        "요청 본문"
+      ],
+      "Here you can compose the body of the request.": [
+        "여기에서 요청 본문을 작성할 수 있습니다."
+      ],
+      "Add request body": [
+        "요청 본문 추가"
+      ],
+      "Display Posts Data": [
+        "글 데이터 표시"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "글과 글의 사용자 정의 필드를 출력하려면 이 작업을 사용하세요."
+      ],
+      "Create Entries on Custom Tables": [
+        "사용자 정의 테이블에 항목 만들기"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "사용자 정의 데이터베이스 테이블에 데이터를 삽입하려면 이 작업을 사용하세요."
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "이 섹션에서 엔드포인트에 사용자 정의 택소노미 필터를 하나 이상 추가하세요. 고정값을 설정하거나 이미 정의한 매개변수를 선택할 수 있습니다."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "일부 조건을 묶어야 한다면 쿼리 그룹을 만든 다음 텀을 연결하세요."
+      ],
+      "Add term filter": [
+        "텀 필터 추가"
+      ],
+      "User login": [
+        "사용자 로그인 아이디"
+      ],
+      "User email": [
+        "사용자 이메일"
+      ],
+      "User nice name": [
+        "사용자 nicename"
+      ],
+      "User URL": [
+        "사용자 URL"
+      ],
+      "User registered": [
+        "사용자 가입일"
+      ],
+      "User status": [
+        "사용자 상태"
+      ],
+      "User display name": [
+        "사용자 공개 이름"
+      ],
+      "Page ID": [
+        "페이지 ID"
+      ],
+      "Page name": [
+        "페이지 이름"
+      ],
+      "Post parent ID": [
+        "상위 게시물 ID"
+      ],
+      "Post parent ID NOT": [
+        "상위 게시물 ID 제외"
+      ],
+      "Post ID NOT": [
+        "게시물 ID 제외"
+      ],
+      "Author ID": [
+        "작성자 ID"
+      ],
+      "Author name": [
+        "작성자 이름"
+      ],
+      "Author name NOT": [
+        "작성자 이름 제외"
+      ],
+      "Post search": [
+        "게시물 검색"
+      ],
+      "Post date exactly": [
+        "정확한 글 작성일"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "값: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "매개변수 (YYYY-mm-dd)"
+      ],
+      "Post date before": [
+        "이전에 작성된 글"
+      ],
+      "Post date after": [
+        "이후에 작성된 글"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "이 섹션에서 하나 이상의 기본 글 필드에 대한 필터를 추가하세요. 고정값을 설정하거나 이미 정의한 매개변수를 사용할 수 있습니다."
+      ],
+      "Select a filter type:": [
+        "필터 유형 선택:"
+      ],
+      "Post status": [
+        "글 상태"
+      ],
+      "Post type": [
+        "글 유형"
+      ],
+      "Hide empty": [
+        "빈 항목 숨기기"
+      ],
+      "Conditional Display": [
+        "조건부 표시"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "조건부 기능을 사용하려면 사용자 정의 매개변수를 하나 이상 추가해야 합니다"
+      ],
+      "Conditional Parameter": [
+        "조건 매개변수"
+      ],
+      "Conditional value": [
+        "조건 값"
+      ],
+      "Strip HTML tags": [
+        "HTML 태그 제거"
+      ],
+      "Trim the text": [
+        "텍스트 자르기"
+      ],
+      "Dynamic Value": [
+        "동적 값"
+      ],
+      "Select a dynamic field": [
+        "동적 필드 선택"
+      ],
+      "Select a post type": [
+        "글 유형 선택"
+      ],
+      "Select a status": [
+        "상태 선택"
+      ],
+      "Roles": [
+        "역할"
+      ],
+      "Select a role": [
+        "역할 선택"
+      ],
+      "Create Posts": [
+        "글 만들기"
+      ],
+      "Request Header": [
+        "요청 헤더"
+      ],
+      "Header name": [
+        "헤더 이름"
+      ],
+      "Request Headers": [
+        "요청 헤더"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "여기에서 요청의 헤더를 정의할 수 있습니다. 인증 헤더를 전달해야 한다면 여기에 입력하세요."
+      ],
+      "Add a request header": [
+        "요청 헤더 추가"
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "사용자 정의 엔드포인트의 출력에 새 필드를 추가합니다. 사용자 정의 필드, 글 필드, 사용자 정의 테이블 필드 등이 될 수 있습니다."
+      ],
+      "Remove": [
+        "제거"
+      ],
+      "Any type": [
+        "모든 유형"
+      ],
+      "Number": [
+        "숫자"
+      ],
+      "String": [
+        "문자열"
+      ],
+      "Boolean": [
+        "불리언"
+      ],
+      "Required?": [
+        "필수 여부"
+      ],
+      "Default": [
+        "기본값"
+      ],
+      "Table Selection": [
+        "테이블 선택"
+      ],
+      "Select a database table:": [
+        "데이터베이스 테이블 선택:"
+      ],
+      "Edit Post": [
+        "글 편집"
+      ],
+      "Edit Custom Table": [
+        "사용자 정의 테이블 편집"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "수행하려는 작업을 정확히 알고 있어야 합니다. 이 엔드포인트는 WordPress 기본 테이블을 포함한 모든 데이터베이스 테이블에서 단일 항목이나 일정 범위의 항목을 업데이트할 수 있습니다. 특히 필터 섹션에 주의하고 항상 데이터베이스를 백업하세요."
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "사용자 정의 데이터베이스 테이블의 데이터를 편집하려면 이 작업을 사용하세요."
+      ],
+      "User ID in": [
+        "사용자 ID 포함"
+      ],
+      "Roles in": [
+        "역할 포함"
+      ],
+      "Blog ID": [
+        "블로그 ID"
+      ],
+      "Has Published Posts": [
+        "게시된 글 있음"
+      ],
+      "User ID not in": [
+        "사용자 ID 제외"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "이 섹션에서 하나 이상의 기본 사용자 필드에 대한 필터를 추가하세요. 고정값을 설정하거나 이미 정의한 매개변수를 사용할 수 있습니다."
+      ],
+      "User Password": [
+        "사용자 비밀번호"
+      ],
+      "Post IDs": [
+        "게시물 ID"
+      ],
+      "Value (separated by comma)": [
+        "값(쉼표로 구분)"
+      ],
+      "Include term IDs": [
+        "포함할 텀 ID"
+      ],
+      "Exclude term IDs": [
+        "제외할 텀 ID"
+      ],
+      "Term names": [
+        "텀 이름"
+      ],
+      "Term slugs": [
+        "텀 슬러그"
+      ],
+      "Term taxonomy IDs": [
+        "텀 택소노미 ID"
+      ],
+      "Hierarchical": [
+        "Hierarchical"
+      ],
+      "Search": [
+        "검색"
+      ],
+      "Name like": [
+        "이름 유사"
+      ],
+      "Description like": [
+        "설명 유사"
+      ],
+      "Child of": [
+        "하위 항목"
+      ],
+      "Childless": [
+        "하위 항목 없음"
+      ],
+      "Cache domain": [
+        "캐시 도메인"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "이 섹션에서 하나 이상의 기본 택소노미 필드에 대한 필터를 추가하세요. 고정값을 설정하거나 이미 정의한 매개변수를 사용할 수 있습니다."
+      ],
+      "Term name": [
+        "텀 이름"
+      ],
+      "Term slug": [
+        "텀 슬러그"
+      ],
+      "Term description": [
+        "텀 설명"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "이 섹션에서는 사용자 정의 테이블의 새 항목에서 열이 채워지는 방식을 정의합니다."
+      ],
+      "Comment count": [
+        "댓글 수"
+      ],
+      "Fixed value": [
+        "고정값"
+      ],
+      "Custom Parameter": [
+        "사용자 정의 매개변수"
+      ],
+      "Dynamic": [
+        "동적"
+      ],
+      "Request body": [
+        "요청 본문"
+      ],
+      "Raw": [
+        "원본"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "직렬화"
+      ],
+      "Current user: id": [
+        "현재 사용자: ID"
+      ],
+      "Current user: login": [
+        "현재 사용자: 로그인 아이디"
+      ],
+      "Current user: email": [
+        "현재 사용자: 이메일"
+      ],
+      "Current user: first name": [
+        "현재 사용자: 이름"
+      ],
+      "Current user: last name": [
+        "현재 사용자: 성"
+      ],
+      "Current user: display name": [
+        "현재 사용자: 공개 이름"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "날짜 (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "날짜 (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "날짜: 현재 타임스탬프"
+      ],
+      "Day: current day (d)": [
+        "일: 오늘 (d)"
+      ],
+      "Day: current day text (D)": [
+        "일: 오늘의 텍스트 표기 (D)"
+      ],
+      "Day (j)": [
+        "일 (j)"
+      ],
+      "Day (l)": [
+        "일 (l)"
+      ],
+      "Day (N)": [
+        "일 (N)"
+      ],
+      "Day (S)": [
+        "일 (S)"
+      ],
+      "Day (w)": [
+        "일 (w)"
+      ],
+      "Day (z)": [
+        "일 (z)"
+      ],
+      "Week (W)": [
+        "주 (W)"
+      ],
+      "Month (F)": [
+        "월 (F)"
+      ],
+      "Month (m)": [
+        "월 (m)"
+      ],
+      "Month (M)": [
+        "월 (M)"
+      ],
+      "Month (n)": [
+        "월 (n)"
+      ],
+      "Month (t)": [
+        "월 (t)"
+      ],
+      "Year (L)": [
+        "연도 (L)"
+      ],
+      "Year (o)": [
+        "연도 (o)"
+      ],
+      "Year (Y)": [
+        "연도 (Y)"
+      ],
+      "Year (y)": [
+        "연도 (y)"
+      ],
+      "Time (a)": [
+        "시간 (a)"
+      ],
+      "Time (A)": [
+        "시간 (A)"
+      ],
+      "Time (B)": [
+        "시간 (B)"
+      ],
+      "Time (g)": [
+        "시간 (g)"
+      ],
+      "Time (G)": [
+        "시간 (G)"
+      ],
+      "Time (h)": [
+        "시간 (h)"
+      ],
+      "Time (H)": [
+        "시간 (H)"
+      ],
+      "Time (i)": [
+        "시간 (i)"
+      ],
+      "Time (s)": [
+        "시간 (s)"
+      ],
+      "Time (u)": [
+        "시간 (u)"
+      ],
+      "Timezone (e)": [
+        "시간대 (e)"
+      ],
+      "Timezone (I)": [
+        "시간대 (I)"
+      ],
+      "Timezone (O)": [
+        "시간대 (O)"
+      ],
+      "Timezone (P)": [
+        "시간대 (P)"
+      ],
+      "Timezone (T)": [
+        "시간대 (T)"
+      ],
+      "Timezone (u)": [
+        "시간대 (u)"
+      ],
+      "Yes": [
+        "예"
+      ],
+      "No": [
+        "아니요"
+      ],
+      "Publish": [
+        "공개"
+      ],
+      "Draft": [
+        "임시글"
+      ],
+      "Future": [
+        "예약됨"
+      ],
+      "Pending": [
+        "검토 대기 중"
+      ],
+      "Private": [
+        "비공개"
+      ],
+      "Trash": [
+        "휴지통"
+      ],
+      "Auto-Draft": [
+        "자동 임시글"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User password": [
+        "사용자 비밀번호"
+      ],
+      "User nicename": [
+        "사용자 nicename"
+      ],
+      "Equal to (=)": [
+        "같음 (=)"
+      ],
+      "Different (!=)": [
+        "같지 않음 (!=)"
+      ],
+      "Less than (<)": [
+        "보다 작음 (<)"
+      ],
+      "Greater than (>)": [
+        "보다 큼 (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "크거나 같음 (>=)"
+      ],
+      "Less or equal (<=)": [
+        "작거나 같음 (<=)"
+      ],
+      "Like": [
+        "유사 (LIKE)"
+      ],
+      "Not like": [
+        "유사하지 않음 (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "포함되지 않음 (NOT IN)"
+      ],
+      "Between": [
+        "범위 내 (BETWEEN)"
+      ],
+      "Not between": [
+        "범위 밖 (NOT BETWEEN)"
+      ],
+      "Not exists": [
+        "존재하지 않음"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "유사 (쉼표로 구분)"
+      ],
+      "Not like (comma separated)": [
+        "유사하지 않음 (쉼표로 구분)"
+      ],
+      "IN (comma separated)": [
+        "IN (쉼표로 구분)"
+      ],
+      "Not in (comma separated)": [
+        "포함되지 않음 (쉼표로 구분)"
+      ],
+      "In": [
+        "포함"
+      ],
+      "Numeric": [
+        "숫자형"
+      ],
+      "Binary": [
+        "바이너리"
+      ],
+      "Character": [
+        "문자"
+      ],
+      "Date": [
+        "날짜"
+      ],
+      "Date and time": [
+        "날짜 및 시간"
+      ],
+      "Decimal": [
+        "십진수"
+      ],
+      "Signed": [
+        "부호 있음"
+      ],
+      "Time": [
+        "시간"
+      ],
+      "Unsigned": [
+        "부호 없음"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "오름차순 (ASC)"
+      ],
+      "DESC": [
+        "내림차순 (DESC)"
+      ],
+      "Author": [
+        "작성자"
+      ],
+      "Title": [
+        "제목"
+      ],
+      "Modified": [
+        "수정일"
+      ],
+      "Rand": [
+        "무작위"
+      ],
+      "Relevance": [
+        "관련성"
+      ],
+      "Menu Order": [
+        "메뉴 순서"
+      ],
+      "Custom Field": [
+        "사용자 정의 필드"
+      ],
+      "Term taxonomy ID": [
+        "텀 택소노미 ID"
+      ],
+      "Custom Field Name": [
+        "사용자 정의 필드 이름"
+      ],
+      "Custom Field Value": [
+        "사용자 정의 필드 값"
+      ],
+      "Display Taxonomies": [
+        "택소노미 표시"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "택소노미 텀과 텀 메타 필드를 출력하려면 이 작업을 사용하세요."
+      ],
+      "Post date GMT": [
+        "게시물 날짜(GMT)"
+      ],
+      "Comment status": [
+        "댓글 상태"
+      ],
+      "Ping status": [
+        "핑 상태"
+      ],
+      "Post name": [
+        "게시물 이름(슬러그)"
+      ],
+      "To ping": [
+        "핑할 대상"
+      ],
+      "Pinged": [
+        "핑됨"
+      ],
+      "Post modified": [
+        "게시물 수정"
+      ],
+      "Post modified GMT": [
+        "게시물 수정(GMT)"
+      ],
+      "Post content filtered": [
+        "필터링된 게시물 내용"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "고유주소"
+      ],
+      "Post mime type": [
+        "게시물 MIME 유형"
+      ],
+      "Post format": [
+        "게시물 형식"
+      ],
+      "Parent post: Post ID": [
+        "상위 게시물: 게시물 ID"
+      ],
+      "Parent post: Post title": [
+        "상위 게시물: 게시물 제목"
+      ],
+      "Parent post: Post author": [
+        "상위 게시물: 게시물 작성자"
+      ],
+      "Parent post: Post date": [
+        "상위 게시물: 게시물 날짜"
+      ],
+      "Parent post: Post date GMT": [
+        "상위 게시물: 게시물 날짜(GMT)"
+      ],
+      "Parent post: Post content": [
+        "상위 게시물: 게시물 내용"
+      ],
+      "Parent post: Post excerpt": [
+        "상위 게시물: 게시물 요약"
+      ],
+      "Parent post: Post status": [
+        "상위 게시물: 게시물 상태"
+      ],
+      "Parent post: Comment status": [
+        "상위 게시물: 댓글 상태"
+      ],
+      "Parent post: Ping status": [
+        "상위 게시물: 핑 상태"
+      ],
+      "Parent post: Post password": [
+        "상위 게시물: 게시물 비밀번호"
+      ],
+      "Parent post: Post name": [
+        "상위 게시물: 게시물 이름(슬러그)"
+      ],
+      "Parent post: To ping": [
+        "상위 게시물: 핑할 대상"
+      ],
+      "Parent post: Pinged": [
+        "상위 게시물: 핑됨"
+      ],
+      "Parent post: Post modified": [
+        "상위 게시물: 게시물 수정"
+      ],
+      "Parent post: Post modified GMT": [
+        "상위 게시물: 게시물 수정(GMT)"
+      ],
+      "Parent post: Post content filtered": [
+        "상위 게시물: 필터링된 게시물 내용"
+      ],
+      "Parent post: Post parent": [
+        "상위 게시물: 상위 게시물"
+      ],
+      "Parent post: GUID": [
+        "상위 게시물: GUID"
+      ],
+      "Parent post: Permalink": [
+        "상위 게시물: 고유주소"
+      ],
+      "Parent post: Menu order": [
+        "상위 게시물: 메뉴 순서"
+      ],
+      "Parent post: Post type": [
+        "상위 게시물: 게시물 유형"
+      ],
+      "Parent post: Post mime type": [
+        "상위 게시물: 게시물 MIME 유형"
+      ],
+      "Parent post: Comment count": [
+        "상위 게시물: 댓글 수"
+      ],
+      "Parent post: Post format": [
+        "상위 게시물: 게시물 형식"
+      ],
+      "Parent post: Custom field": [
+        "상위 글: 사용자 정의 필드"
+      ],
+      "Custom field (Toolset Types)": [
+        "사용자 정의 필드 (Toolset Types)"
+      ],
+      "Format": [
+        "형식"
+      ],
+      "Fields": [
+        "필드"
+      ],
+      "Term fields (separated by comma)": [
+        "텀 필드(쉼표로 구분)"
+      ],
+      "Parent post: Taxonomy": [
+        "상위 글: 택소노미"
+      ],
+      "Featured image": [
+        "대표 이미지"
+      ],
+      "Attached images": [
+        "첨부 이미지"
+      ],
+      "Attached audios": [
+        "첨부 오디오"
+      ],
+      "Attached videos": [
+        "첨부 동영상"
+      ],
+      "Parent post: Featured image": [
+        "상위 게시물: 대표 이미지"
+      ],
+      "Parent post: Attached images": [
+        "상위 게시물: 첨부 이미지"
+      ],
+      "Parent post: Attached audios": [
+        "상위 게시물: 첨부 오디오"
+      ],
+      "Parent post: Attached videos": [
+        "상위 게시물: 첨부 동영상"
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

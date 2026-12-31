@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\CustomTable\DbConnection;
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreateCustomTable\Callback as CreateCustomTableCallback;
@@ -20,6 +24,7 @@ use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\CustomFields;
 use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\DefaultFields;
 use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\OffsetLimit;
 use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\Ordering;
+use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\Paged;
 use RestRoutes\Hooks\REST\Actions\DisplayData\Parser\Taxonomies;
 use RestRoutes\Hooks\REST\Actions\DisplayData\QueryBuilder as PostsQueryBuilder;
 use RestRoutes\Hooks\REST\Actions\DisplayTaxonomies\QueryBuilder as TaxonomiesQueryBuilder;
@@ -66,11 +71,12 @@ class RouteCallbackFactory
                 return new DisplayDataCallback(
                     new PostsQueryBuilder(
                         [
-                        new DefaultFields(),
-                        new OffsetLimit(),
-                        new Taxonomies(),
-                        new CustomFields(),
-                        new Ordering(),
+                            new DefaultFields(),
+                            new OffsetLimit(),
+                            new Taxonomies(),
+                            new CustomFields(),
+                            new Ordering(),
+                            new Paged(),
                         ]
                     ),
                     new EndpointFinder()
@@ -79,10 +85,11 @@ class RouteCallbackFactory
                 return new DisplayDataCallback(
                     new TaxonomiesQueryBuilder(
                         [
-                        new DefaultFields(),
-                        new OffsetLimit(),
-                        new CustomFields(),
-                        new Ordering(),
+                            new DefaultFields(),
+                            new OffsetLimit(),
+                            new CustomFields(),
+                            new Ordering(),
+                            new Paged(),
                         ]
                     ),
                     new EndpointFinder()
@@ -93,10 +100,11 @@ class RouteCallbackFactory
                 return new DisplayDataCallback(
                     new UsersQueryBuilder(
                         [
-                        new DefaultFields(),
-                        new OffsetLimit(),
-                        new CustomFields(),
-                        new Ordering(),
+                            new DefaultFields(),
+                            new OffsetLimit(),
+                            new CustomFields(),
+                            new Ordering(),
+                            new Paged(),
                         ]
                     ),
                     new EndpointFinder()

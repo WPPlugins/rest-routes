@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
 

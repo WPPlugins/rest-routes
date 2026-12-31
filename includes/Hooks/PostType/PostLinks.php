@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\PostType;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Hooks\IHook;
 use RestRoutes\Hooks\REST\CustomRoutes;
 

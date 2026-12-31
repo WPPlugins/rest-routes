@@ -1,0 +1,3265 @@
+# Copyright (C) 2026 Rest Routes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rest Routes 5.6.0\n"
+"Report-Msgid-Bugs-To: https://www.restroutes.com\n"
+"POT-Creation-Date: 2026-12-31T08:32:30+00:00\n"
+"PO-Revision-Date: 2026-12-31 08:14+0000\n"
+"Last-Translator: Rest Routes\n"
+"Language-Team: Rest Routes\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: rest-routes\n"
+"X-Generator: rest-routes i18n-json-to-po\n"
+
+#. Plugin Name of the plugin
+#: rest-routes.php:3
+msgid "Rest Routes – Custom Endpoints for the REST API"
+msgstr "Rest Routes – REST API 自定义端点"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: rest-routes.php:4 rest-routes.php:7
+msgid "https://www.restroutes.com"
+msgstr "https://www.restroutes.com"
+
+#. Description of the plugin
+#: rest-routes.php:5
+msgid ""
+"Extend the WordPress REST API by creating unlimited advanced custom routes "
+"for your site."
+msgstr "为您的站点创建无限数量的高级自定义路由，扩展 WordPress REST API。"
+
+#. Author of the plugin
+#: rest-routes.php:6 includes/Hooks/Abilities/Registration.php:42
+#: includes/Hooks/Menu/Admin.php:35
+msgid "Rest Routes"
+msgstr "Rest Routes"
+
+#: includes/AI/Providers/AnthropicProvider.php:73
+msgid "Anthropic request failed."
+msgstr "Anthropic 请求失败。"
+
+#: includes/AI/Providers/AnthropicProvider.php:90
+#: includes/AI/Providers/OpenAIProvider.php:77
+#: includes/AI/Providers/OpenAIProvider.php:128
+msgid "The AI provider returned an empty response."
+msgstr "AI 提供商返回了空响应。"
+
+#: includes/AI/Providers/AnthropicProvider.php:102
+#: includes/AI/Providers/OpenAIProvider.php:174
+msgid "The AI provider returned invalid JSON."
+msgstr "AI 提供商返回了无效的 JSON。"
+
+#: includes/AI/Providers/OpenAIProvider.php:63
+#: includes/AI/Providers/OpenAIProvider.php:119
+msgid "OpenAI request failed."
+msgstr "OpenAI 请求失败。"
+
+#: includes/AI/RouteGenerator.php:72
+msgid ""
+"You must consent to sending prompts and site context to your configured AI "
+"provider."
+msgstr "您必须同意将提示词和站点上下文发送给您配置的 AI 提供商。"
+
+#: includes/AI/RouteGenerator.php:85
+msgid "Configure an AI API key before generating routes."
+msgstr "请先配置 AI API 密钥，然后再生成路由。"
+
+#: includes/AI/RouteGenerator.php:94
+msgid "AI generation rate limit exceeded. Try again later."
+msgstr "已超出 AI 生成的速率限制。请稍后重试。"
+
+#: includes/AI/RouteGenerator.php:160
+msgid "AI generation failed after retries."
+msgstr "多次重试后 AI 生成仍然失败。"
+
+#: includes/Authoring/RouteRepository.php:80
+msgid "Route not found."
+msgstr "未找到路由。"
+
+#: includes/Authoring/RouteRepository.php:238
+msgid "A route with this namespace and name already exists."
+msgstr "使用此命名空间和名称的路由已存在。"
+
+#: includes/Hooks/Abilities/Registration.php:43
+msgid "Author and validate custom REST API routes."
+msgstr "编写并验证自定义 REST API 路由。"
+
+#: includes/Hooks/Abilities/Registration.php:63
+msgid "Get Rest Routes schema"
+msgstr "获取 Rest Routes 架构"
+
+#: includes/Hooks/Abilities/Registration.php:64
+msgid "Returns the JSON Schema for rest_route_settings."
+msgstr "返回 rest_route_settings 的 JSON Schema。"
+
+#: includes/Hooks/Abilities/Registration.php:93
+msgid "Validate Rest Routes config"
+msgstr "验证 Rest Routes 配置"
+
+#: includes/Hooks/Abilities/Registration.php:94
+msgid "Dry-run validation of a rest_route_settings object."
+msgstr "对 rest_route_settings 对象进行试运行验证。"
+
+#: includes/Hooks/Abilities/Registration.php:136
+msgid "List Rest Routes"
+msgstr "列出 Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:137
+msgid "List custom routes (id, namespace, routeName, enabled)."
+msgstr "列出自定义路由（id、namespace、routeName、enabled）。"
+
+#: includes/Hooks/Abilities/Registration.php:159
+msgid "Get Rest Route"
+msgstr "获取 Rest Route"
+
+#: includes/Hooks/Abilities/Registration.php:160
+msgid "Fetch full settings for a route by ID."
+msgstr "按 ID 获取路由的完整设置。"
+
+#: includes/Hooks/Abilities/Registration.php:189
+msgid "Get Rest Routes site context"
+msgstr "获取 Rest Routes 站点上下文"
+
+#: includes/Hooks/Abilities/Registration.php:190
+msgid "Post types, taxonomies, and hints for route generation."
+msgstr "用于生成路由的文章类型、分类法和提示信息。"
+
+#: includes/Hooks/Abilities/Registration.php:212
+msgid "Create Rest Route"
+msgstr "创建 Rest Route"
+
+#: includes/Hooks/Abilities/Registration.php:213
+msgid "Create a validated custom route from rest_route_settings JSON."
+msgstr "根据 rest_route_settings JSON 创建经过验证的自定义路由。"
+
+#: includes/Hooks/Abilities/Registration.php:247
+msgid "Update Rest Route"
+msgstr "更新 Rest Route"
+
+#: includes/Hooks/Abilities/Registration.php:248
+msgid "Update a route with validated rest_route_settings JSON."
+msgstr "使用经过验证的 rest_route_settings JSON 更新路由。"
+
+#: includes/Hooks/CLI/Commands.php:113
+msgid "Valid."
+msgstr "有效。"
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:159
+#, php-format
+msgid "Created route %d."
+msgstr "已创建路由 %d。"
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:194
+#, php-format
+msgid "Updated route %d."
+msgstr "已更新路由 %d。"
+
+#: includes/Hooks/CLI/Commands.php:209
+msgid "Missing capability rest_routes_manage_routes."
+msgstr "缺少 rest_routes_manage_routes 权限。"
+
+#: includes/Hooks/CLI/Commands.php:231
+msgid "This command requires Rest Routes Pro."
+msgstr "此命令需要 Rest Routes Pro。"
+
+#: includes/Hooks/CLI/Commands.php:244
+msgid "Pass --file=path/to/route.json"
+msgstr "请传入 --file=path/to/route.json"
+
+#. translators: %s: file path
+#: includes/Hooks/CLI/Commands.php:253
+#, php-format
+msgid "File is not readable: %s"
+msgstr "无法读取文件：%s"
+
+#: includes/Hooks/CLI/Commands.php:262
+msgid "Invalid JSON in file."
+msgstr "文件中的 JSON 无效。"
+
+#: includes/Hooks/Menu/Admin.php:32
+msgid "Rest Routes Pro"
+msgstr "Rest Routes Pro"
+
+#: includes/Hooks/Menu/Admin.php:56
+msgid "Rest Routes: Routes"
+msgstr "Rest Routes：路由"
+
+#: includes/Hooks/Menu/Admin.php:57
+msgid "Routes"
+msgstr "路由"
+
+#: includes/Hooks/Menu/Admin.php:67
+msgid "Rest Routes: Add New Route"
+msgstr "Rest Routes：添加新路由"
+
+#: includes/Hooks/Menu/Admin.php:68 includes/Hooks/Menu/Admin.php:141
+#: includes/Hooks/PostType/Registration.php:29
+msgid "Add New Route"
+msgstr "添加新路由"
+
+#: includes/Hooks/Menu/Admin.php:78 includes/Hooks/Menu/Admin.php:79
+msgid "Rest Routes: Edit Route"
+msgstr "Rest Routes：编辑路由"
+
+#. translators: %s: plugin name (Rest Routes or Rest Routes Pro).
+#: includes/Hooks/Menu/Admin.php:102
+#, php-format
+msgid "Welcome to %s"
+msgstr "欢迎使用 %s"
+
+#. translators: 1: documentation URL, 2: contact page URL.
+#: includes/Hooks/Menu/Admin.php:108
+#, php-format
+msgid ""
+"All the features are fully covered in our <a href=\"%1$s\" "
+"target=\"_blank\">Documentation</a>. If you need any further assistance you "
+"can reach us through the <a href=\"%2$s\" target=\"_blank\">Contact Us</a> "
+"page or writing to hello@restroutes.com."
+msgstr ""
+"所有功能在<a href=\"%1$s\" target=\"_blank\">文档</a>中均有完整说明。如需进一"
+"步帮助，可通过<a href=\"%2$s\" target=\"_blank\">联系我们</a>页面或发送邮件"
+"至 hello@restroutes.com 与我们联系。"
+
+#. translators: %s: blog URL.
+#: includes/Hooks/Menu/Admin.php:121
+#, php-format
+msgid ""
+"Make sure to subscribe to <a href=\"%s\" target=\"_blank\">Our Blog</a> to "
+"receive hints, updates and announcements."
+msgstr ""
+"欢迎订阅<a href=\"%s\" target=\"_blank\">我们的博客</a>，获取使用技巧、更新和"
+"公告。"
+
+#: includes/Hooks/Menu/Admin.php:136
+msgid "Manage your routes or create a fresh one."
+msgstr "管理您的路由，或创建一个新路由。"
+
+#: includes/Hooks/Menu/Admin.php:143
+msgid "My Routes"
+msgstr "我的路由"
+
+#: includes/Hooks/Menu/Admin.php:147
+msgid "Front-end Developers"
+msgstr "前端开发者"
+
+#: includes/Hooks/Menu/Admin.php:148
+msgid ""
+"If you are a WordPress front-end developer or a mobile developer that uses "
+"WordPress as a back-end service you would take a lot from Rest Routes. You "
+"can build your front-end applications using any framework of your choice "
+"(React, Vue, etc.) and then use Rest Routes to design the custom endpoints "
+"that they will consume without the need of touching PHP code for it."
+msgstr ""
+"如果您是 WordPress 前端开发者，或是将 WordPress 用作后端服务的移动应用开发"
+"者，Rest Routes 会让您受益匪浅。您可以使用任意框架（React、Vue 等）构建前端应"
+"用，再用 Rest Routes 设计这些应用要调用的自定义端点，完全无需编写 PHP 代码。"
+
+#: includes/Hooks/Menu/Admin.php:158
+msgid "Integration with third-party APIs"
+msgstr "与第三方 API 集成"
+
+#: includes/Hooks/Menu/Admin.php:159
+msgid ""
+"This plugin is recommended for you that is developing WordPress applications "
+"that need to communicate with external servers. You can easily build custom "
+"routes that will both expose data to the third-party server and populate "
+"data into your WordPress application database."
+msgstr ""
+"如果您正在开发需要与外部服务器通信的 WordPress 应用，推荐使用此插件。您可以轻"
+"松构建自定义路由，既能向第三方服务器开放数据，也能将数据写入您的 WordPress 应"
+"用数据库。"
+
+#: includes/Hooks/Menu/Admin.php:167
+msgid "WordPress Headless Applications"
+msgstr "WordPress 无头应用"
+
+#: includes/Hooks/Menu/Admin.php:168
+msgid ""
+"If you are simply using the WordPress as a back-end application, which means "
+"that you are not using anything related to the front-end of the WordPress, "
+"such as Themes, then this plugin is fully recommended for you. You can "
+"easily build custom routes that will let you expose your back-end data and "
+"also populate existing database tables."
+msgstr ""
+"如果您只是将 WordPress 用作后端应用，也就是说不使用主题等任何与 WordPress 前"
+"端相关的功能，那么强烈推荐使用此插件。您可以轻松构建自定义路由，开放后端数"
+"据，并向现有数据库表写入数据。"
+
+#: includes/Hooks/Menu/Admin.php:178
+msgid "Documentation & Help"
+msgstr "文档与帮助"
+
+#: includes/Hooks/Menu/Admin.php:183
+msgid "Using the Custom SQL Query endpoint type"
+msgstr "使用“自定义 SQL 查询”端点类型"
+
+#: includes/Hooks/Menu/Admin.php:188
+msgid ""
+"Showing custom post types / custom fields and filtering through URL parameter"
+msgstr "显示自定义文章类型 / 自定义字段并通过 URL 参数筛选"
+
+#: includes/Hooks/Menu/Admin.php:193
+msgid "Creating custom post types / custom fields"
+msgstr "创建自定义文章类型 / 自定义字段"
+
+#: includes/Hooks/Menu/Admin.php:216
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:36
+#: includes/Hooks/Menu/AiBuilderPage.php:117
+#: includes/Hooks/Menu/AiBuilderPage.php:138
+msgid "AI Route Builder"
+msgstr "AI 路由构建器"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:37
+msgid "AI Builder"
+msgstr "AI 构建器"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:88
+msgid "Request failed"
+msgstr "请求失败"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:89
+msgid "API key is saved (hidden). Enter a new key to replace it."
+msgstr "API 密钥已保存（已隐藏）。如需替换，请输入新密钥。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:93
+msgid "No API key saved yet."
+msgstr "尚未保存 API 密钥。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:94
+msgid "Saving…"
+msgstr "正在保存…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:95
+msgid "Saved."
+msgstr "已保存。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:96
+msgid "Generating…"
+msgstr "正在生成…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:97
+msgid "Preview ready."
+msgstr "预览已就绪。"
+
+#. translators: %d: saved route post ID
+#: includes/Hooks/Menu/AiBuilderPage.php:99
+#, php-format
+msgid "Saved route #%d."
+msgstr "已保存路由 #%d。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:100
+msgid "enabled:"
+msgstr "启用："
+
+#: includes/Hooks/Menu/AiBuilderPage.php:110
+msgid "You do not have permission to access this page."
+msgstr "抱歉，您无权访问此页面。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:119
+msgid "The AI Route Builder is available in Rest Routes Pro."
+msgstr "AI 路由构建器仅在 Rest Routes Pro 中提供。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:131
+msgid ""
+"GET published products, filter by category slug param, return title and "
+"featured image; require edit_posts"
+msgstr ""
+"GET 已发布的产品，按分类别名参数筛选，返回标题和特色图片；需要 edit_posts 权"
+"限"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:142
+msgid ""
+"Describe the endpoint you want. Preview the validated JSON, then save. "
+"Custom SQL is never generated."
+msgstr ""
+"描述您想要的端点。预览经过验证的 JSON 后即可保存。绝不会生成自定义 SQL。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:156
+msgid "Provider settings (BYO key)"
+msgstr "提供商设置（使用自有密钥）"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:161
+msgid ""
+"Keys are encrypted at rest and never sent back to the browser after save. "
+"Prompts go only to the provider you configure — Rest Routes does not host an "
+"LLM proxy."
+msgstr ""
+"密钥以加密方式存储，保存后绝不会回传到浏览器。提示词只会发送给您配置的提供商"
+"——Rest Routes 不提供 LLM 代理服务。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:172
+msgid "Provider"
+msgstr "提供商"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:179
+msgid "OpenAI-compatible"
+msgstr "兼容 OpenAI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:186
+msgid "Anthropic"
+msgstr "Anthropic"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:194
+msgid "Model"
+msgstr "模型"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:209
+msgid "Base URL (optional)"
+msgstr "基础 URL（可选）"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:224
+msgid "API key"
+msgstr "API 密钥"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:239
+msgid "Consent"
+msgstr "同意"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:246
+msgid ""
+"I understand prompts and site context (post types, taxonomies) will be sent "
+"to my configured AI provider."
+msgstr ""
+"我了解提示词和站点上下文（文章类型、分类法）将发送给我配置的 AI 提供商。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:262
+msgid "Save AI settings"
+msgstr "保存 AI 设置"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:269
+msgid "Build with AI"
+msgstr "使用 AI 构建"
+
+#. translators: %d: route ID
+#: includes/Hooks/Menu/AiBuilderPage.php:275
+#, php-format
+msgid ""
+"Iterating on route #%d. Clear the route ID below to create a new route "
+"instead."
+msgstr "正在迭代路由 #%d。如需改为创建新路由，请清除下方的路由 ID。"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:287
+msgid "Existing route ID (optional)"
+msgstr "现有路由 ID（可选）"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:302
+msgid "Describe the route"
+msgstr "描述路由"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:317
+msgid "Generate preview"
+msgstr "生成预览"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:322
+msgid "Preview"
+msgstr "预览"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:327
+msgid "View JSON"
+msgstr "查看 JSON"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:337
+msgid "Save route"
+msgstr "保存路由"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:345
+msgid "Open in visual editor"
+msgstr "在可视化编辑器中打开"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:386
+msgid "Want help authoring this route?"
+msgstr "需要帮助编写此路由吗？"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:388
+msgid "Edit with AI"
+msgstr "使用 AI 编辑"
+
+#: includes/Hooks/PostType/Registration.php:24
+msgctxt "post type general name"
+msgid "Routes"
+msgstr "路由"
+
+#: includes/Hooks/PostType/Registration.php:25
+msgctxt "post type singular name"
+msgid "Route"
+msgstr "路由"
+
+#: includes/Hooks/PostType/Registration.php:26
+msgctxt "admin menu"
+msgid "Routes"
+msgstr "路由"
+
+#: includes/Hooks/PostType/Registration.php:27
+msgctxt "add new on admin bar"
+msgid "Route"
+msgstr "路由"
+
+#: includes/Hooks/PostType/Registration.php:28
+msgctxt "book"
+msgid "Add New"
+msgstr "添加"
+
+#: includes/Hooks/PostType/Registration.php:30
+msgid "New Route"
+msgstr "新路由"
+
+#: includes/Hooks/PostType/Registration.php:31
+msgid "Edit Route"
+msgstr "编辑路由"
+
+#: includes/Hooks/PostType/Registration.php:32
+msgid "View Route"
+msgstr "查看路由"
+
+#: includes/Hooks/PostType/Registration.php:33
+msgid "All Routes"
+msgstr "所有路由"
+
+#: includes/Hooks/PostType/Registration.php:34
+msgid "Search Routes"
+msgstr "搜索路由"
+
+#: includes/Hooks/PostType/Registration.php:35
+msgid "Parent Routes:"
+msgstr "父级路由："
+
+#: includes/Hooks/PostType/Registration.php:36
+msgid "No routes found."
+msgstr "未找到路由。"
+
+#: includes/Hooks/PostType/Registration.php:37
+msgid "No routes found in Trash."
+msgstr "回收站中未找到路由。"
+
+#: includes/Hooks/PostType/Registration.php:42
+msgid "Description."
+msgstr "描述。"
+
+#: includes/Hooks/PostType/RouteDuplication.php:42
+msgid "Duplicate this item"
+msgstr "复制此项目"
+
+#: includes/Hooks/PostType/RouteDuplication.php:43
+msgid "Duplicate"
+msgstr "复制"
+
+#: includes/Hooks/PostType/RouteDuplication.php:52
+msgid "Sorry, you are not allowed to duplicate routes."
+msgstr "抱歉，您无权复制路由。"
+
+#: includes/Hooks/PostType/RouteDuplication.php:61
+msgid "No post to duplicate has been supplied!"
+msgstr "未提供要复制的文章！"
+
+#: includes/Hooks/PostType/RouteDuplication.php:83
+msgid "Invalid route to duplicate."
+msgstr "要复制的路由无效。"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:33
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:32
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:32
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:31
+#: includes/Hooks/REST/Actions/DeleteCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/DisplayCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:34
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:31
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:33
+msgid "Endpoint could not be found"
+msgstr "找不到端点"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:44
+msgid ""
+"There was a problem while trying to insert a new entity. Please double-check "
+"your custom route settings and see if you are not missing something."
+msgstr ""
+"插入新实体时出现问题。请仔细检查您的自定义路由设置，确认是否遗漏了某些内容。"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:35
+#: includes/Hooks/REST/Actions/DisplayCustomTable/QueryBuilder.php:47
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:34
+msgid "Please choose a valid table."
+msgstr "请选择有效的数据表。"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:52
+msgid "Please provide at least one valid column to insert."
+msgstr "请至少提供一个要插入的有效列。"
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:45
+msgid "Post could not be created"
+msgstr "无法创建文章"
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:82
+msgid "Post created"
+msgstr "文章已创建"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:54
+msgid "Taxonomy term could not be created"
+msgstr "无法创建分类项目"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:82
+msgid "Taxonomy created"
+msgstr "分类法已创建"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:48
+msgid "User could not be created"
+msgstr "无法创建用户"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:68
+msgid "User created"
+msgstr "用户已创建"
+
+#: includes/Hooks/REST/Actions/CreateUsers/UserCreation.php:39
+msgid "Password is a required parameter"
+msgstr "密码为必填参数"
+
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:75
+msgid "Multiple SQL statements are not allowed."
+msgstr "不允许执行多条 SQL 语句。"
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:35
+msgid ""
+"You want to delete items from a custom table but forgot to choose a valid "
+"table."
+msgstr "您想从自定义数据表中删除项目，但尚未选择有效的数据表。"
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:49
+msgid "Delete requires at least one WHERE filter."
+msgstr "删除操作至少需要一个 WHERE 筛选条件。"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:58
+msgid "No data has been updated"
+msgstr "未更新任何数据"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:44
+msgid "Please provide at least one column to update."
+msgstr "请至少提供一个要更新的列。"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:56
+msgid "Update requires at least one WHERE filter."
+msgstr "更新操作至少需要一个 WHERE 筛选条件。"
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:46
+msgid "Post could not be updated"
+msgstr "无法更新文章"
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:78
+msgid "Post updated"
+msgstr "文章已更新"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:43
+msgid "User could not be updated"
+msgstr "无法更新用户"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:63
+msgid "User updated"
+msgstr "用户已更新"
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:56
+msgid "Invalid HTTP method configured for REST API call."
+msgstr "为 REST API 调用配置的 HTTP 方法无效。"
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:64
+msgid "Invalid or disallowed outbound URL configured for REST API call."
+msgstr "为 REST API 调用配置的出站 URL 无效或不被允许。"
+
+#: includes/Hooks/REST/AuthoringController.php:209
+msgid "Sorry, you are not allowed to manage Rest Routes."
+msgstr "抱歉，您无权管理 Rest Routes。"
+
+#: includes/Hooks/REST/AuthoringController.php:228
+msgid ""
+"Creating and updating routes via the authoring API requires Rest Routes Pro."
+msgstr "通过编写 API 创建和更新路由需要 Rest Routes Pro。"
+
+#: includes/Hooks/REST/AuthoringController.php:328
+msgid "Pass confirm=1 to apply updates via the authoring API."
+msgstr "通过编写 API 应用更新时请传入 confirm=1。"
+
+#: includes/Hooks/REST/AuthoringController.php:429
+msgid "Prompt is required."
+msgstr "提示词为必填项。"
+
+#: includes/Hooks/REST/AuthoringController.php:496
+msgid "AI Builder requires Pro."
+msgstr "AI 构建器需要 Pro 版。"
+
+#: includes/Hooks/REST/CustomTables.php:92
+msgid "Sorry, you are not allowed to access custom table schema."
+msgstr "抱歉，您无权访问自定义数据表结构。"
+
+#: includes/Hooks/REST/NewRoute.php:97
+msgid "Sorry, you are not allowed to view routes."
+msgstr "抱歉，您无权查看路由。"
+
+#: includes/Hooks/REST/NewRoute.php:105
+msgid "Sorry, you are not allowed to create new routes."
+msgstr "抱歉，您无权创建新路由。"
+
+#: includes/Hooks/REST/NewRoute.php:114
+msgid "Cannot create existing route."
+msgstr "无法创建已存在的路由。"
+
+#: includes/Hooks/REST/NewRoute.php:123
+msgid "Invalid settings"
+msgstr "设置无效"
+
+#: includes/Repository/CustomTable.php:103
+msgid "Invalid table name."
+msgstr "数据表名称无效。"
+
+#: includes/Repository/CustomTable.php:113
+msgid "Table is not in the allowlist of known tables."
+msgstr "该数据表不在已知数据表的允许列表中。"
+
+#: includes/Schema/RouteSettingsValidator.php:35
+msgid "Route settings must be an object."
+msgstr "路由设置必须是对象。"
+
+#: includes/Schema/RouteSettingsValidator.php:102
+msgid "Route settings failed schema validation."
+msgstr "路由设置未通过架构验证。"
+
+#: assets/ai-builder/ai-builder.js:131
+msgid "cap"
+msgstr "权限"
+
+#: assets/ai-builder/ai-builder.js:135
+msgid "params:"
+msgstr "参数："
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:14
+msgid "Namespace:"
+msgstr "命名空间："
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:21
+msgid "For example: v1/my-company"
+msgstr "例如：v1/my-company"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:25
+msgid "Route Name:"
+msgstr "路由名称："
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:32
+msgid "For example: products/list"
+msgstr "例如：products/list"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:36
+msgid "Custom endpoint URL (after save):"
+msgstr "自定义端点 URL（保存后）："
+
+#. translators: %d: maximum custom field filters in free
+#: src/js/components/customRoute/ClassicCustomFieldsNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d Custom Field. Get "
+"Pro to add unlimited custom field filters."
+msgstr ""
+"基础版最多只能添加 %d 个自定义字段。升级到 Pro 版可添加不限数量的自定义字段筛"
+"选条件。"
+
+#. translators: %d: maximum URL custom parameters in free
+#: src/js/components/customRoute/ClassicCustomParametersNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d URL custom "
+"parameter. Get Pro to add unlimited URL custom parameters."
+msgstr ""
+"基础版最多只能添加 %d 个 URL 自定义参数。升级到 Pro 版可添加不限数量的 URL 自"
+"定义参数。"
+
+#. translators: %d: maximum output fields in free
+#: src/js/components/customRoute/ClassicOutputNotice.js:11
+msgid ""
+"Through the basic version you are limited to output only %d. Get Pro to "
+"output unlimited fields."
+msgstr "基础版最多只能输出 %d 个。升级到 Pro 版可输出不限数量的字段。"
+
+#: src/js/components/customRoute/customRoute.js:177
+#: src/js/components/customRoute/customRoute.js:224
+msgid "createPost"
+msgstr "createPost"
+
+#: src/js/components/customRoute/customRoute.js:250
+#: src/js/components/customRoute/customRoute.js:258
+msgid "mainRelationType"
+msgstr "mainRelationType"
+
+#: src/js/components/customRoute/customRoute.js:284
+msgid "Switch on/off the whole route"
+msgstr "启用/停用整个路由"
+
+#: src/js/components/customRoute/customRoute.js:295
+msgid ""
+"You are using a basic version of Rest Routes. Upgrade now for unlocking all "
+"the powerful features of Rest Routes Pro!"
+msgstr ""
+"您正在使用 Rest Routes 基础版。立即升级，解锁 Rest Routes Pro 的全部强大功"
+"能！"
+
+#: src/js/components/customRoute/customRoute.js:301
+msgid "Save"
+msgstr "保存"
+
+#: src/js/components/customRoute/customRoute.js:302
+msgid "Add new endpoint"
+msgstr "添加新端点"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:13
+#: src/js/components/customRoute/Endpoints/Action/Action.js:30
+#: src/js/components/customRoute/Endpoints/Action/Action.js:42
+#: src/js/components/customRoute/Endpoints/Action/Action.js:59
+msgid "Create"
+msgstr "创建"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:15
+msgid "Use this action if you want to create an endpoint for creating a post"
+msgstr "如需创建用于新建文章的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:18
+#: src/js/components/customRoute/Endpoints/Action/Action.js:35
+#: src/js/components/customRoute/Endpoints/Action/Action.js:47
+#: src/js/components/customRoute/Endpoints/Action/Action.js:69
+msgid "Display"
+msgstr "显示"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:20
+msgid "Use this action if you want to create an endpoint for displaying posts"
+msgstr "如需创建用于显示文章的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:23
+#: src/js/components/customRoute/Endpoints/Action/Action.js:52
+#: src/js/components/customRoute/Endpoints/Action/Action.js:74
+msgid "Edit"
+msgstr "编辑"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:25
+msgid "Use this action if you want to create an endpoint for editing a post"
+msgstr "如需创建用于编辑文章的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:32
+msgid ""
+"Use this action if you want to create an endpoint for creating taxonomy terms"
+msgstr "如需创建用于新建分类项目的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:37
+msgid ""
+"Use this action if you want to create an endpoint for displaying taxonomy "
+"terms"
+msgstr "如需创建用于显示分类项目的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:44
+msgid "Use this action if you want to create an endpoint creating users"
+msgstr "如需创建用于新建用户的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:49
+msgid "Use this action if you want to create an endpoint for displaying users"
+msgstr "如需创建用于显示用户的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:54
+msgid "Use this action if you want to create an endpoint for editing users"
+msgstr "如需创建用于编辑用户的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:61
+msgid ""
+"Use this action if you want to create an endpoint for inserting data into "
+"any custom database tables"
+msgstr "如需创建用于向任意自定义数据表插入数据的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:64
+msgid "Delete"
+msgstr "删除"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:66
+msgid ""
+"Use this action if you want to create an endpoint for deleting data from "
+"custom database tables"
+msgstr "如需创建用于从自定义数据表删除数据的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:71
+msgid ""
+"Use this action if you want to create an endpoint for displaying data from "
+"your custom database tables"
+msgstr "如需创建用于显示自定义数据表数据的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:76
+#: src/js/components/customRoute/Endpoints/Action/Action.js:88
+msgid ""
+"Use this action if you want to create an endpoint for editing data from "
+"custom database tables"
+msgstr "如需创建用于编辑自定义数据表数据的端点，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:81
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:50
+msgid "Custom SQL Query"
+msgstr "自定义 SQL 查询"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:83
+msgid ""
+"This action can be used to perform custom SQL queries to display, update, "
+"create or delete table entries"
+msgstr "此操作可用于执行自定义 SQL 查询，以显示、更新、创建或删除数据表记录"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:86
+msgid "REST API call"
+msgstr "REST API 调用"
+
+#. translators: 1: label, 2: value
+#: src/js/components/customRoute/Endpoints/Action/Action.js:109
+msgid "%1$s: %2$s"
+msgstr "%1$s：%2$s"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:126
+msgid "Endpoint Type"
+msgstr "端点类型"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:128
+msgid ""
+"Here is where you define the heart of your endpoint. This option will unlock "
+"you features that are supposed to be used to a particular kind of endpoint."
+msgstr "在此定义端点的核心功能。该选项会解锁适用于特定类型端点的功能。"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:130
+msgid "Posts"
+msgstr "文章"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:133
+msgid "Taxonomies"
+msgstr "分类法"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:136
+msgid "Users"
+msgstr "用户"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:139
+msgid "Custom Table"
+msgstr "自定义数据表"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:140
+#: src/js/components/customRoute/Endpoints/Action/Action.js:143
+msgid "(PRO)"
+msgstr "(PRO)"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:142
+msgid "Advanced"
+msgstr "高级"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:13
+msgid "Create Entries on Custom Tables"
+msgstr "在自定义数据表中创建记录"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to insert data into any custom "
+"database table."
+msgstr "当您需要向任意自定义数据表插入数据时，应使用此操作。"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:60
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:74
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:146
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:192
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:201
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:233
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:251
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:269
+msgid "Value"
+msgstr "值"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:36
+msgid "Type to store"
+msgstr "存储类型"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:37
+msgid "Select a data type"
+msgstr "选择数据类型"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:45
+msgid "Default Fields (%d)"
+msgstr "默认字段（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for define how the columns of the new entry will be "
+"populated on your custom table."
+msgstr "使用此区域定义如何填充自定义数据表中新记录的各列。"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:62
+msgid "Select a column:"
+msgstr "选择列："
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:41
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:108
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:228
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:69
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:78
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:63
+msgid "Select a field"
+msgstr "选择字段"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:75
+msgid "Add a column"
+msgstr "添加列"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateData.js:11
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:14
+msgid "Create Posts"
+msgstr "创建文章"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:17
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:16
+msgid ""
+"Use this action if you want to create new posts through this particular "
+"endpoint, as well as taxonomies and custom fields"
+msgstr "如需通过此端点创建新文章以及分类法和自定义字段，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:94
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:35
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:19
+msgid "Custom field"
+msgstr "自定义字段"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:120
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:42
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:423
+msgid "Custom field name"
+msgstr "自定义字段名称"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:37
+msgid "Custom Fields (%d)"
+msgstr "自定义字段（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:42
+msgid "Add custom field"
+msgstr "添加自定义字段"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:26
+msgid "Post title"
+msgstr "文章标题"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:26
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:32
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:27
+msgid "Post content"
+msgstr "文章内容"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:28
+msgid "Post excerpt"
+msgstr "文章摘要"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:30
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:29
+msgid "Post date"
+msgstr "文章日期"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:30
+msgid "Post password"
+msgstr "文章密码"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:30
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:31
+msgid "Post parent"
+msgstr "父文章"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:31
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:47
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:32
+msgid "Menu order"
+msgstr "菜单顺序"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:29
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:37
+msgid "Post author"
+msgstr "文章作者"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:39
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:38
+msgid "Field type"
+msgstr "字段类型"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:39
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:155
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:191
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:50
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:40
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:49
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:39
+msgid "Select a field type"
+msgstr "选择字段类型"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:61
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:59
+msgid "Add"
+msgstr "添加"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:16
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:16
+msgid "Term"
+msgstr "分类项目"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:134
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:143
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:179
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:27
+msgid "Taxonomy"
+msgstr "分类法"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:144
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:180
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:28
+msgid "Select a taxonomy"
+msgstr "选择分类法"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:48
+msgid "Custom Field Name"
+msgstr "自定义字段名称"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:55
+msgid "Custom Field Value"
+msgstr "自定义字段值"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:52
+msgid "Taxonomies (%d)"
+msgstr "分类法（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:70
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:60
+msgid "Add term"
+msgstr "添加分类项目"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:13
+msgid "Create Taxonomies"
+msgstr "创建分类法"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:16
+msgid ""
+"Use this action if you want to create new taxonomies through this particular "
+"endpoint, as well as term fields."
+msgstr "如需通过此端点创建新的分类法及分类项目字段，请使用此操作。"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:25
+msgid "Term name"
+msgstr "术语名称"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:26
+msgid "Term slug"
+msgstr "术语别名"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:27
+msgid "Term description"
+msgstr "术语描述"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:13
+msgid "Create Users"
+msgstr "创建用户"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:16
+msgid "User role"
+msgstr "用户角色"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:39
+msgid "User Password"
+msgstr "用户密码"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid "This is a dangerous endpoint type!"
+msgstr "这是一种危险的端点类型！"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention to the query you are writing, you "
+"may turn your site completely unusable when using wrong queries."
+msgstr ""
+"您必须清楚自己在做什么。此端点可以更新任意数据表中的单条或一批记录，包括 "
+"WordPress 默认数据表。因此请务必留意您编写的查询，错误的查询可能导致站点完全"
+"无法使用。"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"This a very advanced endpoint type. It should be used by developers in order "
+"to write custom SQL queries that will be executed by the endpoint. If you "
+"write a custom SELECT query, the results of the query will be returned."
+msgstr ""
+"这是一种非常高级的端点类型，适合需要编写由端点执行的自定义 SQL 查询的开发者使"
+"用。如果您编写自定义 SELECT 查询，将返回查询结果。"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"If you don't know what you are doing, please choose another endpoint type."
+msgstr "如果您不清楚自己在做什么，请选择其他端点类型。"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:57
+msgid ""
+"You can use placeholders for replacing URL parameters into your custom SQL "
+"query. For this, you must wrap it with %, like ID = %post_id% - where "
+"post_id is your custom URL parameter for the endpoint."
+msgstr ""
+"您可以使用占位符将 URL 参数代入自定义 SQL 查询。为此，须用 % 将其括起来，例"
+"如 ID = %post_id%，其中 post_id 是端点的自定义 URL 参数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:13
+msgid "Delete Custom Table"
+msgstr "删除自定义数据表记录"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you delete "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"您必须清楚自己在做什么。此端点可以删除任意数据表中的单条或一批记录，包括 "
+"WordPress 默认数据表。因此请特别留意“筛选条件”区域，并务必备份数据库。"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to delete entries from a custom "
+"database table."
+msgstr "当您需要从自定义数据表中删除记录时，应使用此操作。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:74
+msgid "Compare"
+msgstr "比较"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:75
+msgid "Select a comparison type"
+msgstr "选择比较类型"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for refining your query by adding filters for the table "
+"columns."
+msgstr "使用此区域为数据表列添加筛选条件，以细化查询。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:64
+msgid "Relation Type:"
+msgstr "关系类型："
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:78
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:55
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:514
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:528
+msgid "AND"
+msgstr "AND"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:79
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:56
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:518
+msgid "OR"
+msgstr "OR"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:85
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:117
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:74
+msgid "Add a filter"
+msgstr "添加筛选条件"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:16
+msgid "Display Custom Table"
+msgstr "显示自定义数据表"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:19
+msgid ""
+"This action should be used whenever you want to output data from custom "
+"database tables."
+msgstr "当您需要输出自定义数据表中的数据时，应使用此操作。"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:225
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:75
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:60
+msgid "Fields to display in the output: (%d)"
+msgstr "输出中显示的字段：（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:53
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:238
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:72
+msgid "Add field"
+msgstr "添加字段"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:30
+msgid "Table Selection"
+msgstr "数据表选择"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:32
+msgid "Select a database table:"
+msgstr "选择数据表："
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:568
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:31
+msgid "Type"
+msgstr "类型"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:54
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:50
+msgid "Query Group"
+msgstr "查询组"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:51
+msgid "Select a group"
+msgstr "选择组"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:70
+msgid ""
+"Use this section for adding one or more custom field filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"使用此区域为端点添加一个或多个自定义字段筛选条件。您可以设置固定值，或选择已"
+"定义的参数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:72
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your meta fields."
+msgstr "如需对某些条件分组，请先创建查询组，再关联您的元字段。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:53
+msgid "Main relation type:"
+msgstr "主关系类型："
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:83
+msgid "Add custom field filter"
+msgstr "添加自定义字段筛选条件"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:14
+msgid "Post ID"
+msgstr "文章 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:29
+msgid "Page ID"
+msgstr "页面 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:30
+msgid "Page name"
+msgstr "页面名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:31
+msgid "Post parent ID"
+msgstr "父文章 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:32
+msgid "Post parent ID NOT"
+msgstr "排除父文章 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:33
+msgid "Post ID NOT"
+msgstr "排除文章 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:34
+msgid "Author ID"
+msgstr "作者 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:35
+msgid "Author name"
+msgstr "作者名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:36
+msgid "Author name NOT"
+msgstr "排除作者名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:37
+msgid "Post search"
+msgstr "文章搜索"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:40
+msgid "Post date exactly"
+msgstr "发布日期等于"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:61
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:79
+msgid "Value: (YYYY-mm-dd)"
+msgstr "值：（YYYY-mm-dd）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:83
+msgid "Parameter (YYYY-mm-dd)"
+msgstr "参数（YYYY-mm-dd）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:70
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:88
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:37
+msgid "Select a parameter"
+msgstr "选择参数"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:58
+msgid "Post date before"
+msgstr "发布日期早于"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:76
+msgid "Post date after"
+msgstr "发布日期晚于"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:102
+msgid ""
+"Use this section for adding a filter for one or more default post fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"使用此区域为一个或多个默认文章字段添加筛选条件。您可以为其设置固定值，或使用"
+"已定义的参数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:106
+msgid "Select a filter type:"
+msgstr "选择筛选类型："
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:18
+msgid "Display Posts Data"
+msgstr "显示文章数据"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:21
+msgid ""
+"This action should be used whenever you want to output posts as well as post "
+"custom fields."
+msgstr "当您需要输出文章及文章自定义字段时，应使用此操作。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:34
+msgid "Limit & Offset"
+msgstr "数量限制与偏移量"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:35
+msgid ""
+"Use this section for limiting (Limit) the number of items you want to "
+"display and for skipping (Offset) items."
+msgstr "使用此区域限制（Limit）要显示的项目数量，以及跳过（Offset）部分项目。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:36
+msgid ""
+"This section is very useful also in case you want to add pagination to your "
+"endpoint."
+msgstr "如果您想为端点添加分页功能，此区域同样非常有用。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:40
+msgid "Offset"
+msgstr "偏移量"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:48
+msgid "Items Per Page"
+msgstr "每页项目数"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:237
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:415
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:524
+#: src/js/store/reducers/subFields.js:99
+msgid "Order by"
+msgstr "排序依据"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:216
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:301
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:394
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:503
+#: src/js/store/reducers/subFields.js:78
+msgid "Order"
+msgstr "排序方式"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:31
+msgid "Post date GMT"
+msgstr "文章日期（GMT）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:242
+msgid "Post status"
+msgstr "文章状态"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:35
+msgid "Comment status"
+msgstr "评论状态"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:36
+msgid "Ping status"
+msgstr "Ping 状态"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:38
+msgid "Post name"
+msgstr "文章别名"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:39
+msgid "To ping"
+msgstr "待 Ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:40
+msgid "Pinged"
+msgstr "已 Ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:41
+msgid "Post modified"
+msgstr "文章修改时间"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:42
+msgid "Post modified GMT"
+msgstr "文章修改时间（GMT）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:43
+msgid "Post content filtered"
+msgstr "已过滤的文章内容"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:45
+msgid "GUID"
+msgstr "GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:46
+msgid "Permalink"
+msgstr "永久链接"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:224
+msgid "Post type"
+msgstr "文章类型"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:49
+msgid "Post mime type"
+msgstr "文章 MIME 类型"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:50
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:588
+msgid "Comment count"
+msgstr "评论数"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:51
+msgid "Post format"
+msgstr "文章形式"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:53
+msgid "Parent post: Post ID"
+msgstr "父文章：文章 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:54
+msgid "Parent post: Post title"
+msgstr "父文章：文章标题"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:55
+msgid "Parent post: Post author"
+msgstr "父文章：文章作者"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:56
+msgid "Parent post: Post date"
+msgstr "父文章：文章日期"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:57
+msgid "Parent post: Post date GMT"
+msgstr "父文章：文章日期（GMT）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:58
+msgid "Parent post: Post content"
+msgstr "父文章：文章内容"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:59
+msgid "Parent post: Post excerpt"
+msgstr "父文章：文章摘要"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:60
+msgid "Parent post: Post status"
+msgstr "父文章：文章状态"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:61
+msgid "Parent post: Comment status"
+msgstr "父文章：评论状态"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:62
+msgid "Parent post: Ping status"
+msgstr "父文章：Ping 状态"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:63
+msgid "Parent post: Post password"
+msgstr "父文章：文章密码"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:64
+msgid "Parent post: Post name"
+msgstr "父文章：文章别名"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:65
+msgid "Parent post: To ping"
+msgstr "父文章：待 Ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:66
+msgid "Parent post: Pinged"
+msgstr "父文章：已 Ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:67
+msgid "Parent post: Post modified"
+msgstr "父文章：文章修改时间"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:68
+msgid "Parent post: Post modified GMT"
+msgstr "父文章：文章修改时间（GMT）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:69
+msgid "Parent post: Post content filtered"
+msgstr "父文章：已过滤的文章内容"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:70
+msgid "Parent post: Post parent"
+msgstr "父文章：父文章"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:71
+msgid "Parent post: GUID"
+msgstr "父文章：GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:72
+msgid "Parent post: Permalink"
+msgstr "父文章：永久链接"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:73
+msgid "Parent post: Menu order"
+msgstr "父文章：菜单顺序"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:74
+msgid "Parent post: Post type"
+msgstr "父文章：文章类型"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:75
+msgid "Parent post: Post mime type"
+msgstr "父文章：文章 MIME 类型"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:76
+msgid "Parent post: Comment count"
+msgstr "父文章：评论数"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:77
+msgid "Parent post: Post format"
+msgstr "父文章：文章形式"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:81
+msgid "Parent post: Custom field"
+msgstr "父级文章：自定义字段"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:107
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:49
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:48
+msgid "Custom field name display"
+msgstr "自定义字段显示名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:114
+msgid "Custom field (Toolset Types)"
+msgstr "自定义字段（Toolset Types）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:127
+msgid "Format"
+msgstr "格式"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:154
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:190
+msgid "Fields"
+msgstr "字段"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:162
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:198
+msgid "Term fields (separated by comma)"
+msgstr "分类项目字段（以逗号分隔）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:170
+msgid "Parent post: Taxonomy"
+msgstr "父级文章：分类法"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:204
+msgid "Featured image"
+msgstr "特色图片"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:205
+msgid "Attached images"
+msgstr "附加图片"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:206
+msgid "Attached audios"
+msgstr "附加音频"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:207
+msgid "Attached videos"
+msgstr "附加视频"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:209
+msgid "Parent post: Featured image"
+msgstr "父文章：特色图片"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:210
+msgid "Parent post: Attached images"
+msgstr "父文章：附加图片"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:211
+msgid "Parent post: Attached audios"
+msgstr "父文章：附加音频"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:212
+msgid "Parent post: Attached videos"
+msgstr "父文章：附加视频"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:24
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:195
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:280
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:373
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:482
+msgid "Pagination"
+msgstr "分页"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:27
+msgid "Page number"
+msgstr "页码"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:36
+msgid ""
+"This will add a custom parameter called \"page\" that can be used by you to "
+"connect the field source with this custom parameter."
+msgstr ""
+"这将添加一个名为 \"page\" 的自定义参数，您可以用它将字段来源关联到该自定义参"
+"数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:44
+msgid "Add custom parameter"
+msgstr "添加自定义参数"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:32
+msgid "Group"
+msgstr "组"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:40
+msgid "Group name"
+msgstr "组名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:49
+msgid "Relation"
+msgstr "关系"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:62
+msgid "Query Groups (%d)"
+msgstr "查询组（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:64
+msgid ""
+"Query Groups are used for grouping meta fields, so you can have nested query "
+"levels."
+msgstr "查询组用于对元字段进行分组，从而实现嵌套查询层级。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:67
+msgid "Add a group"
+msgstr "添加组"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:67
+msgid ""
+"Use this section for adding one or more custom taxonomy filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"使用此区域为端点添加一个或多个自定义分类法筛选条件。您可以设置固定值，或选择"
+"已定义的参数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:69
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your terms."
+msgstr "如需对某些条件分组，请先创建查询组，再关联您的分类项目。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:80
+msgid "Add term filter"
+msgstr "添加分类项目筛选条件"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+msgid "Post IDs"
+msgstr "文章 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Value (separated by comma)"
+msgstr "值（以逗号分隔）"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:113
+msgid "Hide empty"
+msgstr "隐藏空项目"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+msgid "Include term IDs"
+msgstr "包含术语 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+msgid "Exclude term IDs"
+msgstr "排除术语 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+msgid "Term names"
+msgstr "术语名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+msgid "Term slugs"
+msgstr "术语别名"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Term taxonomy IDs"
+msgstr "术语分类法 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:50
+msgid "Hierarchical"
+msgstr "Hierarchical"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:51
+msgid "Search"
+msgstr "搜索"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:52
+msgid "Name like"
+msgstr "名称类似"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:53
+msgid "Description like"
+msgstr "描述类似"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:54
+msgid "Child of"
+msgstr "子项属于"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:580
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:626
+msgid "Parent"
+msgstr "父级"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:56
+msgid "Childless"
+msgstr "无子项"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:57
+msgid "Cache domain"
+msgstr "缓存域"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:68
+msgid ""
+"Use this section for adding a filter for one or more default taxonomy "
+"fields. You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"使用此区域为一个或多个默认分类法字段添加筛选条件。您可以为其设置固定值，或使"
+"用已定义的参数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:17
+msgid "Display Taxonomies"
+msgstr "显示分类法"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:20
+msgid ""
+"This action should be used whenever you want to output term taxonomies as "
+"well as term meta fields."
+msgstr "当您需要输出分类项目及分类项目元字段时，应使用此操作。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:26
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:274
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:606
+msgid "Term ID"
+msgstr "分类项目 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:278
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:292
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:564
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:610
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:30
+msgid "Name"
+msgstr "名称"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:282
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:614
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:622
+msgid "Slug"
+msgstr "别名"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:29
+msgid "Term group"
+msgstr "术语组"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:30
+msgid "Taxonomy ID"
+msgstr "分类法 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:31
+msgid "Description"
+msgstr "描述"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:618
+msgid "Count"
+msgstr "数量"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:29
+msgid "User ID in"
+msgstr "用户 ID 包含"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:37
+msgid "Roles in"
+msgstr "角色包含"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:38
+msgid "Blog ID"
+msgstr "博客 ID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:39
+msgid "Has Published Posts"
+msgstr "有已发布文章"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:40
+msgid "User ID not in"
+msgstr "用户 ID 不包含"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:50
+msgid ""
+"Use this section for adding a filter for one or more default user fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"使用此区域为一个或多个默认用户字段添加筛选条件。您可以为其设置固定值，或使用"
+"已定义的参数。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:17
+msgid "Display Users"
+msgstr "显示用户"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:20
+msgid ""
+"This action should be used whenever you want to output users as well as user "
+"meta fields."
+msgstr "当您需要输出用户及用户元字段时，应使用此操作。"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:58
+msgid "Should skip the first level on arrays"
+msgstr "跳过数组的第一层"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:59
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:102
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:114
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:129
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:186
+msgid "Select an option"
+msgstr "选择一个选项"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:57
+msgid "Columns (%d)"
+msgstr "列（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:59
+msgid ""
+"Use this section for define how the columns of the custom table will be "
+"updated."
+msgstr "使用此区域定义如何更新自定义数据表的各列。"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:14
+msgid "Edit Custom Table"
+msgstr "编辑自定义数据表"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"您必须清楚自己在做什么。此端点可以更新任意数据表中的单条或一批记录，包括 "
+"WordPress 默认数据表。因此请特别留意“筛选条件”区域，并务必备份数据库。"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:17
+msgid ""
+"This action should be used whenever you want to edit data from a custom "
+"database table."
+msgstr "当您需要编辑自定义数据表中的数据时，应使用此操作。"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:47
+msgid "Filters (%d)"
+msgstr "筛选条件（%d）"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:49
+msgid "Use this section for refining the entries that will be deleted:"
+msgstr "使用此区域细化要删除的记录："
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:14
+msgid "Edit Post"
+msgstr "编辑文章"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:16
+msgid ""
+"Use this action if you want to edit a post through this particular endpoint, "
+"as well as attached taxonomies and custom fields"
+msgstr "如需通过此端点编辑文章及其关联的分类法和自定义字段，请使用此操作"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:54
+msgid "Do you to append it to already associated terms?"
+msgstr "是否追加到已关联的分类项目？"
+
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:13
+msgid "Edit User"
+msgstr "编辑用户"
+
+#: src/js/components/customRoute/Endpoints/Action/Field.js:101
+msgid "Loading more options..."
+msgstr "正在加载更多选项..."
+
+#: src/js/components/customRoute/Endpoints/Action/FieldGroups.js:87
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:39
+msgid "Remove"
+msgstr "移除"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:23
+msgid "Basic Information"
+msgstr "基本信息"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:24
+msgid ""
+"Configure the basic information of the REST request, such as method and "
+"authentication type."
+msgstr "配置 REST 请求的基本信息，例如请求方法和身份验证类型。"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:17
+msgid "Request Header"
+msgstr "请求头"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:23
+msgid "Header name"
+msgstr "请求头名称"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:39
+msgid "Request Headers"
+msgstr "请求头"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:40
+msgid ""
+"Here you can define headers for your request. If you need to pass "
+"authentication headers then here is the place."
+msgstr "您可以在此定义请求的请求头。如需传递身份验证请求头，请在此设置。"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:45
+msgid "Add a request header"
+msgstr "添加请求头"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:23
+msgid "Request Response"
+msgstr "请求响应"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:26
+msgid "Normal Field"
+msgstr "普通字段"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:32
+msgid "Field Name"
+msgstr "字段名称"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:39
+msgid "Field Value"
+msgstr "字段值"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:16
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:22
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:36
+msgid "Request Body"
+msgstr "请求体"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:37
+msgid "Here you can compose the body of the request."
+msgstr "您可以在此编写请求体。"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:42
+msgid "Add request body"
+msgstr "添加请求体"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:17
+msgid "Request Parameter"
+msgstr "请求参数"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:23
+msgid "Parameter Name"
+msgstr "参数名称"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:38
+msgid "Request Parameters"
+msgstr "请求参数"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:39
+msgid ""
+"Here you should define custom query parameters you want to send along with "
+"the request. For this, you should add as many Request Parameters as you wish "
+"in order to compose request URL."
+msgstr ""
+"您应在此定义要随请求一起发送的自定义查询参数。可根据需要添加任意数量的请求参"
+"数，以组成请求 URL。"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:44
+msgid "Add a request parameter"
+msgstr "添加请求参数"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:18
+msgid "Perform Custom External Requests"
+msgstr "执行自定义外部请求"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:21
+msgid ""
+"Use this action if you want to perform a REST call through your own "
+"endpoint. This can be very handy when you need to notify a third party "
+"service when certain action is done."
+msgstr ""
+"如需通过您自己的端点执行 REST 调用，请使用此操作。当某个操作完成后需要通知第"
+"三方服务时，这非常方便。"
+
+#: src/js/components/customRoute/Endpoints/CustomTableNotice.js:8
+msgid "Please choose a table first!"
+msgstr "请先选择数据表！"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:27
+msgid "Fixed value"
+msgstr "固定值"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:12
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:30
+msgid "Custom Parameter"
+msgstr "自定义参数"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:17
+msgid "Dynamic"
+msgstr "动态"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:21
+msgid "Request body"
+msgstr "请求体"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:37
+msgid "Raw"
+msgstr "原始"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:41
+msgid "JSON"
+msgstr "JSON"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:45
+msgid "Serialized"
+msgstr "序列化"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:51
+msgid "Current user: id"
+msgstr "当前用户：ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:55
+msgid "Current user: login"
+msgstr "当前用户：登录名"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:59
+msgid "Current user: email"
+msgstr "当前用户：电子邮件"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:63
+msgid "Current user: first name"
+msgstr "当前用户：名字"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:67
+msgid "Current user: last name"
+msgstr "当前用户：姓氏"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:71
+msgid "Current user: display name"
+msgstr "当前用户：显示名称"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:75
+msgid "Date (YYYY-mm-dd)"
+msgstr "日期（YYYY-mm-dd）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:79
+msgid "Date (YYYY-mm-dd hh:mm:ss)"
+msgstr "日期（YYYY-mm-dd hh:mm:ss）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:83
+msgid "Date: current timestamp"
+msgstr "日期：当前时间戳"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:87
+msgid "Day: current day (d)"
+msgstr "日：当日（d）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:91
+msgid "Day: current day text (D)"
+msgstr "日：当日文本（D）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:95
+msgid "Day (j)"
+msgstr "日（j）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:99
+msgid "Day (l)"
+msgstr "日（l）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:103
+msgid "Day (N)"
+msgstr "日（N）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:107
+msgid "Day (S)"
+msgstr "日（S）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:111
+msgid "Day (w)"
+msgstr "日（w）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:115
+msgid "Day (z)"
+msgstr "日（z）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:120
+msgid "Week (W)"
+msgstr "周（W）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:125
+msgid "Month (F)"
+msgstr "月（F）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:129
+msgid "Month (m)"
+msgstr "月（m）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:133
+msgid "Month (M)"
+msgstr "月（M）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:137
+msgid "Month (n)"
+msgstr "月（n）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:141
+msgid "Month (t)"
+msgstr "月（t）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:146
+msgid "Year (L)"
+msgstr "年（L）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:150
+msgid "Year (o)"
+msgstr "年（o）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:154
+msgid "Year (Y)"
+msgstr "年（Y）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:158
+msgid "Year (y)"
+msgstr "年（y）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:163
+msgid "Time (a)"
+msgstr "时间（a）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:167
+msgid "Time (A)"
+msgstr "时间（A）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:171
+msgid "Time (B)"
+msgstr "时间（B）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:175
+msgid "Time (g)"
+msgstr "时间（g）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:179
+msgid "Time (G)"
+msgstr "时间（G）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:183
+msgid "Time (h)"
+msgstr "时间（h）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:187
+msgid "Time (H)"
+msgstr "时间（H）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:191
+msgid "Time (i)"
+msgstr "时间（i）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:195
+msgid "Time (s)"
+msgstr "时间（s）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:199
+msgid "Time (u)"
+msgstr "时间（u）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:204
+msgid "Timezone (e)"
+msgstr "时区（e）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:208
+msgid "Timezone (I)"
+msgstr "时区（I）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:212
+msgid "Timezone (O)"
+msgstr "时区（O）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:216
+msgid "Timezone (P)"
+msgstr "时区（P）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:220
+msgid "Timezone (T)"
+msgstr "时区（T）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:224
+msgid "Timezone (u)"
+msgstr "时区（u）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:230
+msgid "Yes"
+msgstr "是"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:234
+msgid "No"
+msgstr "否"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:241
+msgid "Publish"
+msgstr "发布"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:245
+msgid "Draft"
+msgstr "草稿"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:249
+msgid "Future"
+msgstr "定时发布"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:253
+msgid "Pending"
+msgstr "待审"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:257
+msgid "Private"
+msgstr "私密"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:261
+msgid "Trash"
+msgstr "回收站"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:265
+msgid "Auto-Draft"
+msgstr "自动草稿"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:288
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:552
+msgid "ID"
+msgstr "ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:296
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:8
+msgid "User login"
+msgstr "用户登录名"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:300
+msgid "User password"
+msgstr "用户密码"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:304
+msgid "User nicename"
+msgstr "用户 nicename"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:308
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:20
+msgid "User email"
+msgstr "用户电子邮件"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:314
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:380
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:422
+msgid "Equal to (=)"
+msgstr "等于 (=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:318
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:384
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:426
+msgid "Different (!=)"
+msgstr "不等于 (!=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:388
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:430
+msgid "Less than (<)"
+msgstr "小于 (<)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:326
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:392
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:434
+msgid "Greater than (>)"
+msgstr "大于 (>)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:396
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:438
+msgid "Greater or equal than (>=)"
+msgstr "大于或等于 (>=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:334
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:400
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:442
+msgid "Less or equal (<=)"
+msgstr "小于或等于 (<=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:338
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:446
+msgid "Like"
+msgstr "匹配 (LIKE)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:342
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:450
+msgid "Not like"
+msgstr "不匹配 (NOT LIKE)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:346
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:524
+msgid "IN"
+msgstr "IN"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:350
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:458
+msgid "Not in"
+msgstr "不在其中 (NOT IN)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:354
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:462
+msgid "Between"
+msgstr "介于 (BETWEEN)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:358
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:466
+msgid "Not between"
+msgstr "不介于 (NOT BETWEEN)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:362
+msgid "Not exists"
+msgstr "不存在"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:366
+msgid "REGEXP"
+msgstr "REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:370
+msgid "NOT REGEXP"
+msgstr "NOT REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:374
+msgid "RLIKE"
+msgstr "RLIKE"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:404
+msgid "Like (comma separated)"
+msgstr "匹配（以逗号分隔）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:408
+msgid "Not like (comma separated)"
+msgstr "不匹配（以逗号分隔）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:412
+msgid "IN (comma separated)"
+msgstr "IN（以逗号分隔）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:416
+msgid "Not in (comma separated)"
+msgstr "不在其中（以逗号分隔）"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:454
+msgid "In"
+msgstr "在其中"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:472
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:508
+msgid "Numeric"
+msgstr "数值"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:476
+msgid "Binary"
+msgstr "二进制"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:480
+msgid "Character"
+msgstr "字符"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:484
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:572
+msgid "Date"
+msgstr "日期"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:488
+msgid "Date and time"
+msgstr "日期和时间"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:492
+msgid "Decimal"
+msgstr "小数"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:496
+msgid "Signed"
+msgstr "有符号"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:500
+msgid "Time"
+msgstr "时间"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:504
+msgid "Unsigned"
+msgstr "无符号"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:532
+msgid "EXISTS"
+msgstr "EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:536
+msgid "NOT EXISTS"
+msgstr "NOT EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:542
+msgid "ASC"
+msgstr "升序 (ASC)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:546
+msgid "DESC"
+msgstr "降序 (DESC)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:556
+msgid "Author"
+msgstr "作者"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:560
+msgid "Title"
+msgstr "标题"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:576
+msgid "Modified"
+msgstr "修改日期"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:584
+msgid "Rand"
+msgstr "随机"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:592
+msgid "Relevance"
+msgstr "相关性"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:596
+msgid "Menu Order"
+msgstr "菜单顺序"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:600
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:642
+msgid "Custom Field"
+msgstr "自定义字段"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:630
+msgid "Term taxonomy ID"
+msgstr "分类项目分类法 ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:21
+msgid "Source"
+msgstr "来源"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:13
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:25
+msgid "Select a source"
+msgstr "选择来源"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:43
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:28
+msgid "Parameter"
+msgstr "参数"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:72
+msgid "Endpoint Visibility"
+msgstr "端点可见性"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:74
+msgid "Switch on/off this particular endpoint"
+msgstr "启用/停用此端点"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:159
+msgid "Remove Endpoint"
+msgstr "移除端点"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:10
+msgid "The ID of the post you want to edit:"
+msgstr "要编辑的文章 ID："
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:32
+msgid "The ID of the user you want to edit:"
+msgstr "要编辑的用户 ID："
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:4
+msgid "User ID"
+msgstr "用户 ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:51
+#: src/js/store-basic/reducers/index.js:29 src/js/store/reducers/index.js:30
+msgid "Method"
+msgstr "方法"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:62
+#: src/js/components/customRoute/Endpoints/Method/Method.js:14
+#: src/js/components/customRoute/Endpoints/Method/Method.js:39
+msgid "Select a method"
+msgstr "选择方法"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:68
+msgid "URL"
+msgstr "URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:82
+msgid "Basic authentication"
+msgstr "基本身份验证"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:88
+msgid "User"
+msgstr "用户"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:96
+msgid "Password"
+msgstr "密码"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:115
+msgid "Type the desired SQL query below"
+msgstr "在下方输入所需的 SQL 查询"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:217
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:302
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:395
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:504
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:525
+#: src/js/store/reducers/subFields.js:79 src/js/store/reducers/subFields.js:100
+msgid "Select an order"
+msgstr "选择排序方式"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:238
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:323
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:416
+msgid "Select a value"
+msgstr "选择值"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:447
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:552
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:578
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:606
+msgid "Table"
+msgstr "数据表"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:448
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:553
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:579
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:607
+msgid "Select a table"
+msgstr "选择数据表"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:45
+msgid "Conditional Display"
+msgstr "条件显示"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:55
+msgid ""
+"You will need to add at least one custom parameter in order to use the "
+"conditional feature"
+msgstr "使用条件功能前，需要至少添加一个自定义参数"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:66
+msgid "Conditional Parameter"
+msgstr "条件参数"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:85
+msgid "Conditional value"
+msgstr "条件值"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:101
+msgid "Strip HTML tags"
+msgstr "去除 HTML 标签"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:128
+msgid "Trim the text"
+msgstr "截短文本"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:138
+msgid "Dynamic Value"
+msgstr "动态值"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:143
+msgid "Select a dynamic field"
+msgstr "选择动态字段"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:234
+msgid "Select a post type"
+msgstr "选择文章类型"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:252
+msgid "Select a status"
+msgstr "选择状态"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:257
+msgid "Roles"
+msgstr "角色"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:270
+msgid "Select a role"
+msgstr "选择角色"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:12
+msgid "User nice name"
+msgstr "用户 nicename"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:24
+msgid "User URL"
+msgstr "用户 URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:28
+msgid "User registered"
+msgstr "用户注册时间"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:32
+msgid "User status"
+msgstr "用户状态"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:36
+msgid "User display name"
+msgstr "用户显示名称"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:18
+msgid "Readable (GET)"
+msgstr "可读取 (GET)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:22
+msgid "Creatable (POST)"
+msgstr "可创建 (POST)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:26
+msgid "Editable (PUT, PATCH)"
+msgstr "可编辑 (PUT, PATCH)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:30
+msgid "Deletable (DELETE)"
+msgstr "可删除 (DELETE)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:41
+msgid ""
+"Choose one of the available methods below. Do not forget to follow the good "
+"REST practices for HTTP methods."
+msgstr "从以下可用方法中选择一个。请记得遵循 REST 中使用 HTTP 方法的良好实践。"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:14
+msgid "Any type"
+msgstr "任意类型"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:17
+msgid "Number"
+msgstr "数字"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:20
+msgid "String"
+msgstr "字符串"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:23
+msgid "Boolean"
+msgstr "布尔值"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:34
+msgid "Required?"
+msgstr "是否必填？"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:35
+msgid "Default"
+msgstr "默认值"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:17
+msgid "Custom Parameters (%d)"
+msgstr "自定义参数（%d）"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:19
+msgid ""
+"Define custom parameters for your endpoint. Those custom parameters are a "
+"way to catch end user input and use it on your endpoint settings."
+msgstr ""
+"为您的端点定义自定义参数。这些自定义参数可用于获取最终用户的输入，并在端点设"
+"置中使用。"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:26
+msgid "Add new parameter"
+msgstr "添加新参数"
+
+#: src/js/components/customRoute/Endpoints/Parameters/ParametersNotice.js:17
+msgid ""
+"You currently have some custom parameters that can be used in this section. "
+"Whenever you see the word \"Source\" you can select the option \"Custom "
+"Parameter\" and then choose one of your custom parameters:"
+msgstr ""
+"您当前有一些可在此区域使用的自定义参数。凡是看到“来源”一词的地方，都可以选"
+"择“自定义参数”选项，然后选取以下某个自定义参数："
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:15
+msgid "Everyone is allowed"
+msgstr "允许所有人访问"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:33
+msgid "Define the privacy"
+msgstr "设置访问权限"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:35
+msgid "Is this endpoint protected? If so, choose who can access it."
+msgstr "此端点是否受保护？如果是，请选择谁可以访问它。"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:36
+msgid ""
+"Bear in mind that you will need some third-party plugin for managing the "
+"authentication process."
+msgstr "请注意，您需要借助第三方插件来管理身份验证流程。"
+
+#. translators: %s: field label
+#: src/js/components/customRoute/Notices.js:8
+msgid "%s is required"
+msgstr "%s 为必填项"
+
+#: src/js/components/customRoute/Notices.js:9
+msgid "Saved Successfully"
+msgstr "保存成功"
+
+#: src/js/components/customRoute/Notices.js:10
+msgid "Route already exists!"
+msgstr "路由已存在！"
+
+#. translators: %s: namespace/route name
+#: src/js/components/customRoute/routeHeader.js:9
+msgid "Editing route: %s"
+msgstr "正在编辑路由：%s"
+
+#: src/js/components/customRoute/routeHeader.js:10
+msgid "Adding new route"
+msgstr "正在添加新路由"
+
+#: src/js/components/customRoute/Tooltips/OutputAddButtonTooltip.js:7
+msgid ""
+"Adds a new field in the output of your custom endpoint. That can be a custom "
+"field, post field, custom table field and so on."
+msgstr ""
+"在自定义端点的输出中添加新字段。可以是自定义字段、文章字段、自定义数据表字段"
+"等。"
+
+#: src/js/store-basic/reducers/index.js:22 src/js/store/reducers/index.js:23
+msgid "Namespace"
+msgstr "命名空间"
+
+#: src/js/store-basic/reducers/index.js:25 src/js/store/reducers/index.js:26
+msgid "Route name"
+msgstr "路由名称"
+
+#~ msgid "post_title"
+#~ msgstr "post_title"
+
+#~ msgid "rest-routes"
+#~ msgstr "rest-routes"
+
+#~ msgid "post_content"
+#~ msgstr "post_content"
+
+#~ msgid "post_excerpt"
+#~ msgstr "post_excerpt"
+
+#~ msgid "post_date"
+#~ msgstr "post_date"
+
+#~ msgid "post_password"
+#~ msgstr "post_password"
+
+#~ msgid "post_parent"
+#~ msgstr "post_parent"
+
+#~ msgid "menu_order"
+#~ msgstr "menu_order"
+
+#~ msgid "name"
+#~ msgstr "name"
+
+#~ msgid "slug"
+#~ msgstr "slug"
+
+#~ msgid "description"
+#~ msgstr "description"
+
+#~ msgid "user_pass"
+#~ msgstr "user_pass"
+
+#~ msgid "title"
+#~ msgstr "title"
+
+#~ msgid "post__in"
+#~ msgstr "post__in"
+
+#~ msgid "page_id"
+#~ msgstr "page_id"
+
+#~ msgid "pagename"
+#~ msgstr "pagename"
+
+#~ msgid "post_parent__in"
+#~ msgstr "post_parent__in"
+
+#~ msgid "post_parent__not_in"
+#~ msgstr "post_parent__not_in"
+
+#~ msgid "post__not_in"
+#~ msgstr "post__not_in"
+
+#~ msgid "author__in"
+#~ msgstr "author__in"
+
+#~ msgid "author_name"
+#~ msgstr "author_name"
+
+#~ msgid "author__not_in"
+#~ msgstr "author__not_in"
+
+#~ msgid "s"
+#~ msgstr "s"
+
+#~ msgid "post_author"
+#~ msgstr "post_author"
+
+#~ msgid "post_date_gmt"
+#~ msgstr "post_date_gmt"
+
+#~ msgid "post_status"
+#~ msgstr "post_status"
+
+#~ msgid "comment_status"
+#~ msgstr "comment_status"
+
+#~ msgid "ping_status"
+#~ msgstr "ping_status"
+
+#~ msgid "post_name"
+#~ msgstr "post_name"
+
+#~ msgid "to_ping"
+#~ msgstr "to_ping"
+
+#~ msgid "pinged"
+#~ msgstr "pinged"
+
+#~ msgid "post_modified"
+#~ msgstr "post_modified"
+
+#~ msgid "post_modified_gmt"
+#~ msgstr "post_modified_gmt"
+
+#~ msgid "post_content_filtered"
+#~ msgstr "post_content_filtered"
+
+#~ msgid "guid"
+#~ msgstr "guid"
+
+#~ msgid "permalink"
+#~ msgstr "permalink"
+
+#~ msgid "post_type"
+#~ msgstr "post_type"
+
+#~ msgid "post_mime_type"
+#~ msgstr "post_mime_type"
+
+#~ msgid "comment_count"
+#~ msgstr "comment_count"
+
+#~ msgid "post_format"
+#~ msgstr "post_format"
+
+#~ msgid "parent_ID"
+#~ msgstr "parent_ID"
+
+#~ msgid "parent_post_title"
+#~ msgstr "parent_post_title"
+
+#~ msgid "parent_post_author"
+#~ msgstr "parent_post_author"
+
+#~ msgid "parent_post_date"
+#~ msgstr "parent_post_date"
+
+#~ msgid "parent_post_date_gmt"
+#~ msgstr "parent_post_date_gmt"
+
+#~ msgid "parent_post_content"
+#~ msgstr "parent_post_content"
+
+#~ msgid "parent_post_excerpt"
+#~ msgstr "parent_post_excerpt"
+
+#~ msgid "parent_post_status"
+#~ msgstr "parent_post_status"
+
+#~ msgid "parent_comment_status"
+#~ msgstr "parent_comment_status"
+
+#~ msgid "parent_ping_status"
+#~ msgstr "parent_ping_status"
+
+#~ msgid "parent_post_password"
+#~ msgstr "parent_post_password"
+
+#~ msgid "parent_post_name"
+#~ msgstr "parent_post_name"
+
+#~ msgid "parent_to_ping"
+#~ msgstr "parent_to_ping"
+
+#~ msgid "parent_pinged"
+#~ msgstr "parent_pinged"
+
+#~ msgid "parent_post_modified"
+#~ msgstr "parent_post_modified"
+
+#~ msgid "parent_post_modified_gmt"
+#~ msgstr "parent_post_modified_gmt"
+
+#~ msgid "parent_post_content_filtered"
+#~ msgstr "parent_post_content_filtered"
+
+#~ msgid "parent_post_parent"
+#~ msgstr "parent_post_parent"
+
+#~ msgid "parent_guid"
+#~ msgstr "parent_guid"
+
+#~ msgid "parent_permalink"
+#~ msgstr "parent_permalink"
+
+#~ msgid "parent_menu_order"
+#~ msgstr "parent_menu_order"
+
+#~ msgid "parent_post_type"
+#~ msgstr "parent_post_type"
+
+#~ msgid "parent_post_mime_type"
+#~ msgstr "parent_post_mime_type"
+
+#~ msgid "parent_comment_count"
+#~ msgstr "parent_comment_count"
+
+#~ msgid "parent_post_format"
+#~ msgstr "parent_post_format"
+
+#~ msgid "parent_custom-field"
+#~ msgstr "parent_custom-field"
+
+#~ msgid "custom-field"
+#~ msgstr "custom-field"
+
+#~ msgid "custom-field-toolset"
+#~ msgstr "custom-field-toolset"
+
+#~ msgid "featured_image"
+#~ msgstr "featured_image"
+
+#~ msgid "attached_images"
+#~ msgstr "attached_images"
+
+#~ msgid "attached_audios"
+#~ msgstr "attached_audios"
+
+#~ msgid "attached_videos"
+#~ msgstr "attached_videos"
+
+#~ msgid "parent_featured_image"
+#~ msgstr "parent_featured_image"
+
+#~ msgid "parent_attached_images"
+#~ msgstr "parent_attached_images"
+
+#~ msgid "parent_attached_audios"
+#~ msgstr "parent_attached_audios"
+
+#~ msgid "parent_attached_videos"
+#~ msgstr "parent_attached_videos"
+
+#~ msgid "object_ids"
+#~ msgstr "object_ids"
+
+#~ msgid "hide_empty"
+#~ msgstr "hide_empty"
+
+#~ msgid "include"
+#~ msgstr "include"
+
+#~ msgid "exclude"
+#~ msgstr "exclude"
+
+#~ msgid "term_taxonomy_id"
+#~ msgstr "term_taxonomy_id"
+
+#~ msgid "search"
+#~ msgstr "search"
+
+#~ msgid "name__like"
+#~ msgstr "name__like"
+
+#~ msgid "description__like"
+#~ msgstr "description__like"
+
+#~ msgid "child_of"
+#~ msgstr "child_of"
+
+#~ msgid "parent"
+#~ msgstr "parent"
+
+#~ msgid "childless"
+#~ msgstr "childless"
+
+#~ msgid "cache_domain"
+#~ msgstr "cache_domain"
+
+#~ msgid "term_id"
+#~ msgstr "term_id"
+
+#~ msgid "term_group"
+#~ msgstr "term_group"
+
+#~ msgid "count"
+#~ msgstr "count"
+
+#~ msgid "checkboxes"
+#~ msgstr "checkboxes"
+
+#~ msgid "blog_id"
+#~ msgstr "blog_id"
+
+#~ msgid "has_published_posts"
+#~ msgstr "has_published_posts"
+
+#~ msgid "request_response"
+#~ msgstr "request_response"
+
+#~ msgid "request-body"
+#~ msgstr "request-body"

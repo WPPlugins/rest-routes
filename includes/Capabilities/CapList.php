@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Capabilities;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class CapList
 {
     public function get()
@@ -14,7 +18,7 @@ class CapList
         foreach ($roles as $role) {
             if (isset($role['capabilities'])) {
                 foreach ($role['capabilities'] as $key => $cap) {
-                    if (! in_array($key, $capabilities)) {
+                    if (! in_array($key, $capabilities, true)) {
                         $capabilities[] = $key;
                     }
                 }

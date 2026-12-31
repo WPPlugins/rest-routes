@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class HideEmptyProcessor
 {
     public function process($results, $fields)

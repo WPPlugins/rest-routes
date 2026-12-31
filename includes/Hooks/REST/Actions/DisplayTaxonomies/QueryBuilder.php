@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayTaxonomies;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Hooks\REST\Actions\DisplayTaxonomies\Parser\Output;
 use RestRoutes\Hooks\REST\Actions\IQueryBuilder;
 use RestRoutes\Models\Endpoint;

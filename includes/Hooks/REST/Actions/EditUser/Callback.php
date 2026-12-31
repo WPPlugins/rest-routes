@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\EditUser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreatePosts\Handler\CustomFields;
 
@@ -24,7 +28,7 @@ class Callback
         );
 
         if (!$endpoint) {
-            wp_send_json_error(['error' => 'Endpoint could not be found']);
+            wp_send_json_error(['error' => __("Endpoint could not be found", 'rest-routes')]);
         }
 
         do_action('rest_routes_before_edit_user', $data, $endpoint);
@@ -35,7 +39,9 @@ class Callback
             $user_id = (new EditUser())->edit($editPost, $data);
 
             if (!$user_id || is_wp_error($user_id)) {
-                wp_send_json_error(['error' => 'User could not be updated']);
+                wp_send_json_error([
+                    'error' => __('User could not be updated', 'rest-routes'),
+                ]);
             }
 
             $shouldRunCustomFields = apply_filters(
@@ -53,7 +59,10 @@ class Callback
 
         do_action('rest_routes_after_edit_user', $data, $endpoint, $user_id);
 
-        $result = ['message' => 'User updated', 'id' => $user_id];
+        $result = [
+            'message' => __('User updated', 'rest-routes'),
+            'id'      => $user_id,
+        ];
 
         wp_send_json_success(
             apply_filters(

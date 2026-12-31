@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "zh_TW",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "您目前有一些可在此區段使用的自訂參數。只要看到「來源」字樣，就可以選擇「自訂參數」選項，然後挑選下列其中一個自訂參數："
+      ],
+      "Default Fields (%d)": [
+        "預設欄位（%d）"
+      ],
+      "Select a field": [
+        "選擇欄位"
+      ],
+      "Add a filter": [
+        "新增篩選條件"
+      ],
+      "User ID in": [
+        "使用者 ID 包含"
+      ],
+      "Roles in": [
+        "角色包含"
+      ],
+      "Blog ID": [
+        "部落格 ID"
+      ],
+      "Has Published Posts": [
+        "有已發佈文章"
+      ],
+      "User ID not in": [
+        "使用者 ID 不包含"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "使用此區段為一或多個預設使用者欄位新增篩選條件。您可以設定固定值，或使用已定義的參數。"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Type": [
+        "類型"
+      ],
+      "Comment count": [
+        "留言數"
+      ],
+      "Parent": [
+        "上層"
+      ],
+      "Term ID": [
+        "分類項目 ID"
+      ],
+      "Name": [
+        "名稱"
+      ],
+      "Slug": [
+        "代稱"
+      ],
+      "Count": [
+        "數量"
+      ],
+      "Fixed value": [
+        "固定值"
+      ],
+      "Custom Parameter": [
+        "自訂參數"
+      ],
+      "Dynamic": [
+        "動態"
+      ],
+      "Request body": [
+        "請求本文"
+      ],
+      "Raw": [
+        "原始"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "序列化"
+      ],
+      "Current user: id": [
+        "目前使用者：ID"
+      ],
+      "Current user: login": [
+        "目前使用者：登入名稱"
+      ],
+      "Current user: email": [
+        "目前使用者：電子郵件"
+      ],
+      "Current user: first name": [
+        "目前使用者：名字"
+      ],
+      "Current user: last name": [
+        "目前使用者：姓氏"
+      ],
+      "Current user: display name": [
+        "目前使用者：顯示名稱"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "日期（YYYY-mm-dd）"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "日期（YYYY-mm-dd hh:mm:ss）"
+      ],
+      "Date: current timestamp": [
+        "日期：目前時間戳記"
+      ],
+      "Day: current day (d)": [
+        "日：當日（d）"
+      ],
+      "Day: current day text (D)": [
+        "日：當日文字（D）"
+      ],
+      "Day (j)": [
+        "日（j）"
+      ],
+      "Day (l)": [
+        "日（l）"
+      ],
+      "Day (N)": [
+        "日（N）"
+      ],
+      "Day (S)": [
+        "日（S）"
+      ],
+      "Day (w)": [
+        "日（w）"
+      ],
+      "Day (z)": [
+        "日（z）"
+      ],
+      "Week (W)": [
+        "週（W）"
+      ],
+      "Month (F)": [
+        "月（F）"
+      ],
+      "Month (m)": [
+        "月（m）"
+      ],
+      "Month (M)": [
+        "月（M）"
+      ],
+      "Month (n)": [
+        "月（n）"
+      ],
+      "Month (t)": [
+        "月（t）"
+      ],
+      "Year (L)": [
+        "年（L）"
+      ],
+      "Year (o)": [
+        "年（o）"
+      ],
+      "Year (Y)": [
+        "年（Y）"
+      ],
+      "Year (y)": [
+        "年（y）"
+      ],
+      "Time (a)": [
+        "時間（a）"
+      ],
+      "Time (A)": [
+        "時間（A）"
+      ],
+      "Time (B)": [
+        "時間（B）"
+      ],
+      "Time (g)": [
+        "時間（g）"
+      ],
+      "Time (G)": [
+        "時間（G）"
+      ],
+      "Time (h)": [
+        "時間（h）"
+      ],
+      "Time (H)": [
+        "時間（H）"
+      ],
+      "Time (i)": [
+        "時間（i）"
+      ],
+      "Time (s)": [
+        "時間（s）"
+      ],
+      "Time (u)": [
+        "時間（u）"
+      ],
+      "Timezone (e)": [
+        "時區（e）"
+      ],
+      "Timezone (I)": [
+        "時區（I）"
+      ],
+      "Timezone (O)": [
+        "時區（O）"
+      ],
+      "Timezone (P)": [
+        "時區（P）"
+      ],
+      "Timezone (T)": [
+        "時區（T）"
+      ],
+      "Timezone (u)": [
+        "時區（u）"
+      ],
+      "Yes": [
+        "是"
+      ],
+      "No": [
+        "否"
+      ],
+      "Publish": [
+        "發佈"
+      ],
+      "Draft": [
+        "草稿"
+      ],
+      "Future": [
+        "已排程"
+      ],
+      "Pending": [
+        "待審閱"
+      ],
+      "Private": [
+        "私密"
+      ],
+      "Trash": [
+        "回收桶"
+      ],
+      "Auto-Draft": [
+        "自動草稿"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User login": [
+        "使用者登入名稱"
+      ],
+      "User password": [
+        "使用者密碼"
+      ],
+      "User nicename": [
+        "使用者 nicename"
+      ],
+      "User email": [
+        "使用者電子郵件"
+      ],
+      "Equal to (=)": [
+        "等於 (=)"
+      ],
+      "Different (!=)": [
+        "不等於 (!=)"
+      ],
+      "Less than (<)": [
+        "小於 (<)"
+      ],
+      "Greater than (>)": [
+        "大於 (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "大於或等於 (>=)"
+      ],
+      "Less or equal (<=)": [
+        "小於或等於 (<=)"
+      ],
+      "Like": [
+        "相似 (LIKE)"
+      ],
+      "Not like": [
+        "不相似 (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "不在清單中 (NOT IN)"
+      ],
+      "Between": [
+        "介於 (BETWEEN)"
+      ],
+      "Not between": [
+        "不介於 (NOT BETWEEN)"
+      ],
+      "Not exists": [
+        "不存在"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "相似（以逗號分隔）"
+      ],
+      "Not like (comma separated)": [
+        "不相似（以逗號分隔）"
+      ],
+      "IN (comma separated)": [
+        "IN（以逗號分隔）"
+      ],
+      "Not in (comma separated)": [
+        "不在清單中（以逗號分隔）"
+      ],
+      "In": [
+        "在清單中"
+      ],
+      "Numeric": [
+        "數值"
+      ],
+      "Binary": [
+        "二進位"
+      ],
+      "Character": [
+        "字元"
+      ],
+      "Date": [
+        "日期"
+      ],
+      "Date and time": [
+        "日期與時間"
+      ],
+      "Decimal": [
+        "小數"
+      ],
+      "Signed": [
+        "有號"
+      ],
+      "Time": [
+        "時間"
+      ],
+      "Unsigned": [
+        "無號"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "遞增 (ASC)"
+      ],
+      "DESC": [
+        "遞減 (DESC)"
+      ],
+      "Author": [
+        "作者"
+      ],
+      "Title": [
+        "標題"
+      ],
+      "Modified": [
+        "修改日期"
+      ],
+      "Rand": [
+        "隨機"
+      ],
+      "Relevance": [
+        "相關性"
+      ],
+      "Menu Order": [
+        "選單順序"
+      ],
+      "Custom Field": [
+        "自訂欄位"
+      ],
+      "Term taxonomy ID": [
+        "分類項目分類法 ID"
+      ],
+      "Create": [
+        "建立"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "如要建立用來新增文章的端點，請使用此動作"
+      ],
+      "Display": [
+        "顯示"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "如要建立用來顯示文章的端點，請使用此動作"
+      ],
+      "Edit": [
+        "編輯"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "如要建立用來編輯文章的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "如要建立用來新增分類項目的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "如要建立用來顯示分類項目的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "如要建立用來新增使用者的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "如要建立用來顯示使用者的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "如要建立用來編輯使用者的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "如要建立用來將資料插入任何自訂資料表的端點，請使用此動作"
+      ],
+      "Delete": [
+        "刪除"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "如要建立用來從自訂資料表刪除資料的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "如要建立用來顯示自訂資料表資料的端點，請使用此動作"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "如要建立用來編輯自訂資料表資料的端點，請使用此動作"
+      ],
+      "Custom SQL Query": [
+        "自訂 SQL 查詢"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "此動作可用來執行自訂 SQL 查詢，以顯示、更新、建立或刪除資料表記錄"
+      ],
+      "REST API call": [
+        "REST API 呼叫"
+      ],
+      "%1$s: %2$s": [
+        "%1$s：%2$s"
+      ],
+      "Endpoint Type": [
+        "端點類型"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "在此定義端點的核心功能。此選項會啟用適用於特定類型端點的功能。"
+      ],
+      "Posts": [
+        "文章"
+      ],
+      "Taxonomies": [
+        "分類法"
+      ],
+      "Users": [
+        "使用者"
+      ],
+      "Custom Table": [
+        "自訂資料表"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "進階"
+      ],
+      "Create Taxonomies": [
+        "建立分類法"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "如要透過此端點建立新的分類法與分類項目欄位，請使用此動作。"
+      ],
+      "Value": [
+        "值"
+      ],
+      "Select a column:": [
+        "選擇欄位："
+      ],
+      "Main relation type:": [
+        "主要關聯類型："
+      ],
+      "Filters (%d)": [
+        "篩選條件（%d）"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "使用此區段精確指定要刪除的記錄："
+      ],
+      "Perform Custom External Requests": [
+        "執行自訂外部請求"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "如要透過您自己的端點執行 REST 呼叫，請使用此動作。當特定動作完成後需要通知第三方服務時，這個功能非常方便。"
+      ],
+      "Pagination": [
+        "分頁"
+      ],
+      "Page number": [
+        "頁碼"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "這會新增一個名為 \"page\" 的自訂參數，您可以將欄位來源連結至此自訂參數。"
+      ],
+      "Add custom parameter": [
+        "新增自訂參數"
+      ],
+      "This is a dangerous endpoint type!": [
+        "這是具有風險的端點類型！"
+      ],
+      "Edit Custom Table": [
+        "編輯自訂資料表"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "請務必清楚自己在做什麼。此端點可更新任何資料表中的單筆或多筆記錄，包括 WordPress 預設資料表。因此請特別留意「篩選條件」區段，並務必備份資料庫。"
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "當您要編輯自訂資料表中的資料時，應使用此動作。"
+      ],
+      "Custom Parameters (%d)": [
+        "自訂參數（%d）"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "為您的端點定義自訂參數。這些自訂參數可用來擷取終端使用者的輸入，並運用在端點設定中。"
+      ],
+      "Add new parameter": [
+        "新增參數"
+      ],
+      "Custom field": [
+        "自訂欄位"
+      ],
+      "Custom field name": [
+        "自訂欄位名稱"
+      ],
+      "Custom Fields (%d)": [
+        "自訂欄位（%d）"
+      ],
+      "Add custom field": [
+        "新增自訂欄位"
+      ],
+      "Remove": [
+        "移除"
+      ],
+      "Any type": [
+        "任何類型"
+      ],
+      "Number": [
+        "數字"
+      ],
+      "String": [
+        "字串"
+      ],
+      "Boolean": [
+        "布林值"
+      ],
+      "Required?": [
+        "是否必填？"
+      ],
+      "Default": [
+        "預設值"
+      ],
+      "Request Body": [
+        "請求本文"
+      ],
+      "Here you can compose the body of the request.": [
+        "您可以在此撰寫請求本文。"
+      ],
+      "Add request body": [
+        "新增請求本文"
+      ],
+      "Delete Custom Table": [
+        "刪除自訂資料表記錄"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "請務必清楚自己在做什麼。此端點可刪除任何資料表中的單筆或多筆記錄，包括 WordPress 預設資料表。因此請特別留意「篩選條件」區段，並務必備份資料庫。"
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "當您要從自訂資料表刪除記錄時，應使用此動作。"
+      ],
+      "Request Parameter": [
+        "請求參數"
+      ],
+      "Parameter Name": [
+        "參數名稱"
+      ],
+      "Request Parameters": [
+        "請求參數"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "請在此定義要隨請求一併傳送的自訂查詢參數。您可以依需求新增任意數量的請求參數，以組成請求 URL。"
+      ],
+      "Add a request parameter": [
+        "新增請求參數"
+      ],
+      "Field type": [
+        "欄位類型"
+      ],
+      "Select a field type": [
+        "選擇欄位類型"
+      ],
+      "Term": [
+        "分類項目"
+      ],
+      "Taxonomy": [
+        "分類法"
+      ],
+      "Select a taxonomy": [
+        "選擇分類法"
+      ],
+      "Taxonomies (%d)": [
+        "分類法（%d）"
+      ],
+      "Query Group": [
+        "查詢群組"
+      ],
+      "Select a group": [
+        "選擇群組"
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "使用此區段為端點新增一或多個自訂分類法篩選條件。您可以設定固定值，或選擇已定義的參數。"
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "如需將部分條件分組，請先建立查詢群組，再連結您的分類項目。"
+      ],
+      "Add term filter": [
+        "新增分類項目篩選條件"
+      ],
+      "Namespace:": [
+        "命名空間："
+      ],
+      "For example: v1/my-company": [
+        "例如：v1/my-company"
+      ],
+      "Route Name:": [
+        "路由名稱："
+      ],
+      "For example: products/list": [
+        "例如：products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "自訂端點 URL（儲存後）："
+      ],
+      "Display Posts Data": [
+        "顯示文章資料"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "當您要輸出文章與文章自訂欄位時，應使用此動作。"
+      ],
+      "Request Header": [
+        "請求標頭"
+      ],
+      "Header name": [
+        "標頭名稱"
+      ],
+      "Request Headers": [
+        "請求標頭"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "您可以在此定義請求的標頭。如需傳遞驗證標頭，請在此設定。"
+      ],
+      "Add a request header": [
+        "新增請求標頭"
+      ],
+      "Group": [
+        "群組"
+      ],
+      "Group name": [
+        "群組名稱"
+      ],
+      "Relation": [
+        "關聯"
+      ],
+      "Query Groups (%d)": [
+        "查詢群組（%d）"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "查詢群組用於將中繼欄位分組，以便建立巢狀查詢層級。"
+      ],
+      "Add a group": [
+        "新增群組"
+      ],
+      "Please choose a table first!": [
+        "請先選擇資料表！"
+      ],
+      "Fields to display in the output: (%d)": [
+        "輸出中顯示的欄位：（%d）"
+      ],
+      "Add field": [
+        "新增欄位"
+      ],
+      "Custom field name display": [
+        "自訂欄位顯示名稱"
+      ],
+      "Should skip the first level on arrays": [
+        "略過陣列的第一層"
+      ],
+      "Select an option": [
+        "請選擇選項"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "基本版最多只能新增 %d 個自訂欄位。取得 Pro 版即可新增不限數量的自訂欄位篩選條件。"
+      ],
+      "Type to store": [
+        "儲存類型"
+      ],
+      "Select a data type": [
+        "選擇資料類型"
+      ],
+      "Add a column": [
+        "新增欄位"
+      ],
+      "Columns (%d)": [
+        "欄位（%d）"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "使用此區段定義如何更新自訂資料表的各個欄位。"
+      ],
+      "Everyone is allowed": [
+        "允許所有人存取"
+      ],
+      "Define the privacy": [
+        "設定存取權限"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "此端點是否受保護？若是，請選擇誰可以存取。"
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "請注意，您需要使用第三方外掛來管理驗證流程。"
+      ],
+      "Basic Information": [
+        "基本資訊"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "設定 REST 請求的基本資訊，例如方法與驗證類型。"
+      ],
+      "Compare": [
+        "比較"
+      ],
+      "Select a comparison type": [
+        "選擇比較類型"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "使用此區段為資料表欄位新增篩選條件，藉此精確化查詢。"
+      ],
+      "Relation Type:": [
+        "關聯類型："
+      ],
+      "Post title": [
+        "文章標題"
+      ],
+      "Post ID": [
+        "文章 ID"
+      ],
+      "Page ID": [
+        "頁面 ID"
+      ],
+      "Page name": [
+        "頁面名稱"
+      ],
+      "Post parent ID": [
+        "上層文章 ID"
+      ],
+      "Post parent ID NOT": [
+        "排除上層文章 ID"
+      ],
+      "Post ID NOT": [
+        "排除文章 ID"
+      ],
+      "Author ID": [
+        "作者 ID"
+      ],
+      "Author name": [
+        "作者名稱"
+      ],
+      "Author name NOT": [
+        "排除作者名稱"
+      ],
+      "Post search": [
+        "文章搜尋"
+      ],
+      "Post date exactly": [
+        "發佈日期等於"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "值：（YYYY-mm-dd）"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "參數（YYYY-mm-dd）"
+      ],
+      "Select a parameter": [
+        "選擇參數"
+      ],
+      "Post date before": [
+        "發佈日期早於"
+      ],
+      "Post date after": [
+        "發佈日期晚於"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "使用此區段為一或多個預設文章欄位新增篩選條件。您可以設定固定值，或使用已定義的參數。"
+      ],
+      "Select a filter type:": [
+        "選擇篩選類型："
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "基本版最多只能輸出 %d 個。取得 Pro 版即可輸出不限數量的欄位。"
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "在自訂端點的輸出中新增欄位。可以是自訂欄位、文章欄位、自訂資料表欄位等。"
+      ],
+      "Create Posts": [
+        "建立文章"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "如要透過此端點建立新文章以及分類法與自訂欄位，請使用此動作"
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "基本版最多只能新增 %d 個 URL 自訂參數。取得 Pro 版即可新增不限數量的 URL 自訂參數。"
+      ],
+      "Order by": [
+        "排序依據"
+      ],
+      "Order": [
+        "排序方式"
+      ],
+      "Method": [
+        "方法"
+      ],
+      "Namespace": [
+        "命名空間"
+      ],
+      "Route name": [
+        "路由名稱"
+      ],
+      "Custom Field Name": [
+        "自訂欄位名稱"
+      ],
+      "Custom Field Value": [
+        "自訂欄位值"
+      ],
+      "Add term": [
+        "新增分類項目"
+      ],
+      "Limit & Offset": [
+        "數量限制與位移"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "使用此區段限制（Limit）要顯示的項目數量，以及略過（Offset）部分項目。"
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "如果您想為端點加入分頁功能，此區段也非常實用。"
+      ],
+      "Offset": [
+        "位移"
+      ],
+      "Items Per Page": [
+        "每頁項目數"
+      ],
+      "cap": [
+        "權限"
+      ],
+      "params:": [
+        "參數："
+      ],
+      "Add": [
+        "新增"
+      ],
+      "User role": [
+        "使用者角色"
+      ],
+      "User Password": [
+        "使用者密碼"
+      ],
+      "Display Custom Table": [
+        "顯示自訂資料表"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "當您要輸出自訂資料表中的資料時，應使用此動作。"
+      ],
+      "Select a method": [
+        "選擇方法"
+      ],
+      "Readable (GET)": [
+        "可讀取 (GET)"
+      ],
+      "Creatable (POST)": [
+        "可建立 (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "可編輯 (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "可刪除 (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "請從下列可用方法中擇一。別忘了遵循 REST 使用 HTTP 方法的良好慣例。"
+      ],
+      "Display Users": [
+        "顯示使用者"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "當您要輸出使用者與使用者中繼欄位時，應使用此動作。"
+      ],
+      "Display Taxonomies": [
+        "顯示分類法"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "當您要輸出分類項目與分類項目中繼欄位時，應使用此動作。"
+      ],
+      "Post IDs": [
+        "文章 ID"
+      ],
+      "Value (separated by comma)": [
+        "值（以逗號分隔）"
+      ],
+      "Hide empty": [
+        "隱藏空白項目"
+      ],
+      "Include term IDs": [
+        "包含術語 ID"
+      ],
+      "Exclude term IDs": [
+        "排除術語 ID"
+      ],
+      "Term names": [
+        "術語名稱"
+      ],
+      "Term slugs": [
+        "術語代稱"
+      ],
+      "Term taxonomy IDs": [
+        "術語分類法 ID"
+      ],
+      "Hierarchical": [
+        "Hierarchical"
+      ],
+      "Search": [
+        "搜尋"
+      ],
+      "Name like": [
+        "名稱類似"
+      ],
+      "Description like": [
+        "說明類似"
+      ],
+      "Child of": [
+        "子項屬於"
+      ],
+      "Childless": [
+        "無子項"
+      ],
+      "Cache domain": [
+        "快取網域"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "使用此區段為一或多個預設分類法欄位新增篩選條件。您可以設定固定值，或使用已定義的參數。"
+      ],
+      "Post content": [
+        "文章內容"
+      ],
+      "Post excerpt": [
+        "文章摘要"
+      ],
+      "Post date": [
+        "文章日期"
+      ],
+      "Post password": [
+        "文章密碼"
+      ],
+      "Post parent": [
+        "上層文章"
+      ],
+      "Menu order": [
+        "選單順序"
+      ],
+      "Post author": [
+        "文章作者"
+      ],
+      "%s is required": [
+        "%s 為必填"
+      ],
+      "Saved Successfully": [
+        "儲存成功"
+      ],
+      "Route already exists!": [
+        "路由已存在！"
+      ],
+      "Editing route: %s": [
+        "正在編輯路由：%s"
+      ],
+      "Adding new route": [
+        "正在新增路由"
+      ],
+      "Create Users": [
+        "建立使用者"
+      ],
+      "Request Response": [
+        "請求回應"
+      ],
+      "Normal Field": [
+        "一般欄位"
+      ],
+      "Field Name": [
+        "欄位名稱"
+      ],
+      "Field Value": [
+        "欄位值"
+      ],
+      "Term name": [
+        "術語名稱"
+      ],
+      "Term slug": [
+        "術語代稱"
+      ],
+      "Term description": [
+        "術語說明"
+      ],
+      "Table Selection": [
+        "資料表選取"
+      ],
+      "Select a database table:": [
+        "選擇資料表："
+      ],
+      "Loading more options...": [
+        "正在載入更多選項..."
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "啟用/停用整個路由"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "您目前使用的是 Rest Routes 基本版。立即升級，解鎖 Rest Routes Pro 的所有強大功能！"
+      ],
+      "Save": [
+        "儲存"
+      ],
+      "Add new endpoint": [
+        "新增端點"
+      ],
+      "Post date GMT": [
+        "文章日期（GMT）"
+      ],
+      "Post status": [
+        "文章狀態"
+      ],
+      "Comment status": [
+        "留言狀態"
+      ],
+      "Ping status": [
+        "Ping 狀態"
+      ],
+      "Post name": [
+        "文章代稱"
+      ],
+      "To ping": [
+        "待 Ping"
+      ],
+      "Pinged": [
+        "已 Ping"
+      ],
+      "Post modified": [
+        "文章修改時間"
+      ],
+      "Post modified GMT": [
+        "文章修改時間（GMT）"
+      ],
+      "Post content filtered": [
+        "已過濾的文章內容"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "永久連結"
+      ],
+      "Post type": [
+        "內容類型"
+      ],
+      "Post mime type": [
+        "文章 MIME 類型"
+      ],
+      "Post format": [
+        "文章格式"
+      ],
+      "Parent post: Post ID": [
+        "上層文章：文章 ID"
+      ],
+      "Parent post: Post title": [
+        "上層文章：文章標題"
+      ],
+      "Parent post: Post author": [
+        "上層文章：文章作者"
+      ],
+      "Parent post: Post date": [
+        "上層文章：文章日期"
+      ],
+      "Parent post: Post date GMT": [
+        "上層文章：文章日期（GMT）"
+      ],
+      "Parent post: Post content": [
+        "上層文章：文章內容"
+      ],
+      "Parent post: Post excerpt": [
+        "上層文章：文章摘要"
+      ],
+      "Parent post: Post status": [
+        "上層文章：文章狀態"
+      ],
+      "Parent post: Comment status": [
+        "上層文章：留言狀態"
+      ],
+      "Parent post: Ping status": [
+        "上層文章：Ping 狀態"
+      ],
+      "Parent post: Post password": [
+        "上層文章：文章密碼"
+      ],
+      "Parent post: Post name": [
+        "上層文章：文章代稱"
+      ],
+      "Parent post: To ping": [
+        "上層文章：待 Ping"
+      ],
+      "Parent post: Pinged": [
+        "上層文章：已 Ping"
+      ],
+      "Parent post: Post modified": [
+        "上層文章：文章修改時間"
+      ],
+      "Parent post: Post modified GMT": [
+        "上層文章：文章修改時間（GMT）"
+      ],
+      "Parent post: Post content filtered": [
+        "上層文章：已過濾的文章內容"
+      ],
+      "Parent post: Post parent": [
+        "上層文章：上層文章"
+      ],
+      "Parent post: GUID": [
+        "上層文章：GUID"
+      ],
+      "Parent post: Permalink": [
+        "上層文章：永久連結"
+      ],
+      "Parent post: Menu order": [
+        "上層文章：選單順序"
+      ],
+      "Parent post: Post type": [
+        "上層文章：文章類型"
+      ],
+      "Parent post: Post mime type": [
+        "上層文章：文章 MIME 類型"
+      ],
+      "Parent post: Comment count": [
+        "上層文章：留言數"
+      ],
+      "Parent post: Post format": [
+        "上層文章：文章格式"
+      ],
+      "Parent post: Custom field": [
+        "上層文章：自訂欄位"
+      ],
+      "Custom field (Toolset Types)": [
+        "自訂欄位（Toolset Types）"
+      ],
+      "Format": [
+        "格式"
+      ],
+      "Fields": [
+        "欄位"
+      ],
+      "Term fields (separated by comma)": [
+        "分類項目欄位（以逗號分隔）"
+      ],
+      "Parent post: Taxonomy": [
+        "上層文章：分類法"
+      ],
+      "Featured image": [
+        "特色圖片"
+      ],
+      "Attached images": [
+        "附加圖片"
+      ],
+      "Attached audios": [
+        "附加音訊"
+      ],
+      "Attached videos": [
+        "附加影片"
+      ],
+      "Parent post: Featured image": [
+        "上層文章：特色圖片"
+      ],
+      "Parent post: Attached images": [
+        "上層文章：附加圖片"
+      ],
+      "Parent post: Attached audios": [
+        "上層文章：附加音訊"
+      ],
+      "Parent post: Attached videos": [
+        "上層文章：附加影片"
+      ],
+      "Do you to append it to already associated terms?": [
+        "要附加到已關聯的分類項目嗎？"
+      ],
+      "Source": [
+        "來源"
+      ],
+      "Select a source": [
+        "選擇來源"
+      ],
+      "Parameter": [
+        "參數"
+      ],
+      "Conditional Display": [
+        "條件式顯示"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "要使用條件功能，您至少需要新增一個自訂參數"
+      ],
+      "Conditional Parameter": [
+        "條件參數"
+      ],
+      "Conditional value": [
+        "條件值"
+      ],
+      "Strip HTML tags": [
+        "移除 HTML 標籤"
+      ],
+      "Trim the text": [
+        "截短文字"
+      ],
+      "Dynamic Value": [
+        "動態值"
+      ],
+      "Select a dynamic field": [
+        "選擇動態欄位"
+      ],
+      "Select a post type": [
+        "選擇內容類型"
+      ],
+      "Select a status": [
+        "選擇狀態"
+      ],
+      "Roles": [
+        "角色"
+      ],
+      "Select a role": [
+        "選擇使用者角色"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "請務必清楚自己在做什麼。此端點可更新任何資料表中的單筆或多筆記錄，包括 WordPress 預設資料表。因此請特別留意您撰寫的查詢，錯誤的查詢可能導致網站完全無法使用。"
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "這是非常進階的端點類型，適合需要撰寫由端點執行之自訂 SQL 查詢的開發人員使用。如果您撰寫自訂 SELECT 查詢，將會傳回查詢結果。"
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "如果您不確定自己在做什麼，請選擇其他端點類型。"
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "您可以使用預留位置，將 URL 參數代入自訂 SQL 查詢。使用時須以 % 包住，例如 ID = %post_id%，其中 post_id 是端點的自訂 URL 參數。"
+      ],
+      "Endpoint Visibility": [
+        "端點可見度"
+      ],
+      "Switch on/off this particular endpoint": [
+        "啟用/停用此端點"
+      ],
+      "Remove Endpoint": [
+        "移除端點"
+      ],
+      "Select an order": [
+        "選擇排序方式"
+      ],
+      "Term group": [
+        "術語群組"
+      ],
+      "Taxonomy ID": [
+        "分類法 ID"
+      ],
+      "Description": [
+        "說明"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "如要透過此端點編輯文章及其關聯的分類法與自訂欄位，請使用此動作"
+      ],
+      "Edit User": [
+        "編輯使用者"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "使用此區段定義如何填入自訂資料表中新記錄的各個欄位。"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "使用此區段為端點新增一或多個自訂欄位篩選條件。您可以設定固定值，或選擇已定義的參數。"
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "如需將部分條件分組，請先建立查詢群組，再連結您的中繼欄位。"
+      ],
+      "Add custom field filter": [
+        "新增自訂欄位篩選條件"
+      ],
+      "The ID of the post you want to edit:": [
+        "要編輯的文章 ID："
+      ],
+      "The ID of the user you want to edit:": [
+        "要編輯的使用者 ID："
+      ],
+      "User ID": [
+        "使用者 ID"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "基本驗證"
+      ],
+      "User": [
+        "使用者"
+      ],
+      "Password": [
+        "密碼"
+      ],
+      "Type the desired SQL query below": [
+        "請在下方輸入所需的 SQL 查詢"
+      ],
+      "Select a value": [
+        "選擇值"
+      ],
+      "Table": [
+        "資料表"
+      ],
+      "Select a table": [
+        "選擇資料表"
+      ],
+      "User nice name": [
+        "使用者 nicename"
+      ],
+      "User URL": [
+        "使用者 URL"
+      ],
+      "User registered": [
+        "使用者註冊時間"
+      ],
+      "User status": [
+        "使用者狀態"
+      ],
+      "User display name": [
+        "使用者顯示名稱"
+      ],
+      "Edit Post": [
+        "編輯文章"
+      ],
+      "Create Entries on Custom Tables": [
+        "在自訂資料表中建立記錄"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "當您要將資料插入任何自訂資料表時，應使用此動作。"
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

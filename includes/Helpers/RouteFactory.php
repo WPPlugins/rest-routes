@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Hooks\REST\Actions\RouteCallbackFactory;
 use RestRoutes\Hooks\REST\CustomRoutes;
 use RestRoutes\Models\Endpoint;
@@ -47,7 +51,7 @@ class RouteFactory
     {
         $endpoints = [];
 
-        foreach ($settings['endpoints'] as $endpoint) {
+        foreach ($settings['endpoints'] ?? [] as $endpoint) {
             $endpointObj = new Endpoint();
             $endpointObj->setMethod($endpoint['method']);
             $endpointObj->setCapability($endpoint['capability']);
@@ -124,11 +128,23 @@ class RouteFactory
                 (new RouteCallbackFactory())->create($endpoint['action']),
                 'getCallback'
             ));
-            $endpointObj->setPermissionCallback(isset($endpoint['capability'])
-                ? static function () use ($endpoint) {
-                    return $endpoint['capability'] !== 'all'
-                        ? current_user_can($endpoint['capability']) : true;
-                } : '');
+            $endpointObj->setPermissionCallback(
+                static function () use ($endpoint) {
+                    $capability = $endpoint['capability'] ?? '';
+
+                    // Missing capability defaults to admins only (not public).
+                    if ($capability === '' || $capability === null) {
+                        return current_user_can('manage_options');
+                    }
+
+                    // Explicit public routes configured by an administrator.
+                    if ($capability === 'all') {
+                        return true;
+                    }
+
+                    return current_user_can($capability);
+                }
+            );
 
             $endpoints[] = $endpointObj;
         }

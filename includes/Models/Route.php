@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Models;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class Route
 {
     private $namespace;

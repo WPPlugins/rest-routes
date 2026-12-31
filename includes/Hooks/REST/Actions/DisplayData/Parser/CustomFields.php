@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\DynamicSourcesParser;
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\DisplayData\MetaGroupRelation;
@@ -92,10 +96,12 @@ class CustomFields implements ICallbackParser
             }
         }
 
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- Intentional: user-configured custom-field filters for this route.
         $args['meta_query'] = [
             'relation' => $endpoint['mainRelationType'],
         ];
 
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- Intentional: user-configured custom-field filters for this route.
         $args['meta_query'] = array_merge(
             $args['meta_query'],
             $no_group,

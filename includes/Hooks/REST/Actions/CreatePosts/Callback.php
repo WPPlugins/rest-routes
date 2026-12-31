@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\CreatePosts;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreatePosts\Handler\CustomFields;
 use RestRoutes\Hooks\REST\Actions\CreatePosts\Handler\Taxonomies;
@@ -26,7 +30,7 @@ class Callback
         );
 
         if (!$endpoint) {
-            wp_send_json_error(['error' => 'Endpoint could not be found']);
+            wp_send_json_error(['error' => __("Endpoint could not be found", 'rest-routes')]);
         }
 
         do_action('rest_routes_before_create_posts_callback', $data, $endpoint);
@@ -37,7 +41,9 @@ class Callback
             $post_id = (new PostCreation())->create($createPost, $data);
 
             if (!$post_id) {
-                wp_send_json_error(['error' => 'Post could not be created']);
+                wp_send_json_error([
+                    'error' => __('Post could not be created', 'rest-routes'),
+                ]);
             }
 
             $shouldRunTaxonomies = apply_filters(
@@ -72,7 +78,10 @@ class Callback
             $post_id
         );
 
-        $result = ['message' => 'Post created', 'id' => $post_id];
+        $result = [
+            'message' => __('Post created', 'rest-routes'),
+            'id'      => $post_id,
+        ];
 
         wp_send_json_success(
             apply_filters(

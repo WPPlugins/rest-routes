@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Hooks\REST\CustomRoutes;
 
 class RoutesCollection

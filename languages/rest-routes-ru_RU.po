@@ -1,0 +1,3386 @@
+# Copyright (C) 2026 Rest Routes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rest Routes 5.6.0\n"
+"Report-Msgid-Bugs-To: https://www.restroutes.com\n"
+"POT-Creation-Date: 2026-12-31T08:32:30+00:00\n"
+"PO-Revision-Date: 2026-12-31 08:14+0000\n"
+"Last-Translator: Rest Routes\n"
+"Language-Team: Rest Routes\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: rest-routes\n"
+"X-Generator: rest-routes i18n-json-to-po\n"
+
+#. Plugin Name of the plugin
+#: rest-routes.php:3
+msgid "Rest Routes – Custom Endpoints for the REST API"
+msgstr "Rest Routes – Пользовательские конечные точки для REST API"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: rest-routes.php:4 rest-routes.php:7
+msgid "https://www.restroutes.com"
+msgstr "https://www.restroutes.com"
+
+#. Description of the plugin
+#: rest-routes.php:5
+msgid ""
+"Extend the WordPress REST API by creating unlimited advanced custom routes "
+"for your site."
+msgstr ""
+"Расширяйте REST API WordPress, создавая для своего сайта неограниченное "
+"количество расширенных пользовательских маршрутов."
+
+#. Author of the plugin
+#: rest-routes.php:6 includes/Hooks/Abilities/Registration.php:42
+#: includes/Hooks/Menu/Admin.php:35
+msgid "Rest Routes"
+msgstr "Rest Routes"
+
+#: includes/AI/Providers/AnthropicProvider.php:73
+msgid "Anthropic request failed."
+msgstr "Запрос к Anthropic не выполнен."
+
+#: includes/AI/Providers/AnthropicProvider.php:90
+#: includes/AI/Providers/OpenAIProvider.php:77
+#: includes/AI/Providers/OpenAIProvider.php:128
+msgid "The AI provider returned an empty response."
+msgstr "ИИ-провайдер вернул пустой ответ."
+
+#: includes/AI/Providers/AnthropicProvider.php:102
+#: includes/AI/Providers/OpenAIProvider.php:174
+msgid "The AI provider returned invalid JSON."
+msgstr "ИИ-провайдер вернул некорректный JSON."
+
+#: includes/AI/Providers/OpenAIProvider.php:63
+#: includes/AI/Providers/OpenAIProvider.php:119
+msgid "OpenAI request failed."
+msgstr "Запрос к OpenAI не выполнен."
+
+#: includes/AI/RouteGenerator.php:72
+msgid ""
+"You must consent to sending prompts and site context to your configured AI "
+"provider."
+msgstr ""
+"Необходимо дать согласие на отправку запросов и контекста сайта настроенному "
+"ИИ-провайдеру."
+
+#: includes/AI/RouteGenerator.php:85
+msgid "Configure an AI API key before generating routes."
+msgstr "Перед генерацией маршрутов укажите ключ API для ИИ."
+
+#: includes/AI/RouteGenerator.php:94
+msgid "AI generation rate limit exceeded. Try again later."
+msgstr "Превышен лимит запросов на генерацию ИИ. Повторите попытку позже."
+
+#: includes/AI/RouteGenerator.php:160
+msgid "AI generation failed after retries."
+msgstr "Не удалось выполнить генерацию ИИ после нескольких попыток."
+
+#: includes/Authoring/RouteRepository.php:80
+msgid "Route not found."
+msgstr "Маршрут не найден."
+
+#: includes/Authoring/RouteRepository.php:238
+msgid "A route with this namespace and name already exists."
+msgstr "Маршрут с таким пространством имён и названием уже существует."
+
+#: includes/Hooks/Abilities/Registration.php:43
+msgid "Author and validate custom REST API routes."
+msgstr "Создание и проверка пользовательских маршрутов REST API."
+
+#: includes/Hooks/Abilities/Registration.php:63
+msgid "Get Rest Routes schema"
+msgstr "Получить схему Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:64
+msgid "Returns the JSON Schema for rest_route_settings."
+msgstr "Возвращает JSON Schema для rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:93
+msgid "Validate Rest Routes config"
+msgstr "Проверить конфигурацию Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:94
+msgid "Dry-run validation of a rest_route_settings object."
+msgstr "Пробная проверка объекта rest_route_settings без сохранения."
+
+#: includes/Hooks/Abilities/Registration.php:136
+msgid "List Rest Routes"
+msgstr "Список Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:137
+msgid "List custom routes (id, namespace, routeName, enabled)."
+msgstr "Список пользовательских маршрутов (id, namespace, routeName, enabled)."
+
+#: includes/Hooks/Abilities/Registration.php:159
+msgid "Get Rest Route"
+msgstr "Получить маршрут REST"
+
+#: includes/Hooks/Abilities/Registration.php:160
+msgid "Fetch full settings for a route by ID."
+msgstr "Получить все настройки маршрута по ID."
+
+#: includes/Hooks/Abilities/Registration.php:189
+msgid "Get Rest Routes site context"
+msgstr "Получить контекст сайта для Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:190
+msgid "Post types, taxonomies, and hints for route generation."
+msgstr "Типы записей, таксономии и подсказки для генерации маршрутов."
+
+#: includes/Hooks/Abilities/Registration.php:212
+msgid "Create Rest Route"
+msgstr "Создать маршрут REST"
+
+#: includes/Hooks/Abilities/Registration.php:213
+msgid "Create a validated custom route from rest_route_settings JSON."
+msgstr ""
+"Создать проверенный пользовательский маршрут из JSON rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:247
+msgid "Update Rest Route"
+msgstr "Обновить маршрут REST"
+
+#: includes/Hooks/Abilities/Registration.php:248
+msgid "Update a route with validated rest_route_settings JSON."
+msgstr "Обновить маршрут проверенным JSON rest_route_settings."
+
+#: includes/Hooks/CLI/Commands.php:113
+msgid "Valid."
+msgstr "Проверка пройдена."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:159
+#, php-format
+msgid "Created route %d."
+msgstr "Маршрут %d создан."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:194
+#, php-format
+msgid "Updated route %d."
+msgstr "Маршрут %d обновлён."
+
+#: includes/Hooks/CLI/Commands.php:209
+msgid "Missing capability rest_routes_manage_routes."
+msgstr "Отсутствует право rest_routes_manage_routes."
+
+#: includes/Hooks/CLI/Commands.php:231
+msgid "This command requires Rest Routes Pro."
+msgstr "Для этой команды требуется Rest Routes Pro."
+
+#: includes/Hooks/CLI/Commands.php:244
+msgid "Pass --file=path/to/route.json"
+msgstr "Укажите --file=path/to/route.json"
+
+#. translators: %s: file path
+#: includes/Hooks/CLI/Commands.php:253
+#, php-format
+msgid "File is not readable: %s"
+msgstr "Файл недоступен для чтения: %s"
+
+#: includes/Hooks/CLI/Commands.php:262
+msgid "Invalid JSON in file."
+msgstr "В файле некорректный JSON."
+
+#: includes/Hooks/Menu/Admin.php:32
+msgid "Rest Routes Pro"
+msgstr "Rest Routes Pro"
+
+#: includes/Hooks/Menu/Admin.php:56
+msgid "Rest Routes: Routes"
+msgstr "Rest Routes: Маршруты"
+
+#: includes/Hooks/Menu/Admin.php:57
+msgid "Routes"
+msgstr "Маршруты"
+
+#: includes/Hooks/Menu/Admin.php:67
+msgid "Rest Routes: Add New Route"
+msgstr "Rest Routes: Добавить новый маршрут"
+
+#: includes/Hooks/Menu/Admin.php:68 includes/Hooks/Menu/Admin.php:141
+#: includes/Hooks/PostType/Registration.php:29
+msgid "Add New Route"
+msgstr "Добавить новый маршрут"
+
+#: includes/Hooks/Menu/Admin.php:78 includes/Hooks/Menu/Admin.php:79
+msgid "Rest Routes: Edit Route"
+msgstr "Rest Routes: Редактирование маршрута"
+
+#. translators: %s: plugin name (Rest Routes or Rest Routes Pro).
+#: includes/Hooks/Menu/Admin.php:102
+#, php-format
+msgid "Welcome to %s"
+msgstr "Добро пожаловать в %s"
+
+#. translators: 1: documentation URL, 2: contact page URL.
+#: includes/Hooks/Menu/Admin.php:108
+#, php-format
+msgid ""
+"All the features are fully covered in our <a href=\"%1$s\" "
+"target=\"_blank\">Documentation</a>. If you need any further assistance you "
+"can reach us through the <a href=\"%2$s\" target=\"_blank\">Contact Us</a> "
+"page or writing to hello@restroutes.com."
+msgstr ""
+"Все возможности подробно описаны в нашей <a href=\"%1$s\" "
+"target=\"_blank\">документации</a>. Если вам нужна дополнительная помощь, "
+"свяжитесь с нами через страницу <a href=\"%2$s\" target=\"_blank\">Контакты</"
+"a> или напишите на hello@restroutes.com."
+
+#. translators: %s: blog URL.
+#: includes/Hooks/Menu/Admin.php:121
+#, php-format
+msgid ""
+"Make sure to subscribe to <a href=\"%s\" target=\"_blank\">Our Blog</a> to "
+"receive hints, updates and announcements."
+msgstr ""
+"Обязательно подпишитесь на <a href=\"%s\" target=\"_blank\">наш блог</a>, "
+"чтобы получать советы, новости об обновлениях и объявления."
+
+#: includes/Hooks/Menu/Admin.php:136
+msgid "Manage your routes or create a fresh one."
+msgstr "Управляйте своими маршрутами или создайте новый."
+
+#: includes/Hooks/Menu/Admin.php:143
+msgid "My Routes"
+msgstr "Мои маршруты"
+
+#: includes/Hooks/Menu/Admin.php:147
+msgid "Front-end Developers"
+msgstr "Фронтенд-разработчики"
+
+#: includes/Hooks/Menu/Admin.php:148
+msgid ""
+"If you are a WordPress front-end developer or a mobile developer that uses "
+"WordPress as a back-end service you would take a lot from Rest Routes. You "
+"can build your front-end applications using any framework of your choice "
+"(React, Vue, etc.) and then use Rest Routes to design the custom endpoints "
+"that they will consume without the need of touching PHP code for it."
+msgstr ""
+"Если вы фронтенд-разработчик WordPress или разработчик мобильных приложений "
+"и используете WordPress в качестве бэкенда, Rest Routes будет вам очень "
+"полезен. Вы можете создавать фронтенд-приложения на любом фреймворке (React, "
+"Vue и т. д.), а затем с помощью Rest Routes проектировать нужные им конечные "
+"точки, не прикасаясь к PHP-коду."
+
+#: includes/Hooks/Menu/Admin.php:158
+msgid "Integration with third-party APIs"
+msgstr "Интеграция со сторонними API"
+
+#: includes/Hooks/Menu/Admin.php:159
+msgid ""
+"This plugin is recommended for you that is developing WordPress applications "
+"that need to communicate with external servers. You can easily build custom "
+"routes that will both expose data to the third-party server and populate "
+"data into your WordPress application database."
+msgstr ""
+"Этот плагин рекомендуется, если вы разрабатываете приложения на WordPress, "
+"которым нужно взаимодействовать с внешними серверами. Вы легко сможете "
+"создавать пользовательские маршруты, которые будут как передавать данные "
+"стороннему серверу, так и записывать данные в базу вашего приложения "
+"WordPress."
+
+#: includes/Hooks/Menu/Admin.php:167
+msgid "WordPress Headless Applications"
+msgstr "Headless-приложения на WordPress"
+
+#: includes/Hooks/Menu/Admin.php:168
+msgid ""
+"If you are simply using the WordPress as a back-end application, which means "
+"that you are not using anything related to the front-end of the WordPress, "
+"such as Themes, then this plugin is fully recommended for you. You can "
+"easily build custom routes that will let you expose your back-end data and "
+"also populate existing database tables."
+msgstr ""
+"Если вы используете WordPress только как бэкенд-приложение, то есть не "
+"задействуете ничего из его фронтенда, например темы, этот плагин вам "
+"однозначно подойдёт. Вы легко сможете создавать пользовательские маршруты, "
+"которые открывают доступ к данным бэкенда и заполняют существующие таблицы "
+"базы данных."
+
+#: includes/Hooks/Menu/Admin.php:178
+msgid "Documentation & Help"
+msgstr "Документация и помощь"
+
+#: includes/Hooks/Menu/Admin.php:183
+msgid "Using the Custom SQL Query endpoint type"
+msgstr "Использование конечной точки типа «Пользовательский SQL-запрос»"
+
+#: includes/Hooks/Menu/Admin.php:188
+msgid ""
+"Showing custom post types / custom fields and filtering through URL parameter"
+msgstr ""
+"Вывод пользовательских типов записей / произвольных полей и фильтрация по "
+"параметру URL"
+
+#: includes/Hooks/Menu/Admin.php:193
+msgid "Creating custom post types / custom fields"
+msgstr "Создание пользовательских типов записей / произвольных полей"
+
+#: includes/Hooks/Menu/Admin.php:216
+msgid "Dashboard"
+msgstr "Консоль"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:36
+#: includes/Hooks/Menu/AiBuilderPage.php:117
+#: includes/Hooks/Menu/AiBuilderPage.php:138
+msgid "AI Route Builder"
+msgstr "ИИ-конструктор маршрутов"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:37
+msgid "AI Builder"
+msgstr "ИИ-конструктор"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:88
+msgid "Request failed"
+msgstr "Ошибка запроса"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:89
+msgid "API key is saved (hidden). Enter a new key to replace it."
+msgstr "Ключ API сохранён (скрыт). Введите новый ключ, чтобы заменить его."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:93
+msgid "No API key saved yet."
+msgstr "Ключ API ещё не сохранён."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:94
+msgid "Saving…"
+msgstr "Сохранение…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:95
+msgid "Saved."
+msgstr "Сохранено."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:96
+msgid "Generating…"
+msgstr "Генерация…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:97
+msgid "Preview ready."
+msgstr "Предпросмотр готов."
+
+#. translators: %d: saved route post ID
+#: includes/Hooks/Menu/AiBuilderPage.php:99
+#, php-format
+msgid "Saved route #%d."
+msgstr "Маршрут №%d сохранён."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:100
+msgid "enabled:"
+msgstr "включён:"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:110
+msgid "You do not have permission to access this page."
+msgstr "У вас нет прав для доступа к этой странице."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:119
+msgid "The AI Route Builder is available in Rest Routes Pro."
+msgstr "ИИ-конструктор маршрутов доступен в Rest Routes Pro."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:131
+msgid ""
+"GET published products, filter by category slug param, return title and "
+"featured image; require edit_posts"
+msgstr ""
+"GET опубликованные товары, фильтр по параметру со slug категории, вернуть "
+"заголовок и изображение записи; требовать edit_posts"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:142
+msgid ""
+"Describe the endpoint you want. Preview the validated JSON, then save. "
+"Custom SQL is never generated."
+msgstr ""
+"Опишите нужную конечную точку. Просмотрите проверенный JSON, затем "
+"сохраните. Пользовательский SQL никогда не генерируется."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:156
+msgid "Provider settings (BYO key)"
+msgstr "Настройки провайдера (свой ключ, BYO)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:161
+msgid ""
+"Keys are encrypted at rest and never sent back to the browser after save. "
+"Prompts go only to the provider you configure — Rest Routes does not host an "
+"LLM proxy."
+msgstr ""
+"Ключи хранятся в зашифрованном виде и после сохранения никогда не передаются "
+"обратно в браузер. Запросы отправляются только настроенному вами провайдеру "
+"— Rest Routes не содержит собственного LLM-прокси."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:172
+msgid "Provider"
+msgstr "Провайдер"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:179
+msgid "OpenAI-compatible"
+msgstr "Совместимый с OpenAI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:186
+msgid "Anthropic"
+msgstr "Anthropic"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:194
+msgid "Model"
+msgstr "Модель"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:209
+msgid "Base URL (optional)"
+msgstr "Базовый URL (необязательно)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:224
+msgid "API key"
+msgstr "Ключ API"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:239
+msgid "Consent"
+msgstr "Согласие"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:246
+msgid ""
+"I understand prompts and site context (post types, taxonomies) will be sent "
+"to my configured AI provider."
+msgstr ""
+"Я понимаю, что запросы и контекст сайта (типы записей, таксономии) будут "
+"отправляться настроенному мной ИИ-провайдеру."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:262
+msgid "Save AI settings"
+msgstr "Сохранить настройки ИИ"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:269
+msgid "Build with AI"
+msgstr "Создать с помощью ИИ"
+
+#. translators: %d: route ID
+#: includes/Hooks/Menu/AiBuilderPage.php:275
+#, php-format
+msgid ""
+"Iterating on route #%d. Clear the route ID below to create a new route "
+"instead."
+msgstr ""
+"Вы дорабатываете маршрут №%d. Чтобы создать новый маршрут, очистите поле ID "
+"маршрута ниже."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:287
+msgid "Existing route ID (optional)"
+msgstr "ID существующего маршрута (необязательно)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:302
+msgid "Describe the route"
+msgstr "Опишите маршрут"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:317
+msgid "Generate preview"
+msgstr "Сгенерировать предпросмотр"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:322
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:327
+msgid "View JSON"
+msgstr "Посмотреть JSON"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:337
+msgid "Save route"
+msgstr "Сохранить маршрут"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:345
+msgid "Open in visual editor"
+msgstr "Открыть в визуальном редакторе"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:386
+msgid "Want help authoring this route?"
+msgstr "Нужна помощь в создании этого маршрута?"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:388
+msgid "Edit with AI"
+msgstr "Редактировать с помощью ИИ"
+
+#: includes/Hooks/PostType/Registration.php:24
+msgctxt "post type general name"
+msgid "Routes"
+msgstr "Маршруты"
+
+#: includes/Hooks/PostType/Registration.php:25
+msgctxt "post type singular name"
+msgid "Route"
+msgstr "Маршрут"
+
+#: includes/Hooks/PostType/Registration.php:26
+msgctxt "admin menu"
+msgid "Routes"
+msgstr "Маршруты"
+
+#: includes/Hooks/PostType/Registration.php:27
+msgctxt "add new on admin bar"
+msgid "Route"
+msgstr "Маршрут"
+
+#: includes/Hooks/PostType/Registration.php:28
+msgctxt "book"
+msgid "Add New"
+msgstr "Добавить новый"
+
+#: includes/Hooks/PostType/Registration.php:30
+msgid "New Route"
+msgstr "Новый маршрут"
+
+#: includes/Hooks/PostType/Registration.php:31
+msgid "Edit Route"
+msgstr "Редактировать маршрут"
+
+#: includes/Hooks/PostType/Registration.php:32
+msgid "View Route"
+msgstr "Посмотреть маршрут"
+
+#: includes/Hooks/PostType/Registration.php:33
+msgid "All Routes"
+msgstr "Все маршруты"
+
+#: includes/Hooks/PostType/Registration.php:34
+msgid "Search Routes"
+msgstr "Поиск маршрутов"
+
+#: includes/Hooks/PostType/Registration.php:35
+msgid "Parent Routes:"
+msgstr "Родительские маршруты:"
+
+#: includes/Hooks/PostType/Registration.php:36
+msgid "No routes found."
+msgstr "Маршруты не найдены."
+
+#: includes/Hooks/PostType/Registration.php:37
+msgid "No routes found in Trash."
+msgstr "В корзине маршрутов не найдено."
+
+#: includes/Hooks/PostType/Registration.php:42
+msgid "Description."
+msgstr "Описание."
+
+#: includes/Hooks/PostType/RouteDuplication.php:42
+msgid "Duplicate this item"
+msgstr "Дублировать этот элемент"
+
+#: includes/Hooks/PostType/RouteDuplication.php:43
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: includes/Hooks/PostType/RouteDuplication.php:52
+msgid "Sorry, you are not allowed to duplicate routes."
+msgstr "Извините, вам не разрешено дублировать маршруты."
+
+#: includes/Hooks/PostType/RouteDuplication.php:61
+msgid "No post to duplicate has been supplied!"
+msgstr "Не указана запись для дублирования!"
+
+#: includes/Hooks/PostType/RouteDuplication.php:83
+msgid "Invalid route to duplicate."
+msgstr "Недопустимый маршрут для дублирования."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:33
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:32
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:32
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:31
+#: includes/Hooks/REST/Actions/DeleteCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/DisplayCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:34
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:31
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:33
+msgid "Endpoint could not be found"
+msgstr "Конечная точка не найдена"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:44
+msgid ""
+"There was a problem while trying to insert a new entity. Please double-check "
+"your custom route settings and see if you are not missing something."
+msgstr ""
+"При добавлении новой сущности возникла проблема. Проверьте настройки "
+"пользовательского маршрута и убедитесь, что ничего не упущено."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:35
+#: includes/Hooks/REST/Actions/DisplayCustomTable/QueryBuilder.php:47
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:34
+msgid "Please choose a valid table."
+msgstr "Выберите корректную таблицу."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:52
+msgid "Please provide at least one valid column to insert."
+msgstr "Укажите хотя бы один корректный столбец для вставки."
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:45
+msgid "Post could not be created"
+msgstr "Не удалось создать запись"
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:82
+msgid "Post created"
+msgstr "Запись создана"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:54
+msgid "Taxonomy term could not be created"
+msgstr "Не удалось создать элемент таксономии"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:82
+msgid "Taxonomy created"
+msgstr "Таксономия создана"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:48
+msgid "User could not be created"
+msgstr "Не удалось создать пользователя"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:68
+msgid "User created"
+msgstr "Пользователь создан"
+
+#: includes/Hooks/REST/Actions/CreateUsers/UserCreation.php:39
+msgid "Password is a required parameter"
+msgstr "Пароль — обязательный параметр"
+
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:75
+msgid "Multiple SQL statements are not allowed."
+msgstr "Несколько SQL-инструкций не допускаются."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:35
+msgid ""
+"You want to delete items from a custom table but forgot to choose a valid "
+"table."
+msgstr ""
+"Вы хотите удалить элементы из пользовательской таблицы, но не выбрали "
+"корректную таблицу."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:49
+msgid "Delete requires at least one WHERE filter."
+msgstr "Для удаления требуется хотя бы один фильтр WHERE."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:58
+msgid "No data has been updated"
+msgstr "Данные не были обновлены"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:44
+msgid "Please provide at least one column to update."
+msgstr "Укажите хотя бы один столбец для обновления."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:56
+msgid "Update requires at least one WHERE filter."
+msgstr "Для обновления требуется хотя бы один фильтр WHERE."
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:46
+msgid "Post could not be updated"
+msgstr "Не удалось обновить запись"
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:78
+msgid "Post updated"
+msgstr "Запись обновлена"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:43
+msgid "User could not be updated"
+msgstr "Не удалось обновить пользователя"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:63
+msgid "User updated"
+msgstr "Пользователь обновлён"
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:56
+msgid "Invalid HTTP method configured for REST API call."
+msgstr "Для вызова REST API настроен недопустимый метод HTTP."
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:64
+msgid "Invalid or disallowed outbound URL configured for REST API call."
+msgstr ""
+"Для вызова REST API настроен недопустимый или запрещённый исходящий URL."
+
+#: includes/Hooks/REST/AuthoringController.php:209
+msgid "Sorry, you are not allowed to manage Rest Routes."
+msgstr "Извините, вам не разрешено управлять Rest Routes."
+
+#: includes/Hooks/REST/AuthoringController.php:228
+msgid ""
+"Creating and updating routes via the authoring API requires Rest Routes Pro."
+msgstr ""
+"Для создания и обновления маршрутов через API редактирования требуется Rest "
+"Routes Pro."
+
+#: includes/Hooks/REST/AuthoringController.php:328
+msgid "Pass confirm=1 to apply updates via the authoring API."
+msgstr ""
+"Передайте confirm=1, чтобы применить изменения через API редактирования."
+
+#: includes/Hooks/REST/AuthoringController.php:429
+msgid "Prompt is required."
+msgstr "Необходимо указать запрос."
+
+#: includes/Hooks/REST/AuthoringController.php:496
+msgid "AI Builder requires Pro."
+msgstr "Для ИИ-конструктора требуется Pro."
+
+#: includes/Hooks/REST/CustomTables.php:92
+msgid "Sorry, you are not allowed to access custom table schema."
+msgstr "Извините, вам не разрешён доступ к схеме пользовательских таблиц."
+
+#: includes/Hooks/REST/NewRoute.php:97
+msgid "Sorry, you are not allowed to view routes."
+msgstr "Извините, вам не разрешено просматривать маршруты."
+
+#: includes/Hooks/REST/NewRoute.php:105
+msgid "Sorry, you are not allowed to create new routes."
+msgstr "Извините, вам не разрешено создавать новые маршруты."
+
+#: includes/Hooks/REST/NewRoute.php:114
+msgid "Cannot create existing route."
+msgstr "Нельзя создать уже существующий маршрут."
+
+#: includes/Hooks/REST/NewRoute.php:123
+msgid "Invalid settings"
+msgstr "Некорректные настройки"
+
+#: includes/Repository/CustomTable.php:103
+msgid "Invalid table name."
+msgstr "Недопустимое имя таблицы."
+
+#: includes/Repository/CustomTable.php:113
+msgid "Table is not in the allowlist of known tables."
+msgstr "Таблица отсутствует в списке разрешённых известных таблиц."
+
+#: includes/Schema/RouteSettingsValidator.php:35
+msgid "Route settings must be an object."
+msgstr "Настройки маршрута должны быть объектом."
+
+#: includes/Schema/RouteSettingsValidator.php:102
+msgid "Route settings failed schema validation."
+msgstr "Настройки маршрута не прошли проверку по схеме."
+
+#: assets/ai-builder/ai-builder.js:131
+msgid "cap"
+msgstr "права"
+
+#: assets/ai-builder/ai-builder.js:135
+msgid "params:"
+msgstr "параметры:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:14
+msgid "Namespace:"
+msgstr "Пространство имён:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:21
+msgid "For example: v1/my-company"
+msgstr "Например: v1/my-company"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:25
+msgid "Route Name:"
+msgstr "Название маршрута:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:32
+msgid "For example: products/list"
+msgstr "Например: products/list"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:36
+msgid "Custom endpoint URL (after save):"
+msgstr "URL пользовательской конечной точки (после сохранения):"
+
+#. translators: %d: maximum custom field filters in free
+#: src/js/components/customRoute/ClassicCustomFieldsNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d Custom Field. Get "
+"Pro to add unlimited custom field filters."
+msgstr ""
+"В базовой версии ограничение на количество произвольных полей: %d. "
+"Приобретите Pro, чтобы добавлять неограниченное число фильтров по "
+"произвольным полям."
+
+#. translators: %d: maximum URL custom parameters in free
+#: src/js/components/customRoute/ClassicCustomParametersNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d URL custom "
+"parameter. Get Pro to add unlimited URL custom parameters."
+msgstr ""
+"В базовой версии ограничение на количество пользовательских параметров URL: "
+"%d. Приобретите Pro, чтобы добавлять их без ограничений."
+
+#. translators: %d: maximum output fields in free
+#: src/js/components/customRoute/ClassicOutputNotice.js:11
+msgid ""
+"Through the basic version you are limited to output only %d. Get Pro to "
+"output unlimited fields."
+msgstr ""
+"В базовой версии ограничение на количество выводимых полей: %d. Приобретите "
+"Pro, чтобы выводить неограниченное число полей."
+
+#: src/js/components/customRoute/customRoute.js:177
+#: src/js/components/customRoute/customRoute.js:224
+msgid "createPost"
+msgstr "createPost"
+
+#: src/js/components/customRoute/customRoute.js:250
+#: src/js/components/customRoute/customRoute.js:258
+msgid "mainRelationType"
+msgstr "mainRelationType"
+
+#: src/js/components/customRoute/customRoute.js:284
+msgid "Switch on/off the whole route"
+msgstr "Включить/выключить весь маршрут"
+
+#: src/js/components/customRoute/customRoute.js:295
+msgid ""
+"You are using a basic version of Rest Routes. Upgrade now for unlocking all "
+"the powerful features of Rest Routes Pro!"
+msgstr ""
+"Вы используете базовую версию Rest Routes. Перейдите на Rest Routes Pro, "
+"чтобы открыть все мощные возможности!"
+
+#: src/js/components/customRoute/customRoute.js:301
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/js/components/customRoute/customRoute.js:302
+msgid "Add new endpoint"
+msgstr "Добавить конечную точку"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:13
+#: src/js/components/customRoute/Endpoints/Action/Action.js:30
+#: src/js/components/customRoute/Endpoints/Action/Action.js:42
+#: src/js/components/customRoute/Endpoints/Action/Action.js:59
+msgid "Create"
+msgstr "Создать"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:15
+msgid "Use this action if you want to create an endpoint for creating a post"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для создания записи"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:18
+#: src/js/components/customRoute/Endpoints/Action/Action.js:35
+#: src/js/components/customRoute/Endpoints/Action/Action.js:47
+#: src/js/components/customRoute/Endpoints/Action/Action.js:69
+msgid "Display"
+msgstr "Вывод"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:20
+msgid "Use this action if you want to create an endpoint for displaying posts"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для вывода записей"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:23
+#: src/js/components/customRoute/Endpoints/Action/Action.js:52
+#: src/js/components/customRoute/Endpoints/Action/Action.js:74
+msgid "Edit"
+msgstr "Изменить"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:25
+msgid "Use this action if you want to create an endpoint for editing a post"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для редактирования "
+"записи"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:32
+msgid ""
+"Use this action if you want to create an endpoint for creating taxonomy terms"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для создания "
+"элементов таксономии"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:37
+msgid ""
+"Use this action if you want to create an endpoint for displaying taxonomy "
+"terms"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для вывода элементов "
+"таксономии"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:44
+msgid "Use this action if you want to create an endpoint creating users"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для создания "
+"пользователей"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:49
+msgid "Use this action if you want to create an endpoint for displaying users"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для вывода "
+"пользователей"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:54
+msgid "Use this action if you want to create an endpoint for editing users"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для редактирования "
+"пользователей"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:61
+msgid ""
+"Use this action if you want to create an endpoint for inserting data into "
+"any custom database tables"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для добавления данных "
+"в любые пользовательские таблицы базы данных"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:64
+msgid "Delete"
+msgstr "Удалить"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:66
+msgid ""
+"Use this action if you want to create an endpoint for deleting data from "
+"custom database tables"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для удаления данных "
+"из пользовательских таблиц базы данных"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:71
+msgid ""
+"Use this action if you want to create an endpoint for displaying data from "
+"your custom database tables"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для вывода данных из "
+"ваших пользовательских таблиц базы данных"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:76
+#: src/js/components/customRoute/Endpoints/Action/Action.js:88
+msgid ""
+"Use this action if you want to create an endpoint for editing data from "
+"custom database tables"
+msgstr ""
+"Используйте это действие, чтобы создать конечную точку для редактирования "
+"данных из пользовательских таблиц базы данных"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:81
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:50
+msgid "Custom SQL Query"
+msgstr "Пользовательский SQL-запрос"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:83
+msgid ""
+"This action can be used to perform custom SQL queries to display, update, "
+"create or delete table entries"
+msgstr ""
+"Это действие позволяет выполнять пользовательские SQL-запросы для вывода, "
+"обновления, создания или удаления записей в таблицах"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:86
+msgid "REST API call"
+msgstr "Вызов REST API"
+
+#. translators: 1: label, 2: value
+#: src/js/components/customRoute/Endpoints/Action/Action.js:109
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:126
+msgid "Endpoint Type"
+msgstr "Тип конечной точки"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:128
+msgid ""
+"Here is where you define the heart of your endpoint. This option will unlock "
+"you features that are supposed to be used to a particular kind of endpoint."
+msgstr ""
+"Здесь задаётся основа вашей конечной точки. Этот параметр открывает функции, "
+"предназначенные для определённого вида конечных точек."
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:130
+msgid "Posts"
+msgstr "Записи"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:133
+msgid "Taxonomies"
+msgstr "Таксономии"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:136
+msgid "Users"
+msgstr "Пользователи"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:139
+msgid "Custom Table"
+msgstr "Пользовательская таблица"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:140
+#: src/js/components/customRoute/Endpoints/Action/Action.js:143
+msgid "(PRO)"
+msgstr "(PRO)"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:142
+msgid "Advanced"
+msgstr "Дополнительно"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:13
+msgid "Create Entries on Custom Tables"
+msgstr "Создание записей в пользовательских таблицах"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to insert data into any custom "
+"database table."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно добавить данные в "
+"пользовательскую таблицу базы данных."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:60
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:74
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:146
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:192
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:201
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:233
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:251
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:269
+msgid "Value"
+msgstr "Значение"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:36
+msgid "Type to store"
+msgstr "Тип для сохранения"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:37
+msgid "Select a data type"
+msgstr "Выберите тип данных"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:45
+msgid "Default Fields (%d)"
+msgstr "Стандартные поля (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for define how the columns of the new entry will be "
+"populated on your custom table."
+msgstr ""
+"В этом разделе укажите, как будут заполняться столбцы новой записи в вашей "
+"пользовательской таблице."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:62
+msgid "Select a column:"
+msgstr "Выберите столбец:"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:41
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:108
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:228
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:69
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:78
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:63
+msgid "Select a field"
+msgstr "Выберите поле"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:75
+msgid "Add a column"
+msgstr "Добавить столбец"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateData.js:11
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:14
+msgid "Create Posts"
+msgstr "Создание записей"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:17
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:16
+msgid ""
+"Use this action if you want to create new posts through this particular "
+"endpoint, as well as taxonomies and custom fields"
+msgstr ""
+"Используйте это действие, чтобы через эту конечную точку создавать новые "
+"записи, а также таксономии и произвольные поля"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:94
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:35
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:19
+msgid "Custom field"
+msgstr "Произвольное поле"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:120
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:42
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:423
+msgid "Custom field name"
+msgstr "Имя произвольного поля"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:37
+msgid "Custom Fields (%d)"
+msgstr "Произвольные поля (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:42
+msgid "Add custom field"
+msgstr "Добавить произвольное поле"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:26
+msgid "Post title"
+msgstr "Заголовок записи"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:26
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:32
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:27
+msgid "Post content"
+msgstr "Содержимое записи"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:28
+msgid "Post excerpt"
+msgstr "Отрывок записи"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:30
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:29
+msgid "Post date"
+msgstr "Дата записи"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:30
+msgid "Post password"
+msgstr "Пароль записи"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:30
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:31
+msgid "Post parent"
+msgstr "Родительская запись"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:31
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:47
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:32
+msgid "Menu order"
+msgstr "Порядок в меню"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:29
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:37
+msgid "Post author"
+msgstr "Автор записи"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:39
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:38
+msgid "Field type"
+msgstr "Тип поля"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:39
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:155
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:191
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:50
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:40
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:49
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:39
+msgid "Select a field type"
+msgstr "Выберите тип поля"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:61
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:59
+msgid "Add"
+msgstr "Добавить"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:16
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:16
+msgid "Term"
+msgstr "Элемент"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:134
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:143
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:179
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:27
+msgid "Taxonomy"
+msgstr "Таксономия"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:144
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:180
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:28
+msgid "Select a taxonomy"
+msgstr "Выберите таксономию"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:48
+msgid "Custom Field Name"
+msgstr "Имя произвольного поля"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:55
+msgid "Custom Field Value"
+msgstr "Значение произвольного поля"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:52
+msgid "Taxonomies (%d)"
+msgstr "Таксономии (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:70
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:60
+msgid "Add term"
+msgstr "Добавить элемент"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:13
+msgid "Create Taxonomies"
+msgstr "Создание таксономий"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:16
+msgid ""
+"Use this action if you want to create new taxonomies through this particular "
+"endpoint, as well as term fields."
+msgstr ""
+"Используйте это действие, чтобы через эту конечную точку создавать новые "
+"таксономии и поля элементов."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:25
+msgid "Term name"
+msgstr "Название термина"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:26
+msgid "Term slug"
+msgstr "Ярлык термина"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:27
+msgid "Term description"
+msgstr "Описание термина"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:13
+msgid "Create Users"
+msgstr "Создание пользователей"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:16
+msgid "User role"
+msgstr "Роль пользователя"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:39
+msgid "User Password"
+msgstr "Пароль пользователя"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid "This is a dangerous endpoint type!"
+msgstr "Это опасный тип конечной точки!"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention to the query you are writing, you "
+"may turn your site completely unusable when using wrong queries."
+msgstr ""
+"Вы должны точно понимать, что делаете. Эта конечная точка позволяет "
+"обновлять как отдельные записи, так и целые диапазоны в любой таблице базы "
+"данных, даже в стандартных таблицах WordPress. Поэтому внимательно "
+"проверяйте запрос: ошибочные запросы могут полностью вывести сайт из строя."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"This a very advanced endpoint type. It should be used by developers in order "
+"to write custom SQL queries that will be executed by the endpoint. If you "
+"write a custom SELECT query, the results of the query will be returned."
+msgstr ""
+"Это очень продвинутый тип конечной точки. Он предназначен для разработчиков, "
+"которые пишут пользовательские SQL-запросы, выполняемые конечной точкой. "
+"Если вы напишете собственный запрос SELECT, будут возвращены его результаты."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"If you don't know what you are doing, please choose another endpoint type."
+msgstr ""
+"Если вы не уверены в своих действиях, выберите другой тип конечной точки."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:57
+msgid ""
+"You can use placeholders for replacing URL parameters into your custom SQL "
+"query. For this, you must wrap it with %, like ID = %post_id% - where "
+"post_id is your custom URL parameter for the endpoint."
+msgstr ""
+"Вы можете использовать подстановочные переменные, чтобы вставлять параметры "
+"URL в пользовательский SQL-запрос. Для этого заключите имя в знаки %, "
+"например ID = %post_id%, где post_id — ваш пользовательский параметр URL для "
+"конечной точки."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:13
+msgid "Delete Custom Table"
+msgstr "Удаление из пользовательской таблицы"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you delete "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"Вы должны точно понимать, что делаете. Эта конечная точка позволяет удалять "
+"как отдельные записи, так и целые диапазоны из любой таблицы базы данных, "
+"даже из стандартных таблиц WordPress. Поэтому обратите особое внимание на "
+"раздел «Фильтры» и всегда делайте резервную копию базы данных."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to delete entries from a custom "
+"database table."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно удалить записи из "
+"пользовательской таблицы базы данных."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:74
+msgid "Compare"
+msgstr "Сравнение"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:75
+msgid "Select a comparison type"
+msgstr "Выберите тип сравнения"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for refining your query by adding filters for the table "
+"columns."
+msgstr ""
+"Используйте этот раздел, чтобы уточнить запрос, добавив фильтры по столбцам "
+"таблицы."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:64
+msgid "Relation Type:"
+msgstr "Тип связи:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:78
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:55
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:514
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:528
+msgid "AND"
+msgstr "AND"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:79
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:56
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:518
+msgid "OR"
+msgstr "OR"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:85
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:117
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:74
+msgid "Add a filter"
+msgstr "Добавить фильтр"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:16
+msgid "Display Custom Table"
+msgstr "Вывод пользовательской таблицы"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:19
+msgid ""
+"This action should be used whenever you want to output data from custom "
+"database tables."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно вывести данные из "
+"пользовательских таблиц базы данных."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:225
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:75
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:60
+msgid "Fields to display in the output: (%d)"
+msgstr "Поля для вывода в результате: (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:53
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:238
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:72
+msgid "Add field"
+msgstr "Добавить поле"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:30
+msgid "Table Selection"
+msgstr "Выбор таблицы"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:32
+msgid "Select a database table:"
+msgstr "Выберите таблицу базы данных:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:568
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:31
+msgid "Type"
+msgstr "Тип"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:54
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:50
+msgid "Query Group"
+msgstr "Группа запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:51
+msgid "Select a group"
+msgstr "Выберите группу"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:70
+msgid ""
+"Use this section for adding one or more custom field filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"В этом разделе можно добавить к конечной точке один или несколько фильтров "
+"по произвольным полям. Задайте фиксированное значение или выберите уже "
+"определённый параметр."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:72
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your meta fields."
+msgstr ""
+"Если нужно сгруппировать условия, создайте группу запроса, а затем свяжите с "
+"ней метаполя."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:53
+msgid "Main relation type:"
+msgstr "Основной тип связи:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:83
+msgid "Add custom field filter"
+msgstr "Добавить фильтр по произвольному полю"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:14
+msgid "Post ID"
+msgstr "ID записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:29
+msgid "Page ID"
+msgstr "ID страницы"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:30
+msgid "Page name"
+msgstr "Имя страницы"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:31
+msgid "Post parent ID"
+msgstr "ID родительской записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:32
+msgid "Post parent ID NOT"
+msgstr "ID родительской записи НЕ"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:33
+msgid "Post ID NOT"
+msgstr "ID записи НЕ"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:34
+msgid "Author ID"
+msgstr "ID автора"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:35
+msgid "Author name"
+msgstr "Имя автора"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:36
+msgid "Author name NOT"
+msgstr "Имя автора НЕ"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:37
+msgid "Post search"
+msgstr "Поиск записей"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:40
+msgid "Post date exactly"
+msgstr "Точная дата записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:61
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:79
+msgid "Value: (YYYY-mm-dd)"
+msgstr "Значение: (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:83
+msgid "Parameter (YYYY-mm-dd)"
+msgstr "Параметр (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:70
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:88
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:37
+msgid "Select a parameter"
+msgstr "Выберите параметр"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:58
+msgid "Post date before"
+msgstr "Дата записи до"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:76
+msgid "Post date after"
+msgstr "Дата записи после"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:102
+msgid ""
+"Use this section for adding a filter for one or more default post fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"В этом разделе можно добавить фильтр по одному или нескольким стандартным "
+"полям записи. Задайте фиксированное значение или используйте уже "
+"определённый параметр."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:106
+msgid "Select a filter type:"
+msgstr "Выберите тип фильтра:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:18
+msgid "Display Posts Data"
+msgstr "Вывод данных записей"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:21
+msgid ""
+"This action should be used whenever you want to output posts as well as post "
+"custom fields."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно вывести записи и "
+"их произвольные поля."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:34
+msgid "Limit & Offset"
+msgstr "Лимит и смещение"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:35
+msgid ""
+"Use this section for limiting (Limit) the number of items you want to "
+"display and for skipping (Offset) items."
+msgstr ""
+"Используйте этот раздел, чтобы ограничить количество выводимых элементов "
+"(лимит) и пропустить часть элементов (смещение)."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:36
+msgid ""
+"This section is very useful also in case you want to add pagination to your "
+"endpoint."
+msgstr ""
+"Этот раздел также очень полезен, если нужно добавить к конечной точке "
+"постраничный вывод."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:40
+msgid "Offset"
+msgstr "Смещение"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:48
+msgid "Items Per Page"
+msgstr "Элементов на странице"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:237
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:415
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:524
+#: src/js/store/reducers/subFields.js:99
+msgid "Order by"
+msgstr "Сортировать по"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:216
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:301
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:394
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:503
+#: src/js/store/reducers/subFields.js:78
+msgid "Order"
+msgstr "Порядок"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:31
+msgid "Post date GMT"
+msgstr "Дата записи (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:242
+msgid "Post status"
+msgstr "Статус записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:35
+msgid "Comment status"
+msgstr "Статус комментариев"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:36
+msgid "Ping status"
+msgstr "Статус уведомлений"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:38
+msgid "Post name"
+msgstr "Имя записи (ярлык)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:39
+msgid "To ping"
+msgstr "Для уведомлений"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:40
+msgid "Pinged"
+msgstr "Уведомлённые"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:41
+msgid "Post modified"
+msgstr "Запись изменена"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:42
+msgid "Post modified GMT"
+msgstr "Запись изменена (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:43
+msgid "Post content filtered"
+msgstr "Отфильтрованное содержимое записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:45
+msgid "GUID"
+msgstr "GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:46
+msgid "Permalink"
+msgstr "Постоянная ссылка"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:224
+msgid "Post type"
+msgstr "Тип записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:49
+msgid "Post mime type"
+msgstr "MIME-тип записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:50
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:588
+msgid "Comment count"
+msgstr "Количество комментариев"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:51
+msgid "Post format"
+msgstr "Формат записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:53
+msgid "Parent post: Post ID"
+msgstr "Родительская запись: ID записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:54
+msgid "Parent post: Post title"
+msgstr "Родительская запись: Заголовок записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:55
+msgid "Parent post: Post author"
+msgstr "Родительская запись: Автор записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:56
+msgid "Parent post: Post date"
+msgstr "Родительская запись: Дата записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:57
+msgid "Parent post: Post date GMT"
+msgstr "Родительская запись: Дата записи (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:58
+msgid "Parent post: Post content"
+msgstr "Родительская запись: Содержимое записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:59
+msgid "Parent post: Post excerpt"
+msgstr "Родительская запись: Отрывок записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:60
+msgid "Parent post: Post status"
+msgstr "Родительская запись: Статус записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:61
+msgid "Parent post: Comment status"
+msgstr "Родительская запись: Статус комментариев"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:62
+msgid "Parent post: Ping status"
+msgstr "Родительская запись: Статус уведомлений"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:63
+msgid "Parent post: Post password"
+msgstr "Родительская запись: Пароль записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:64
+msgid "Parent post: Post name"
+msgstr "Родительская запись: Имя записи (ярлык)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:65
+msgid "Parent post: To ping"
+msgstr "Родительская запись: Для уведомлений"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:66
+msgid "Parent post: Pinged"
+msgstr "Родительская запись: Уведомлённые"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:67
+msgid "Parent post: Post modified"
+msgstr "Родительская запись: Запись изменена"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:68
+msgid "Parent post: Post modified GMT"
+msgstr "Родительская запись: Запись изменена (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:69
+msgid "Parent post: Post content filtered"
+msgstr "Родительская запись: Отфильтрованное содержимое записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:70
+msgid "Parent post: Post parent"
+msgstr "Родительская запись: Родительская запись"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:71
+msgid "Parent post: GUID"
+msgstr "Родительская запись: GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:72
+msgid "Parent post: Permalink"
+msgstr "Родительская запись: Постоянная ссылка"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:73
+msgid "Parent post: Menu order"
+msgstr "Родительская запись: Порядок в меню"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:74
+msgid "Parent post: Post type"
+msgstr "Родительская запись: Тип записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:75
+msgid "Parent post: Post mime type"
+msgstr "Родительская запись: MIME-тип записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:76
+msgid "Parent post: Comment count"
+msgstr "Родительская запись: Число комментариев"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:77
+msgid "Parent post: Post format"
+msgstr "Родительская запись: Формат записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:81
+msgid "Parent post: Custom field"
+msgstr "Родительская запись: произвольное поле"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:107
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:49
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:48
+msgid "Custom field name display"
+msgstr "Отображаемое имя произвольного поля"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:114
+msgid "Custom field (Toolset Types)"
+msgstr "Произвольное поле (Toolset Types)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:127
+msgid "Format"
+msgstr "Формат"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:154
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:190
+msgid "Fields"
+msgstr "Поля"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:162
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:198
+msgid "Term fields (separated by comma)"
+msgstr "Поля элемента (через запятую)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:170
+msgid "Parent post: Taxonomy"
+msgstr "Родительская запись: таксономия"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:204
+msgid "Featured image"
+msgstr "Изображение записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:205
+msgid "Attached images"
+msgstr "Прикреплённые изображения"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:206
+msgid "Attached audios"
+msgstr "Прикреплённые аудио"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:207
+msgid "Attached videos"
+msgstr "Прикреплённые видео"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:209
+msgid "Parent post: Featured image"
+msgstr "Родительская запись: Изображение записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:210
+msgid "Parent post: Attached images"
+msgstr "Родительская запись: Прикреплённые изображения"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:211
+msgid "Parent post: Attached audios"
+msgstr "Родительская запись: Прикреплённые аудио"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:212
+msgid "Parent post: Attached videos"
+msgstr "Родительская запись: Прикреплённые видео"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:24
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:195
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:280
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:373
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:482
+msgid "Pagination"
+msgstr "Пагинация"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:27
+msgid "Page number"
+msgstr "Номер страницы"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:36
+msgid ""
+"This will add a custom parameter called \"page\" that can be used by you to "
+"connect the field source with this custom parameter."
+msgstr ""
+"Будет добавлен пользовательский параметр «page», с которым можно связать "
+"источник поля."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:44
+msgid "Add custom parameter"
+msgstr "Добавить пользовательский параметр"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:32
+msgid "Group"
+msgstr "Группа"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:40
+msgid "Group name"
+msgstr "Название группы"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:49
+msgid "Relation"
+msgstr "Связь"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:62
+msgid "Query Groups (%d)"
+msgstr "Группы запросов (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:64
+msgid ""
+"Query Groups are used for grouping meta fields, so you can have nested query "
+"levels."
+msgstr ""
+"Группы запросов служат для объединения метаполей и позволяют создавать "
+"вложенные уровни запросов."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:67
+msgid "Add a group"
+msgstr "Добавить группу"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:67
+msgid ""
+"Use this section for adding one or more custom taxonomy filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"В этом разделе можно добавить к конечной точке один или несколько фильтров "
+"по пользовательским таксономиям. Задайте фиксированное значение или выберите "
+"уже определённый параметр."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:69
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your terms."
+msgstr ""
+"Если нужно сгруппировать условия, создайте группу запроса, а затем свяжите с "
+"ней элементы таксономии."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:80
+msgid "Add term filter"
+msgstr "Добавить фильтр по элементу"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+msgid "Post IDs"
+msgstr "ID записей"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Value (separated by comma)"
+msgstr "Значение (через запятую)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:113
+msgid "Hide empty"
+msgstr "Скрывать пустые"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+msgid "Include term IDs"
+msgstr "Включить ID терминов"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+msgid "Exclude term IDs"
+msgstr "Исключить ID терминов"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+msgid "Term names"
+msgstr "Названия терминов"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+msgid "Term slugs"
+msgstr "Ярлыки терминов"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Term taxonomy IDs"
+msgstr "ID таксономии терминов"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:50
+msgid "Hierarchical"
+msgstr "Иерархическая"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:51
+msgid "Search"
+msgstr "Поиск"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:52
+msgid "Name like"
+msgstr "Имя похоже"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:53
+msgid "Description like"
+msgstr "Описание похоже"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:54
+msgid "Child of"
+msgstr "Потомок"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:580
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:626
+msgid "Parent"
+msgstr "Родительский элемент"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:56
+msgid "Childless"
+msgstr "Без потомков"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:57
+msgid "Cache domain"
+msgstr "Домен кэша"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:68
+msgid ""
+"Use this section for adding a filter for one or more default taxonomy "
+"fields. You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"В этом разделе можно добавить фильтр по одному или нескольким стандартным "
+"полям таксономии. Задайте фиксированное значение или используйте уже "
+"определённый параметр."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:17
+msgid "Display Taxonomies"
+msgstr "Вывод таксономий"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:20
+msgid ""
+"This action should be used whenever you want to output term taxonomies as "
+"well as term meta fields."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно вывести элементы "
+"таксономий и их метаполя."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:26
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:274
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:606
+msgid "Term ID"
+msgstr "ID элемента"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:278
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:292
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:564
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:610
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:30
+msgid "Name"
+msgstr "Имя"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:282
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:614
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:622
+msgid "Slug"
+msgstr "Slug"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:29
+msgid "Term group"
+msgstr "Группа термина"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:30
+msgid "Taxonomy ID"
+msgstr "ID таксономии"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:31
+msgid "Description"
+msgstr "Описание"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:618
+msgid "Count"
+msgstr "Количество"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:29
+msgid "User ID in"
+msgstr "ID пользователя в"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:37
+msgid "Roles in"
+msgstr "Роли в"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:38
+msgid "Blog ID"
+msgstr "ID блога"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:39
+msgid "Has Published Posts"
+msgstr "Есть опубликованные записи"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:40
+msgid "User ID not in"
+msgstr "ID пользователя не в"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:50
+msgid ""
+"Use this section for adding a filter for one or more default user fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"В этом разделе можно добавить фильтр по одному или нескольким стандартным "
+"полям пользователя. Задайте фиксированное значение или используйте уже "
+"определённый параметр."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:17
+msgid "Display Users"
+msgstr "Вывод пользователей"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:20
+msgid ""
+"This action should be used whenever you want to output users as well as user "
+"meta fields."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно вывести "
+"пользователей и их метаполя."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:58
+msgid "Should skip the first level on arrays"
+msgstr "Пропускать первый уровень массивов"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:59
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:102
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:114
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:129
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:186
+msgid "Select an option"
+msgstr "Выберите вариант"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:57
+msgid "Columns (%d)"
+msgstr "Столбцы (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:59
+msgid ""
+"Use this section for define how the columns of the custom table will be "
+"updated."
+msgstr ""
+"В этом разделе укажите, как будут обновляться столбцы пользовательской "
+"таблицы."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:14
+msgid "Edit Custom Table"
+msgstr "Редактирование пользовательской таблицы"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"Вы должны точно понимать, что делаете. Эта конечная точка позволяет "
+"обновлять как отдельные записи, так и целые диапазоны в любой таблице базы "
+"данных, даже в стандартных таблицах WordPress. Поэтому обратите особое "
+"внимание на раздел «Фильтры» и всегда делайте резервную копию базы данных."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:17
+msgid ""
+"This action should be used whenever you want to edit data from a custom "
+"database table."
+msgstr ""
+"Это действие следует использовать всякий раз, когда нужно изменить данные из "
+"пользовательской таблицы базы данных."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:47
+msgid "Filters (%d)"
+msgstr "Фильтры (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:49
+msgid "Use this section for refining the entries that will be deleted:"
+msgstr "Используйте этот раздел, чтобы уточнить, какие записи будут удалены:"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:14
+msgid "Edit Post"
+msgstr "Редактировать запись"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:16
+msgid ""
+"Use this action if you want to edit a post through this particular endpoint, "
+"as well as attached taxonomies and custom fields"
+msgstr ""
+"Используйте это действие, чтобы через эту конечную точку редактировать "
+"запись, а также связанные с ней таксономии и произвольные поля"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:54
+msgid "Do you to append it to already associated terms?"
+msgstr "Добавить к уже назначенным элементам?"
+
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:13
+msgid "Edit User"
+msgstr "Редактировать пользователя"
+
+#: src/js/components/customRoute/Endpoints/Action/Field.js:101
+msgid "Loading more options..."
+msgstr "Загрузка других вариантов..."
+
+#: src/js/components/customRoute/Endpoints/Action/FieldGroups.js:87
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:39
+msgid "Remove"
+msgstr "Убрать"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:23
+msgid "Basic Information"
+msgstr "Основная информация"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:24
+msgid ""
+"Configure the basic information of the REST request, such as method and "
+"authentication type."
+msgstr ""
+"Настройте основные параметры REST-запроса, например метод и тип "
+"аутентификации."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:17
+msgid "Request Header"
+msgstr "Заголовок запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:23
+msgid "Header name"
+msgstr "Имя заголовка"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:39
+msgid "Request Headers"
+msgstr "Заголовки запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:40
+msgid ""
+"Here you can define headers for your request. If you need to pass "
+"authentication headers then here is the place."
+msgstr ""
+"Здесь можно задать заголовки запроса. Если нужно передать заголовки "
+"аутентификации, сделайте это здесь."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:45
+msgid "Add a request header"
+msgstr "Добавить заголовок запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:23
+msgid "Request Response"
+msgstr "Ответ запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:26
+msgid "Normal Field"
+msgstr "Обычное поле"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:32
+msgid "Field Name"
+msgstr "Имя поля"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:39
+msgid "Field Value"
+msgstr "Значение поля"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:16
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:22
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:36
+msgid "Request Body"
+msgstr "Тело запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:37
+msgid "Here you can compose the body of the request."
+msgstr "Здесь можно составить тело запроса."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:42
+msgid "Add request body"
+msgstr "Добавить тело запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:17
+msgid "Request Parameter"
+msgstr "Параметр запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:23
+msgid "Parameter Name"
+msgstr "Имя параметра"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:38
+msgid "Request Parameters"
+msgstr "Параметры запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:39
+msgid ""
+"Here you should define custom query parameters you want to send along with "
+"the request. For this, you should add as many Request Parameters as you wish "
+"in order to compose request URL."
+msgstr ""
+"Здесь задаются пользовательские параметры, отправляемые вместе с запросом. "
+"Добавьте столько параметров запроса, сколько нужно, чтобы составить URL "
+"запроса."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:44
+msgid "Add a request parameter"
+msgstr "Добавить параметр запроса"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:18
+msgid "Perform Custom External Requests"
+msgstr "Выполнение пользовательских внешних запросов"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:21
+msgid ""
+"Use this action if you want to perform a REST call through your own "
+"endpoint. This can be very handy when you need to notify a third party "
+"service when certain action is done."
+msgstr ""
+"Используйте это действие, чтобы выполнять REST-вызов через собственную "
+"конечную точку. Это очень удобно, когда нужно уведомить сторонний сервис о "
+"выполнении определённого действия."
+
+#: src/js/components/customRoute/Endpoints/CustomTableNotice.js:8
+msgid "Please choose a table first!"
+msgstr "Сначала выберите таблицу!"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:27
+msgid "Fixed value"
+msgstr "Фиксированное значение"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:12
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:30
+msgid "Custom Parameter"
+msgstr "Пользовательский параметр"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:17
+msgid "Dynamic"
+msgstr "Динамическое"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:21
+msgid "Request body"
+msgstr "Тело запроса"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:37
+msgid "Raw"
+msgstr "Без обработки"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:41
+msgid "JSON"
+msgstr "JSON"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:45
+msgid "Serialized"
+msgstr "Сериализованное"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:51
+msgid "Current user: id"
+msgstr "Текущий пользователь: ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:55
+msgid "Current user: login"
+msgstr "Текущий пользователь: логин"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:59
+msgid "Current user: email"
+msgstr "Текущий пользователь: email"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:63
+msgid "Current user: first name"
+msgstr "Текущий пользователь: имя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:67
+msgid "Current user: last name"
+msgstr "Текущий пользователь: фамилия"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:71
+msgid "Current user: display name"
+msgstr "Текущий пользователь: отображаемое имя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:75
+msgid "Date (YYYY-mm-dd)"
+msgstr "Дата (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:79
+msgid "Date (YYYY-mm-dd hh:mm:ss)"
+msgstr "Дата (YYYY-mm-dd hh:mm:ss)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:83
+msgid "Date: current timestamp"
+msgstr "Дата: текущая метка времени"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:87
+msgid "Day: current day (d)"
+msgstr "День: текущий день (d)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:91
+msgid "Day: current day text (D)"
+msgstr "День: текущий день текстом (D)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:95
+msgid "Day (j)"
+msgstr "День (j)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:99
+msgid "Day (l)"
+msgstr "День (l)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:103
+msgid "Day (N)"
+msgstr "День (N)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:107
+msgid "Day (S)"
+msgstr "День (S)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:111
+msgid "Day (w)"
+msgstr "День (w)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:115
+msgid "Day (z)"
+msgstr "День (z)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:120
+msgid "Week (W)"
+msgstr "Неделя (W)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:125
+msgid "Month (F)"
+msgstr "Месяц (F)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:129
+msgid "Month (m)"
+msgstr "Месяц (m)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:133
+msgid "Month (M)"
+msgstr "Месяц (M)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:137
+msgid "Month (n)"
+msgstr "Месяц (n)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:141
+msgid "Month (t)"
+msgstr "Месяц (t)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:146
+msgid "Year (L)"
+msgstr "Год (L)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:150
+msgid "Year (o)"
+msgstr "Год (o)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:154
+msgid "Year (Y)"
+msgstr "Год (Y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:158
+msgid "Year (y)"
+msgstr "Год (y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:163
+msgid "Time (a)"
+msgstr "Время (a)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:167
+msgid "Time (A)"
+msgstr "Время (A)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:171
+msgid "Time (B)"
+msgstr "Время (B)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:175
+msgid "Time (g)"
+msgstr "Время (g)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:179
+msgid "Time (G)"
+msgstr "Время (G)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:183
+msgid "Time (h)"
+msgstr "Время (h)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:187
+msgid "Time (H)"
+msgstr "Время (H)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:191
+msgid "Time (i)"
+msgstr "Время (i)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:195
+msgid "Time (s)"
+msgstr "Время (s)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:199
+msgid "Time (u)"
+msgstr "Время (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:204
+msgid "Timezone (e)"
+msgstr "Часовой пояс (e)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:208
+msgid "Timezone (I)"
+msgstr "Часовой пояс (I)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:212
+msgid "Timezone (O)"
+msgstr "Часовой пояс (O)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:216
+msgid "Timezone (P)"
+msgstr "Часовой пояс (P)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:220
+msgid "Timezone (T)"
+msgstr "Часовой пояс (T)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:224
+msgid "Timezone (u)"
+msgstr "Часовой пояс (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:230
+msgid "Yes"
+msgstr "Да"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:234
+msgid "No"
+msgstr "Нет"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:241
+msgid "Publish"
+msgstr "Опубликовано"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:245
+msgid "Draft"
+msgstr "Черновик"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:249
+msgid "Future"
+msgstr "Запланировано"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:253
+msgid "Pending"
+msgstr "На утверждении"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:257
+msgid "Private"
+msgstr "Личное"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:261
+msgid "Trash"
+msgstr "Корзина"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:265
+msgid "Auto-Draft"
+msgstr "Автоматический черновик"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:288
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:552
+msgid "ID"
+msgstr "ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:296
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:8
+msgid "User login"
+msgstr "Логин пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:300
+msgid "User password"
+msgstr "Пароль пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:304
+msgid "User nicename"
+msgstr "Nicename пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:308
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:20
+msgid "User email"
+msgstr "Email пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:314
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:380
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:422
+msgid "Equal to (=)"
+msgstr "Равно (=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:318
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:384
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:426
+msgid "Different (!=)"
+msgstr "Не равно (!=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:388
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:430
+msgid "Less than (<)"
+msgstr "Меньше (<)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:326
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:392
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:434
+msgid "Greater than (>)"
+msgstr "Больше (>)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:396
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:438
+msgid "Greater or equal than (>=)"
+msgstr "Больше или равно (>=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:334
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:400
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:442
+msgid "Less or equal (<=)"
+msgstr "Меньше или равно (<=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:338
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:446
+msgid "Like"
+msgstr "Похоже (LIKE)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:342
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:450
+msgid "Not like"
+msgstr "Не похоже (NOT LIKE)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:346
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:524
+msgid "IN"
+msgstr "IN"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:350
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:458
+msgid "Not in"
+msgstr "Не входит в"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:354
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:462
+msgid "Between"
+msgstr "Между"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:358
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:466
+msgid "Not between"
+msgstr "Не между"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:362
+msgid "Not exists"
+msgstr "Не существует"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:366
+msgid "REGEXP"
+msgstr "REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:370
+msgid "NOT REGEXP"
+msgstr "NOT REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:374
+msgid "RLIKE"
+msgstr "RLIKE"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:404
+msgid "Like (comma separated)"
+msgstr "Похоже (через запятую)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:408
+msgid "Not like (comma separated)"
+msgstr "Не похоже (через запятую)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:412
+msgid "IN (comma separated)"
+msgstr "IN (через запятую)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:416
+msgid "Not in (comma separated)"
+msgstr "Не входит в (через запятую)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:454
+msgid "In"
+msgstr "Входит в"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:472
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:508
+msgid "Numeric"
+msgstr "Числовой"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:476
+msgid "Binary"
+msgstr "Двоичный"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:480
+msgid "Character"
+msgstr "Символьный"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:484
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:572
+msgid "Date"
+msgstr "Дата"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:488
+msgid "Date and time"
+msgstr "Дата и время"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:492
+msgid "Decimal"
+msgstr "Десятичный"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:496
+msgid "Signed"
+msgstr "Со знаком"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:500
+msgid "Time"
+msgstr "Время"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:504
+msgid "Unsigned"
+msgstr "Без знака"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:532
+msgid "EXISTS"
+msgstr "EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:536
+msgid "NOT EXISTS"
+msgstr "NOT EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:542
+msgid "ASC"
+msgstr "ASC"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:546
+msgid "DESC"
+msgstr "DESC"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:556
+msgid "Author"
+msgstr "Автор"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:560
+msgid "Title"
+msgstr "Заголовок"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:576
+msgid "Modified"
+msgstr "Изменено"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:584
+msgid "Rand"
+msgstr "Случайно"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:592
+msgid "Relevance"
+msgstr "Релевантность"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:596
+msgid "Menu Order"
+msgstr "Порядок в меню"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:600
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:642
+msgid "Custom Field"
+msgstr "Произвольное поле"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:630
+msgid "Term taxonomy ID"
+msgstr "ID связи элемента с таксономией"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:21
+msgid "Source"
+msgstr "Источник"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:13
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:25
+msgid "Select a source"
+msgstr "Выберите источник"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:43
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:28
+msgid "Parameter"
+msgstr "Параметр"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:72
+msgid "Endpoint Visibility"
+msgstr "Видимость конечной точки"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:74
+msgid "Switch on/off this particular endpoint"
+msgstr "Включить/выключить эту конечную точку"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:159
+msgid "Remove Endpoint"
+msgstr "Удалить конечную точку"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:10
+msgid "The ID of the post you want to edit:"
+msgstr "ID записи, которую нужно отредактировать:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:32
+msgid "The ID of the user you want to edit:"
+msgstr "ID пользователя, которого нужно отредактировать:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:4
+msgid "User ID"
+msgstr "ID пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:51
+#: src/js/store-basic/reducers/index.js:29 src/js/store/reducers/index.js:30
+msgid "Method"
+msgstr "Метод"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:62
+#: src/js/components/customRoute/Endpoints/Method/Method.js:14
+#: src/js/components/customRoute/Endpoints/Method/Method.js:39
+msgid "Select a method"
+msgstr "Выберите метод"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:68
+msgid "URL"
+msgstr "URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:82
+msgid "Basic authentication"
+msgstr "Базовая аутентификация"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:88
+msgid "User"
+msgstr "Пользователь"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:96
+msgid "Password"
+msgstr "Пароль"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:115
+msgid "Type the desired SQL query below"
+msgstr "Введите нужный SQL-запрос ниже"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:217
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:302
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:395
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:504
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:525
+#: src/js/store/reducers/subFields.js:79 src/js/store/reducers/subFields.js:100
+msgid "Select an order"
+msgstr "Выберите порядок"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:238
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:323
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:416
+msgid "Select a value"
+msgstr "Выберите значение"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:447
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:552
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:578
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:606
+msgid "Table"
+msgstr "Таблица"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:448
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:553
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:579
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:607
+msgid "Select a table"
+msgstr "Выберите таблицу"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:45
+msgid "Conditional Display"
+msgstr "Условное отображение"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:55
+msgid ""
+"You will need to add at least one custom parameter in order to use the "
+"conditional feature"
+msgstr ""
+"Чтобы использовать условия, нужно добавить хотя бы один пользовательский "
+"параметр"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:66
+msgid "Conditional Parameter"
+msgstr "Параметр условия"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:85
+msgid "Conditional value"
+msgstr "Значение условия"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:101
+msgid "Strip HTML tags"
+msgstr "Удалить HTML-теги"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:128
+msgid "Trim the text"
+msgstr "Обрезать пробелы по краям текста"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:138
+msgid "Dynamic Value"
+msgstr "Динамическое значение"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:143
+msgid "Select a dynamic field"
+msgstr "Выберите динамическое поле"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:234
+msgid "Select a post type"
+msgstr "Выберите тип записи"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:252
+msgid "Select a status"
+msgstr "Выберите статус"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:257
+msgid "Roles"
+msgstr "Роли"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:270
+msgid "Select a role"
+msgstr "Выберите роль"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:12
+msgid "User nice name"
+msgstr "Nicename пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:24
+msgid "User URL"
+msgstr "URL пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:28
+msgid "User registered"
+msgstr "Дата регистрации пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:32
+msgid "User status"
+msgstr "Статус пользователя"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:36
+msgid "User display name"
+msgstr "Отображаемое имя пользователя"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:18
+msgid "Readable (GET)"
+msgstr "Чтение (GET)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:22
+msgid "Creatable (POST)"
+msgstr "Создание (POST)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:26
+msgid "Editable (PUT, PATCH)"
+msgstr "Изменение (PUT, PATCH)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:30
+msgid "Deletable (DELETE)"
+msgstr "Удаление (DELETE)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:41
+msgid ""
+"Choose one of the available methods below. Do not forget to follow the good "
+"REST practices for HTTP methods."
+msgstr ""
+"Выберите один из доступных методов ниже. Не забывайте следовать принципам "
+"REST при выборе методов HTTP."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:14
+msgid "Any type"
+msgstr "Любой тип"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:17
+msgid "Number"
+msgstr "Число"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:20
+msgid "String"
+msgstr "Строка"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:23
+msgid "Boolean"
+msgstr "Логический"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:34
+msgid "Required?"
+msgstr "Обязательный?"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:35
+msgid "Default"
+msgstr "По умолчанию"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:17
+msgid "Custom Parameters (%d)"
+msgstr "Пользовательские параметры (%d)"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:19
+msgid ""
+"Define custom parameters for your endpoint. Those custom parameters are a "
+"way to catch end user input and use it on your endpoint settings."
+msgstr ""
+"Задайте пользовательские параметры для конечной точки. С их помощью можно "
+"получать ввод конечного пользователя и использовать его в настройках "
+"конечной точки."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:26
+msgid "Add new parameter"
+msgstr "Добавить новый параметр"
+
+#: src/js/components/customRoute/Endpoints/Parameters/ParametersNotice.js:17
+msgid ""
+"You currently have some custom parameters that can be used in this section. "
+"Whenever you see the word \"Source\" you can select the option \"Custom "
+"Parameter\" and then choose one of your custom parameters:"
+msgstr ""
+"У вас есть пользовательские параметры, которые можно использовать в этом "
+"разделе. Везде, где вы видите слово «Источник», можно выбрать вариант "
+"«Пользовательский параметр», а затем один из своих параметров:"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:15
+msgid "Everyone is allowed"
+msgstr "Доступно всем"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:33
+msgid "Define the privacy"
+msgstr "Настройте приватность"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:35
+msgid "Is this endpoint protected? If so, choose who can access it."
+msgstr ""
+"Защищена ли эта конечная точка? Если да, выберите, кто может получить к ней "
+"доступ."
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:36
+msgid ""
+"Bear in mind that you will need some third-party plugin for managing the "
+"authentication process."
+msgstr ""
+"Учтите, что для управления аутентификацией понадобится сторонний плагин."
+
+#. translators: %s: field label
+#: src/js/components/customRoute/Notices.js:8
+msgid "%s is required"
+msgstr "Поле «%s» обязательно"
+
+#: src/js/components/customRoute/Notices.js:9
+msgid "Saved Successfully"
+msgstr "Успешно сохранено"
+
+#: src/js/components/customRoute/Notices.js:10
+msgid "Route already exists!"
+msgstr "Такой маршрут уже существует!"
+
+#. translators: %s: namespace/route name
+#: src/js/components/customRoute/routeHeader.js:9
+msgid "Editing route: %s"
+msgstr "Редактирование маршрута: %s"
+
+#: src/js/components/customRoute/routeHeader.js:10
+msgid "Adding new route"
+msgstr "Добавление нового маршрута"
+
+#: src/js/components/customRoute/Tooltips/OutputAddButtonTooltip.js:7
+msgid ""
+"Adds a new field in the output of your custom endpoint. That can be a custom "
+"field, post field, custom table field and so on."
+msgstr ""
+"Добавляет новое поле в вывод пользовательской конечной точки. Это может быть "
+"произвольное поле, поле записи, поле пользовательской таблицы и т. д."
+
+#: src/js/store-basic/reducers/index.js:22 src/js/store/reducers/index.js:23
+msgid "Namespace"
+msgstr "Пространство имён"
+
+#: src/js/store-basic/reducers/index.js:25 src/js/store/reducers/index.js:26
+msgid "Route name"
+msgstr "Название маршрута"
+
+#~ msgid "post_title"
+#~ msgstr "post_title"
+
+#~ msgid "rest-routes"
+#~ msgstr "rest-routes"
+
+#~ msgid "post_content"
+#~ msgstr "post_content"
+
+#~ msgid "post_excerpt"
+#~ msgstr "post_excerpt"
+
+#~ msgid "post_date"
+#~ msgstr "post_date"
+
+#~ msgid "post_password"
+#~ msgstr "post_password"
+
+#~ msgid "post_parent"
+#~ msgstr "post_parent"
+
+#~ msgid "menu_order"
+#~ msgstr "menu_order"
+
+#~ msgid "name"
+#~ msgstr "name"
+
+#~ msgid "slug"
+#~ msgstr "slug"
+
+#~ msgid "description"
+#~ msgstr "description"
+
+#~ msgid "user_pass"
+#~ msgstr "user_pass"
+
+#~ msgid "title"
+#~ msgstr "title"
+
+#~ msgid "post__in"
+#~ msgstr "post__in"
+
+#~ msgid "page_id"
+#~ msgstr "page_id"
+
+#~ msgid "pagename"
+#~ msgstr "pagename"
+
+#~ msgid "post_parent__in"
+#~ msgstr "post_parent__in"
+
+#~ msgid "post_parent__not_in"
+#~ msgstr "post_parent__not_in"
+
+#~ msgid "post__not_in"
+#~ msgstr "post__not_in"
+
+#~ msgid "author__in"
+#~ msgstr "author__in"
+
+#~ msgid "author_name"
+#~ msgstr "author_name"
+
+#~ msgid "author__not_in"
+#~ msgstr "author__not_in"
+
+#~ msgid "s"
+#~ msgstr "s"
+
+#~ msgid "post_author"
+#~ msgstr "post_author"
+
+#~ msgid "post_date_gmt"
+#~ msgstr "post_date_gmt"
+
+#~ msgid "post_status"
+#~ msgstr "post_status"
+
+#~ msgid "comment_status"
+#~ msgstr "comment_status"
+
+#~ msgid "ping_status"
+#~ msgstr "ping_status"
+
+#~ msgid "post_name"
+#~ msgstr "post_name"
+
+#~ msgid "to_ping"
+#~ msgstr "to_ping"
+
+#~ msgid "pinged"
+#~ msgstr "pinged"
+
+#~ msgid "post_modified"
+#~ msgstr "post_modified"
+
+#~ msgid "post_modified_gmt"
+#~ msgstr "post_modified_gmt"
+
+#~ msgid "post_content_filtered"
+#~ msgstr "post_content_filtered"
+
+#~ msgid "guid"
+#~ msgstr "guid"
+
+#~ msgid "permalink"
+#~ msgstr "permalink"
+
+#~ msgid "post_type"
+#~ msgstr "post_type"
+
+#~ msgid "post_mime_type"
+#~ msgstr "post_mime_type"
+
+#~ msgid "comment_count"
+#~ msgstr "comment_count"
+
+#~ msgid "post_format"
+#~ msgstr "post_format"
+
+#~ msgid "parent_ID"
+#~ msgstr "parent_ID"
+
+#~ msgid "parent_post_title"
+#~ msgstr "parent_post_title"
+
+#~ msgid "parent_post_author"
+#~ msgstr "parent_post_author"
+
+#~ msgid "parent_post_date"
+#~ msgstr "parent_post_date"
+
+#~ msgid "parent_post_date_gmt"
+#~ msgstr "parent_post_date_gmt"
+
+#~ msgid "parent_post_content"
+#~ msgstr "parent_post_content"
+
+#~ msgid "parent_post_excerpt"
+#~ msgstr "parent_post_excerpt"
+
+#~ msgid "parent_post_status"
+#~ msgstr "parent_post_status"
+
+#~ msgid "parent_comment_status"
+#~ msgstr "parent_comment_status"
+
+#~ msgid "parent_ping_status"
+#~ msgstr "parent_ping_status"
+
+#~ msgid "parent_post_password"
+#~ msgstr "parent_post_password"
+
+#~ msgid "parent_post_name"
+#~ msgstr "parent_post_name"
+
+#~ msgid "parent_to_ping"
+#~ msgstr "parent_to_ping"
+
+#~ msgid "parent_pinged"
+#~ msgstr "parent_pinged"
+
+#~ msgid "parent_post_modified"
+#~ msgstr "parent_post_modified"
+
+#~ msgid "parent_post_modified_gmt"
+#~ msgstr "parent_post_modified_gmt"
+
+#~ msgid "parent_post_content_filtered"
+#~ msgstr "parent_post_content_filtered"
+
+#~ msgid "parent_post_parent"
+#~ msgstr "parent_post_parent"
+
+#~ msgid "parent_guid"
+#~ msgstr "parent_guid"
+
+#~ msgid "parent_permalink"
+#~ msgstr "parent_permalink"
+
+#~ msgid "parent_menu_order"
+#~ msgstr "parent_menu_order"
+
+#~ msgid "parent_post_type"
+#~ msgstr "parent_post_type"
+
+#~ msgid "parent_post_mime_type"
+#~ msgstr "parent_post_mime_type"
+
+#~ msgid "parent_comment_count"
+#~ msgstr "parent_comment_count"
+
+#~ msgid "parent_post_format"
+#~ msgstr "parent_post_format"
+
+#~ msgid "parent_custom-field"
+#~ msgstr "parent_custom-field"
+
+#~ msgid "custom-field"
+#~ msgstr "custom-field"
+
+#~ msgid "custom-field-toolset"
+#~ msgstr "custom-field-toolset"
+
+#~ msgid "featured_image"
+#~ msgstr "featured_image"
+
+#~ msgid "attached_images"
+#~ msgstr "attached_images"
+
+#~ msgid "attached_audios"
+#~ msgstr "attached_audios"
+
+#~ msgid "attached_videos"
+#~ msgstr "attached_videos"
+
+#~ msgid "parent_featured_image"
+#~ msgstr "parent_featured_image"
+
+#~ msgid "parent_attached_images"
+#~ msgstr "parent_attached_images"
+
+#~ msgid "parent_attached_audios"
+#~ msgstr "parent_attached_audios"
+
+#~ msgid "parent_attached_videos"
+#~ msgstr "parent_attached_videos"
+
+#~ msgid "object_ids"
+#~ msgstr "object_ids"
+
+#~ msgid "hide_empty"
+#~ msgstr "hide_empty"
+
+#~ msgid "include"
+#~ msgstr "include"
+
+#~ msgid "exclude"
+#~ msgstr "exclude"
+
+#~ msgid "term_taxonomy_id"
+#~ msgstr "term_taxonomy_id"
+
+#~ msgid "search"
+#~ msgstr "search"
+
+#~ msgid "name__like"
+#~ msgstr "name__like"
+
+#~ msgid "description__like"
+#~ msgstr "description__like"
+
+#~ msgid "child_of"
+#~ msgstr "child_of"
+
+#~ msgid "parent"
+#~ msgstr "parent"
+
+#~ msgid "childless"
+#~ msgstr "childless"
+
+#~ msgid "cache_domain"
+#~ msgstr "cache_domain"
+
+#~ msgid "term_id"
+#~ msgstr "term_id"
+
+#~ msgid "term_group"
+#~ msgstr "term_group"
+
+#~ msgid "count"
+#~ msgstr "count"
+
+#~ msgid "checkboxes"
+#~ msgstr "checkboxes"
+
+#~ msgid "blog_id"
+#~ msgstr "blog_id"
+
+#~ msgid "has_published_posts"
+#~ msgstr "has_published_posts"
+
+#~ msgid "request_response"
+#~ msgstr "request_response"
+
+#~ msgid "request-body"
+#~ msgstr "request-body"

@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "pl_PL",
+        "plural-forms": "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+      },
+      "Create Taxonomies": [
+        "Tworzenie taksonomii"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "Użyj tej akcji, jeśli chcesz za pomocą tego endpointu tworzyć nowe taksonomie, a także pola terminów."
+      ],
+      "Edit Post": [
+        "Edytuj wpis"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "Użyj tej akcji, jeśli chcesz za pomocą tego endpointu edytować wpis, a także przypisane taksonomie i własne pola"
+      ],
+      "Default Fields (%d)": [
+        "Pola domyślne (%d)"
+      ],
+      "Select a field": [
+        "Wybierz pole"
+      ],
+      "Post title": [
+        "Tytuł wpisu"
+      ],
+      "Post content": [
+        "Treść wpisu"
+      ],
+      "Post excerpt": [
+        "Zajawka wpisu"
+      ],
+      "Post date": [
+        "Data wpisu"
+      ],
+      "Post password": [
+        "Hasło wpisu"
+      ],
+      "Post parent": [
+        "Wpis nadrzędny"
+      ],
+      "Menu order": [
+        "Kolejność w menu"
+      ],
+      "Post author": [
+        "Autor wpisu"
+      ],
+      "Field type": [
+        "Typ pola"
+      ],
+      "Select a field type": [
+        "Wybierz typ pola"
+      ],
+      "Add": [
+        "Dodaj"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Type": [
+        "Typ"
+      ],
+      "Comment count": [
+        "Liczba komentarzy"
+      ],
+      "Parent": [
+        "Element nadrzędny"
+      ],
+      "Term ID": [
+        "ID terminu"
+      ],
+      "Name": [
+        "Nazwa"
+      ],
+      "Slug": [
+        "Slug"
+      ],
+      "Count": [
+        "Liczba"
+      ],
+      "Fixed value": [
+        "Stała wartość"
+      ],
+      "Custom Parameter": [
+        "Własny parametr"
+      ],
+      "Dynamic": [
+        "Dynamiczna"
+      ],
+      "Request body": [
+        "Treść żądania"
+      ],
+      "Raw": [
+        "Surowe"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "Zserializowane"
+      ],
+      "Current user: id": [
+        "Bieżący użytkownik: ID"
+      ],
+      "Current user: login": [
+        "Bieżący użytkownik: login"
+      ],
+      "Current user: email": [
+        "Bieżący użytkownik: e-mail"
+      ],
+      "Current user: first name": [
+        "Bieżący użytkownik: imię"
+      ],
+      "Current user: last name": [
+        "Bieżący użytkownik: nazwisko"
+      ],
+      "Current user: display name": [
+        "Bieżący użytkownik: wyświetlana nazwa"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "Data (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "Data (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "Data: bieżący znacznik czasu"
+      ],
+      "Day: current day (d)": [
+        "Dzień: bieżący dzień (d)"
+      ],
+      "Day: current day text (D)": [
+        "Dzień: bieżący dzień słownie (D)"
+      ],
+      "Day (j)": [
+        "Dzień (j)"
+      ],
+      "Day (l)": [
+        "Dzień (l)"
+      ],
+      "Day (N)": [
+        "Dzień (N)"
+      ],
+      "Day (S)": [
+        "Dzień (S)"
+      ],
+      "Day (w)": [
+        "Dzień (w)"
+      ],
+      "Day (z)": [
+        "Dzień (z)"
+      ],
+      "Week (W)": [
+        "Tydzień (W)"
+      ],
+      "Month (F)": [
+        "Miesiąc (F)"
+      ],
+      "Month (m)": [
+        "Miesiąc (m)"
+      ],
+      "Month (M)": [
+        "Miesiąc (M)"
+      ],
+      "Month (n)": [
+        "Miesiąc (n)"
+      ],
+      "Month (t)": [
+        "Miesiąc (t)"
+      ],
+      "Year (L)": [
+        "Rok (L)"
+      ],
+      "Year (o)": [
+        "Rok (o)"
+      ],
+      "Year (Y)": [
+        "Rok (Y)"
+      ],
+      "Year (y)": [
+        "Rok (y)"
+      ],
+      "Time (a)": [
+        "Czas (a)"
+      ],
+      "Time (A)": [
+        "Czas (A)"
+      ],
+      "Time (B)": [
+        "Czas (B)"
+      ],
+      "Time (g)": [
+        "Czas (g)"
+      ],
+      "Time (G)": [
+        "Czas (G)"
+      ],
+      "Time (h)": [
+        "Czas (h)"
+      ],
+      "Time (H)": [
+        "Czas (H)"
+      ],
+      "Time (i)": [
+        "Czas (i)"
+      ],
+      "Time (s)": [
+        "Czas (s)"
+      ],
+      "Time (u)": [
+        "Czas (u)"
+      ],
+      "Timezone (e)": [
+        "Strefa czasowa (e)"
+      ],
+      "Timezone (I)": [
+        "Strefa czasowa (I)"
+      ],
+      "Timezone (O)": [
+        "Strefa czasowa (O)"
+      ],
+      "Timezone (P)": [
+        "Strefa czasowa (P)"
+      ],
+      "Timezone (T)": [
+        "Strefa czasowa (T)"
+      ],
+      "Timezone (u)": [
+        "Strefa czasowa (u)"
+      ],
+      "Yes": [
+        "Tak"
+      ],
+      "No": [
+        "Nie"
+      ],
+      "Publish": [
+        "Opublikowany"
+      ],
+      "Draft": [
+        "Szkic"
+      ],
+      "Future": [
+        "Zaplanowany"
+      ],
+      "Pending": [
+        "Oczekujący"
+      ],
+      "Private": [
+        "Prywatny"
+      ],
+      "Trash": [
+        "Kosz"
+      ],
+      "Auto-Draft": [
+        "Automatyczny szkic"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User login": [
+        "Login użytkownika"
+      ],
+      "User password": [
+        "Hasło użytkownika"
+      ],
+      "User nicename": [
+        "Przyjazna nazwa użytkownika (nicename)"
+      ],
+      "User email": [
+        "E-mail użytkownika"
+      ],
+      "Equal to (=)": [
+        "Równe (=)"
+      ],
+      "Different (!=)": [
+        "Różne (!=)"
+      ],
+      "Less than (<)": [
+        "Mniejsze niż (<)"
+      ],
+      "Greater than (>)": [
+        "Większe niż (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "Większe lub równe (>=)"
+      ],
+      "Less or equal (<=)": [
+        "Mniejsze lub równe (<=)"
+      ],
+      "Like": [
+        "Podobne (LIKE)"
+      ],
+      "Not like": [
+        "Niepodobne (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "Nie należy do"
+      ],
+      "Between": [
+        "Pomiędzy"
+      ],
+      "Not between": [
+        "Nie pomiędzy"
+      ],
+      "Not exists": [
+        "Nie istnieje"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "Podobne (rozdzielone przecinkami)"
+      ],
+      "Not like (comma separated)": [
+        "Niepodobne (rozdzielone przecinkami)"
+      ],
+      "IN (comma separated)": [
+        "IN (rozdzielone przecinkami)"
+      ],
+      "Not in (comma separated)": [
+        "Nie należy do (rozdzielone przecinkami)"
+      ],
+      "In": [
+        "Należy do"
+      ],
+      "Numeric": [
+        "Liczbowy"
+      ],
+      "Binary": [
+        "Binarny"
+      ],
+      "Character": [
+        "Znakowy"
+      ],
+      "Date": [
+        "Data"
+      ],
+      "Date and time": [
+        "Data i czas"
+      ],
+      "Decimal": [
+        "Dziesiętny"
+      ],
+      "Signed": [
+        "Ze znakiem"
+      ],
+      "Time": [
+        "Czas"
+      ],
+      "Unsigned": [
+        "Bez znaku"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "ASC"
+      ],
+      "DESC": [
+        "DESC"
+      ],
+      "Author": [
+        "Autor"
+      ],
+      "Title": [
+        "Tytuł"
+      ],
+      "Modified": [
+        "Zmodyfikowano"
+      ],
+      "Rand": [
+        "Losowo"
+      ],
+      "Relevance": [
+        "Trafność"
+      ],
+      "Menu Order": [
+        "Kolejność w menu"
+      ],
+      "Custom Field": [
+        "Własne pole"
+      ],
+      "Term taxonomy ID": [
+        "ID terminu taksonomii"
+      ],
+      "cap": [
+        "uprawnienie"
+      ],
+      "params:": [
+        "parametry:"
+      ],
+      "Display Custom Table": [
+        "Wyświetlanie własnej tabeli"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "Tej akcji należy używać zawsze, gdy chcesz zwracać dane z własnych tabel bazy danych."
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "W wersji podstawowej limit pól w wyniku wynosi %d. Kup wersję Pro, aby zwracać nieograniczoną liczbę pól."
+      ],
+      "Edit User": [
+        "Edytuj użytkownika"
+      ],
+      "Display Taxonomies": [
+        "Wyświetlanie taksonomii"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "Tej akcji należy używać zawsze, gdy chcesz zwracać terminy taksonomii wraz z ich polami meta."
+      ],
+      "Table Selection": [
+        "Wybór tabeli"
+      ],
+      "Select a database table:": [
+        "Wybierz tabelę bazy danych:"
+      ],
+      "Limit & Offset": [
+        "Limit i offset"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "W tej sekcji ograniczysz liczbę wyświetlanych elementów (Limit) i pominiesz wybrane elementy (Offset)."
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "Ta sekcja przydaje się również, gdy chcesz dodać do endpointu stronicowanie."
+      ],
+      "Offset": [
+        "Offset"
+      ],
+      "Items Per Page": [
+        "Liczba elementów na stronę"
+      ],
+      "Basic Information": [
+        "Podstawowe informacje"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "Skonfiguruj podstawowe informacje o żądaniu REST, takie jak metoda i typ uwierzytelniania."
+      ],
+      "Pagination": [
+        "Stronicowanie"
+      ],
+      "Page number": [
+        "Numer strony"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "Spowoduje to dodanie własnego parametru o nazwie „page”, z którym możesz połączyć źródło pola."
+      ],
+      "Add custom parameter": [
+        "Dodaj własny parametr"
+      ],
+      "This is a dangerous endpoint type!": [
+        "To niebezpieczny typ endpointu!"
+      ],
+      "Delete Custom Table": [
+        "Usuwanie z własnej tabeli"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Musisz mieć pewność, że wiesz, co robisz. Ten endpoint pozwala usuwać zarówno pojedyncze wpisy, jak i całe ich zakresy z dowolnej tabeli bazy danych, nawet z domyślnych tabel WordPressa. Zwróć więc szczególną uwagę na sekcję Filtry i zawsze twórz kopię zapasową bazy danych."
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "Tej akcji należy używać zawsze, gdy chcesz usunąć wpisy z własnej tabeli bazy danych."
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "Masz obecnie własne parametry, których można użyć w tej sekcji. Wszędzie, gdzie widzisz słowo „Źródło”, możesz wybrać opcję „Własny parametr”, a następnie jeden ze swoich parametrów:"
+      ],
+      "Editing route: %s": [
+        "Edycja trasy: %s"
+      ],
+      "Adding new route": [
+        "Dodawanie nowej trasy"
+      ],
+      "Order by": [
+        "Sortuj według"
+      ],
+      "Order": [
+        "Kolejność"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "Użyj tej akcji, jeśli chcesz za pomocą tego endpointu tworzyć nowe wpisy, a także taksonomie i własne pola"
+      ],
+      "Create Users": [
+        "Tworzenie użytkowników"
+      ],
+      "%s is required": [
+        "Pole %s jest wymagane"
+      ],
+      "Saved Successfully": [
+        "Zapisano pomyślnie"
+      ],
+      "Route already exists!": [
+        "Trasa już istnieje!"
+      ],
+      "Custom field": [
+        "Własne pole"
+      ],
+      "Custom field name": [
+        "Nazwa własnego pola"
+      ],
+      "Custom Fields (%d)": [
+        "Własne pola (%d)"
+      ],
+      "Add custom field": [
+        "Dodaj własne pole"
+      ],
+      "Request Body": [
+        "Treść żądania"
+      ],
+      "Here you can compose the body of the request.": [
+        "Tutaj możesz zbudować treść żądania."
+      ],
+      "Add request body": [
+        "Dodaj treść żądania"
+      ],
+      "Add a filter": [
+        "Dodaj filtr"
+      ],
+      "Post ID": [
+        "ID wpisu"
+      ],
+      "Page ID": [
+        "ID strony"
+      ],
+      "Page name": [
+        "Nazwa strony"
+      ],
+      "Post parent ID": [
+        "ID wpisu nadrzędnego"
+      ],
+      "Post parent ID NOT": [
+        "ID wpisu nadrzędnego NIE"
+      ],
+      "Post ID NOT": [
+        "ID wpisu NIE"
+      ],
+      "Author ID": [
+        "ID autora"
+      ],
+      "Author name": [
+        "Nazwa autora"
+      ],
+      "Author name NOT": [
+        "Nazwa autora NIE"
+      ],
+      "Post search": [
+        "Wyszukiwanie wpisów"
+      ],
+      "Post date exactly": [
+        "Dokładna data wpisu"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "Wartość: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "Parametr (YYYY-mm-dd)"
+      ],
+      "Select a parameter": [
+        "Wybierz parametr"
+      ],
+      "Post date before": [
+        "Data wpisu przed"
+      ],
+      "Post date after": [
+        "Data wpisu po"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "W tej sekcji dodasz filtr dla co najmniej jednego domyślnego pola wpisu. Możesz ustawić dla niego stałą wartość lub użyć już zdefiniowanego parametru."
+      ],
+      "Select a filter type:": [
+        "Wybierz typ filtra:"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "W wersji podstawowej limit własnych pól wynosi %d. Kup wersję Pro, aby dodawać nieograniczoną liczbę filtrów własnych pól."
+      ],
+      "User role": [
+        "Rola użytkownika"
+      ],
+      "Fields to display in the output: (%d)": [
+        "Pola wyświetlane w wyniku: (%d)"
+      ],
+      "Add field": [
+        "Dodaj pole"
+      ],
+      "Custom field name display": [
+        "Wyświetlana nazwa własnego pola"
+      ],
+      "Should skip the first level on arrays": [
+        "Pomijaj pierwszy poziom tablic"
+      ],
+      "Select an option": [
+        "Wybierz opcję"
+      ],
+      "User ID in": [
+        "ID użytkownika w"
+      ],
+      "Roles in": [
+        "Role w"
+      ],
+      "Blog ID": [
+        "ID bloga"
+      ],
+      "Has Published Posts": [
+        "Ma opublikowane wpisy"
+      ],
+      "User ID not in": [
+        "ID użytkownika nie w"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "W tej sekcji dodasz filtr dla co najmniej jednego domyślnego pola użytkownika. Możesz ustawić dla niego stałą wartość lub użyć już zdefiniowanego parametru."
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "Włącz/wyłącz całą trasę"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "Korzystasz z podstawowej wersji Rest Routes. Przejdź na wyższą wersję, aby odblokować wszystkie zaawansowane funkcje Rest Routes Pro!"
+      ],
+      "Save": [
+        "Zapisz"
+      ],
+      "Add new endpoint": [
+        "Dodaj nowy endpoint"
+      ],
+      "Remove": [
+        "Usuń"
+      ],
+      "User Password": [
+        "Hasło użytkownika"
+      ],
+      "Value": [
+        "Wartość"
+      ],
+      "Select a column:": [
+        "Wybierz kolumnę:"
+      ],
+      "Compare": [
+        "Porównanie"
+      ],
+      "Select a comparison type": [
+        "Wybierz typ porównania"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "W tej sekcji doprecyzujesz zapytanie, dodając filtry dla kolumn tabeli."
+      ],
+      "Relation Type:": [
+        "Typ relacji:"
+      ],
+      "Request Parameter": [
+        "Parametr żądania"
+      ],
+      "Parameter Name": [
+        "Nazwa parametru"
+      ],
+      "Request Parameters": [
+        "Parametry żądania"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "Tutaj zdefiniuj własne parametry zapytania, które chcesz wysłać wraz z żądaniem. Dodaj tyle parametrów żądania, ile potrzebujesz, aby zbudować adres URL żądania."
+      ],
+      "Add a request parameter": [
+        "Dodaj parametr żądania"
+      ],
+      "Custom Parameters (%d)": [
+        "Własne parametry (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "Zdefiniuj własne parametry endpointu. Pozwalają one przechwytywać dane wprowadzane przez użytkownika końcowego i wykorzystywać je w ustawieniach endpointu."
+      ],
+      "Add new parameter": [
+        "Dodaj nowy parametr"
+      ],
+      "Please choose a table first!": [
+        "Najpierw wybierz tabelę!"
+      ],
+      "Create Entries on Custom Tables": [
+        "Tworzenie wpisów we własnych tabelach"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "Tej akcji należy używać zawsze, gdy chcesz wstawić dane do dowolnej własnej tabeli bazy danych."
+      ],
+      "Type to store": [
+        "Typ do zapisania"
+      ],
+      "Select a data type": [
+        "Wybierz typ danych"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "W tej sekcji określisz, jak mają być wypełniane kolumny nowego wpisu w Twojej własnej tabeli."
+      ],
+      "Add a column": [
+        "Dodaj kolumnę"
+      ],
+      "Request Header": [
+        "Nagłówek żądania"
+      ],
+      "Header name": [
+        "Nazwa nagłówka"
+      ],
+      "Request Headers": [
+        "Nagłówki żądania"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "Tutaj możesz zdefiniować nagłówki żądania. Jeśli musisz przekazać nagłówki uwierzytelniające, to właściwe miejsce."
+      ],
+      "Add a request header": [
+        "Dodaj nagłówek żądania"
+      ],
+      "Post status": [
+        "Status wpisu"
+      ],
+      "Post type": [
+        "Typ treści"
+      ],
+      "Hide empty": [
+        "Ukryj puste"
+      ],
+      "Source": [
+        "Źródło"
+      ],
+      "Select a source": [
+        "Wybierz źródło"
+      ],
+      "Parameter": [
+        "Parametr"
+      ],
+      "Conditional Display": [
+        "Wyświetlanie warunkowe"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "Aby korzystać z funkcji warunków, musisz dodać co najmniej jeden własny parametr"
+      ],
+      "Conditional Parameter": [
+        "Parametr warunkowy"
+      ],
+      "Conditional value": [
+        "Wartość warunkowa"
+      ],
+      "Strip HTML tags": [
+        "Usuń znaczniki HTML"
+      ],
+      "Trim the text": [
+        "Usuń spacje z początku i końca tekstu"
+      ],
+      "Dynamic Value": [
+        "Wartość dynamiczna"
+      ],
+      "Select a dynamic field": [
+        "Wybierz pole dynamiczne"
+      ],
+      "Select a post type": [
+        "Wybierz typ treści"
+      ],
+      "Select a status": [
+        "Wybierz status"
+      ],
+      "Roles": [
+        "Role"
+      ],
+      "Select a role": [
+        "Wybierz rolę"
+      ],
+      "Method": [
+        "Metoda"
+      ],
+      "Namespace": [
+        "Przestrzeń nazw"
+      ],
+      "Route name": [
+        "Nazwa trasy"
+      ],
+      "Request Response": [
+        "Odpowiedź żądania"
+      ],
+      "Normal Field": [
+        "Zwykłe pole"
+      ],
+      "Field Name": [
+        "Nazwa pola"
+      ],
+      "Field Value": [
+        "Wartość pola"
+      ],
+      "Select an order": [
+        "Wybierz kolejność"
+      ],
+      "Taxonomy": [
+        "Taksonomia"
+      ],
+      "Select a taxonomy": [
+        "Wybierz taksonomię"
+      ],
+      "Post date GMT": [
+        "Data wpisu (GMT)"
+      ],
+      "Comment status": [
+        "Status komentarzy"
+      ],
+      "Ping status": [
+        "Status pingów"
+      ],
+      "Post name": [
+        "Nazwa wpisu (slug)"
+      ],
+      "To ping": [
+        "Do pingowania"
+      ],
+      "Pinged": [
+        "Spingowane"
+      ],
+      "Post modified": [
+        "Wpis zmodyfikowany"
+      ],
+      "Post modified GMT": [
+        "Wpis zmodyfikowany (GMT)"
+      ],
+      "Post content filtered": [
+        "Przefiltrowana treść wpisu"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "Bezpośredni odnośnik"
+      ],
+      "Post mime type": [
+        "Typ MIME wpisu"
+      ],
+      "Post format": [
+        "Format wpisu"
+      ],
+      "Parent post: Post ID": [
+        "Wpis nadrzędny: ID wpisu"
+      ],
+      "Parent post: Post title": [
+        "Wpis nadrzędny: Tytuł wpisu"
+      ],
+      "Parent post: Post author": [
+        "Wpis nadrzędny: Autor wpisu"
+      ],
+      "Parent post: Post date": [
+        "Wpis nadrzędny: Data wpisu"
+      ],
+      "Parent post: Post date GMT": [
+        "Wpis nadrzędny: Data wpisu (GMT)"
+      ],
+      "Parent post: Post content": [
+        "Wpis nadrzędny: Treść wpisu"
+      ],
+      "Parent post: Post excerpt": [
+        "Wpis nadrzędny: Zajawka wpisu"
+      ],
+      "Parent post: Post status": [
+        "Wpis nadrzędny: Status wpisu"
+      ],
+      "Parent post: Comment status": [
+        "Wpis nadrzędny: Status komentarzy"
+      ],
+      "Parent post: Ping status": [
+        "Wpis nadrzędny: Status pingów"
+      ],
+      "Parent post: Post password": [
+        "Wpis nadrzędny: Hasło wpisu"
+      ],
+      "Parent post: Post name": [
+        "Wpis nadrzędny: Nazwa wpisu (slug)"
+      ],
+      "Parent post: To ping": [
+        "Wpis nadrzędny: Do pingowania"
+      ],
+      "Parent post: Pinged": [
+        "Wpis nadrzędny: Spingowane"
+      ],
+      "Parent post: Post modified": [
+        "Wpis nadrzędny: Wpis zmodyfikowany"
+      ],
+      "Parent post: Post modified GMT": [
+        "Wpis nadrzędny: Wpis zmodyfikowany (GMT)"
+      ],
+      "Parent post: Post content filtered": [
+        "Wpis nadrzędny: Przefiltrowana treść wpisu"
+      ],
+      "Parent post: Post parent": [
+        "Wpis nadrzędny: Wpis nadrzędny"
+      ],
+      "Parent post: GUID": [
+        "Wpis nadrzędny: GUID"
+      ],
+      "Parent post: Permalink": [
+        "Wpis nadrzędny: Bezpośredni odnośnik"
+      ],
+      "Parent post: Menu order": [
+        "Wpis nadrzędny: Kolejność w menu"
+      ],
+      "Parent post: Post type": [
+        "Wpis nadrzędny: Typ wpisu"
+      ],
+      "Parent post: Post mime type": [
+        "Wpis nadrzędny: Typ MIME wpisu"
+      ],
+      "Parent post: Comment count": [
+        "Wpis nadrzędny: Liczba komentarzy"
+      ],
+      "Parent post: Post format": [
+        "Wpis nadrzędny: Format wpisu"
+      ],
+      "Parent post: Custom field": [
+        "Wpis nadrzędny: własne pole"
+      ],
+      "Custom field (Toolset Types)": [
+        "Własne pole (Toolset Types)"
+      ],
+      "Format": [
+        "Format"
+      ],
+      "Fields": [
+        "Pola"
+      ],
+      "Term fields (separated by comma)": [
+        "Pola terminu (rozdzielone przecinkami)"
+      ],
+      "Parent post: Taxonomy": [
+        "Wpis nadrzędny: taksonomia"
+      ],
+      "Featured image": [
+        "Obrazek wyróżniający"
+      ],
+      "Attached images": [
+        "Załączone obrazy"
+      ],
+      "Attached audios": [
+        "Załączone pliki audio"
+      ],
+      "Attached videos": [
+        "Załączone wideo"
+      ],
+      "Parent post: Featured image": [
+        "Wpis nadrzędny: Obrazek wyróżniający"
+      ],
+      "Parent post: Attached images": [
+        "Wpis nadrzędny: Załączone obrazy"
+      ],
+      "Parent post: Attached audios": [
+        "Wpis nadrzędny: Załączone pliki audio"
+      ],
+      "Parent post: Attached videos": [
+        "Wpis nadrzędny: Załączone wideo"
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "W wersji podstawowej limit własnych parametrów URL wynosi %d. Kup wersję Pro, aby dodawać nieograniczoną liczbę własnych parametrów URL."
+      ],
+      "Create Posts": [
+        "Tworzenie wpisów"
+      ],
+      "Query Group": [
+        "Grupa zapytania"
+      ],
+      "Select a group": [
+        "Wybierz grupę"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "W tej sekcji dodasz do endpointu jeden lub więcej filtrów własnych pól. Możesz ustawić stałą wartość lub wybrać już zdefiniowany parametr."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "Jeśli chcesz pogrupować warunki, utwórz grupę zapytania, a następnie przypisz do niej swoje pola meta."
+      ],
+      "Main relation type:": [
+        "Główny typ relacji:"
+      ],
+      "Add custom field filter": [
+        "Dodaj filtr własnego pola"
+      ],
+      "Term name": [
+        "Nazwa terminu"
+      ],
+      "Term slug": [
+        "Slug terminu"
+      ],
+      "Term description": [
+        "Opis terminu"
+      ],
+      "Term": [
+        "Termin"
+      ],
+      "Custom Field Name": [
+        "Nazwa własnego pola"
+      ],
+      "Custom Field Value": [
+        "Wartość własnego pola"
+      ],
+      "Taxonomies (%d)": [
+        "Taksonomie (%d)"
+      ],
+      "Add term": [
+        "Dodaj termin"
+      ],
+      "Namespace:": [
+        "Przestrzeń nazw:"
+      ],
+      "For example: v1/my-company": [
+        "Na przykład: v1/my-company"
+      ],
+      "Route Name:": [
+        "Nazwa trasy:"
+      ],
+      "For example: products/list": [
+        "Na przykład: products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "Adres URL własnego endpointu (po zapisaniu):"
+      ],
+      "Display Posts Data": [
+        "Wyświetlanie danych wpisów"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "Tej akcji należy używać zawsze, gdy chcesz zwracać wpisy wraz z ich własnymi polami."
+      ],
+      "Perform Custom External Requests": [
+        "Wykonywanie własnych żądań zewnętrznych"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "Użyj tej akcji, jeśli chcesz wykonać wywołanie REST za pomocą własnego endpointu. Jest to bardzo przydatne, gdy musisz powiadomić zewnętrzną usługę o wykonaniu określonej czynności."
+      ],
+      "Any type": [
+        "Dowolny typ"
+      ],
+      "Number": [
+        "Liczba"
+      ],
+      "String": [
+        "Ciąg znaków"
+      ],
+      "Boolean": [
+        "Wartość logiczna"
+      ],
+      "Required?": [
+        "Wymagany?"
+      ],
+      "Default": [
+        "Wartość domyślna"
+      ],
+      "Columns (%d)": [
+        "Kolumny (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "W tej sekcji określisz, jak mają być aktualizowane kolumny własnej tabeli."
+      ],
+      "Do you to append it to already associated terms?": [
+        "Czy dołączyć do już przypisanych terminów?"
+      ],
+      "Custom SQL Query": [
+        "Własne zapytanie SQL"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "Musisz mieć pewność, że wiesz, co robisz. Ten endpoint pozwala aktualizować zarówno pojedyncze wpisy, jak i całe ich zakresy w dowolnej tabeli bazy danych, nawet w domyślnych tabelach WordPressa. Uważaj więc na zapytanie, które piszesz, ponieważ błędne zapytania mogą całkowicie unieruchomić Twoją witrynę."
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "To bardzo zaawansowany typ endpointu. Jest przeznaczony dla programistów piszących własne zapytania SQL, które będzie wykonywał endpoint. Jeśli napiszesz własne zapytanie SELECT, zostaną zwrócone jego wyniki."
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "Jeśli nie wiesz, co robisz, wybierz inny typ endpointu."
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "Możesz używać symboli zastępczych, aby wstawiać parametry URL do własnego zapytania SQL. W tym celu otocz nazwę parametru znakami %, np. ID = %post_id%, gdzie post_id to Twój własny parametr URL endpointu."
+      ],
+      "Group": [
+        "Grupa"
+      ],
+      "Group name": [
+        "Nazwa grupy"
+      ],
+      "Relation": [
+        "Relacja"
+      ],
+      "Query Groups (%d)": [
+        "Grupy zapytań (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "Grupy zapytań służą do grupowania pól meta, dzięki czemu można tworzyć zagnieżdżone poziomy zapytań."
+      ],
+      "Add a group": [
+        "Dodaj grupę"
+      ],
+      "Loading more options...": [
+        "Wczytywanie kolejnych opcji..."
+      ],
+      "Display Users": [
+        "Wyświetlanie użytkowników"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "Tej akcji należy używać zawsze, gdy chcesz zwracać użytkowników wraz z ich polami meta."
+      ],
+      "Post IDs": [
+        "ID wpisów"
+      ],
+      "Value (separated by comma)": [
+        "Wartość (rozdzielona przecinkami)"
+      ],
+      "Include term IDs": [
+        "Uwzględnij ID terminów"
+      ],
+      "Exclude term IDs": [
+        "Wyklucz ID terminów"
+      ],
+      "Term names": [
+        "Nazwy terminów"
+      ],
+      "Term slugs": [
+        "Slugi terminów"
+      ],
+      "Term taxonomy IDs": [
+        "ID taksonomii terminów"
+      ],
+      "Hierarchical": [
+        "Hierarchiczna"
+      ],
+      "Search": [
+        "Szukaj"
+      ],
+      "Name like": [
+        "Nazwa podobna"
+      ],
+      "Description like": [
+        "Opis podobny"
+      ],
+      "Child of": [
+        "Potomek"
+      ],
+      "Childless": [
+        "Bez potomków"
+      ],
+      "Cache domain": [
+        "Domena pamięci podręcznej"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "W tej sekcji dodasz filtr dla co najmniej jednego domyślnego pola taksonomii. Możesz ustawić dla niego stałą wartość lub użyć już zdefiniowanego parametru."
+      ],
+      "Edit Custom Table": [
+        "Edycja własnej tabeli"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Musisz mieć pewność, że wiesz, co robisz. Ten endpoint pozwala aktualizować zarówno pojedyncze wpisy, jak i całe ich zakresy w dowolnej tabeli bazy danych, nawet w domyślnych tabelach WordPressa. Zwróć więc szczególną uwagę na sekcję Filtry i zawsze twórz kopię zapasową bazy danych."
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "Tej akcji należy używać zawsze, gdy chcesz edytować dane z własnej tabeli bazy danych."
+      ],
+      "The ID of the post you want to edit:": [
+        "ID wpisu, który chcesz edytować:"
+      ],
+      "The ID of the user you want to edit:": [
+        "ID użytkownika, którego chcesz edytować:"
+      ],
+      "User ID": [
+        "ID użytkownika"
+      ],
+      "Select a method": [
+        "Wybierz metodę"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "Uwierzytelnianie podstawowe"
+      ],
+      "User": [
+        "Użytkownik"
+      ],
+      "Password": [
+        "Hasło"
+      ],
+      "Type the desired SQL query below": [
+        "Wpisz poniżej żądane zapytanie SQL"
+      ],
+      "Select a value": [
+        "Wybierz wartość"
+      ],
+      "Table": [
+        "Tabela"
+      ],
+      "Select a table": [
+        "Wybierz tabelę"
+      ],
+      "Everyone is allowed": [
+        "Dostęp dla wszystkich"
+      ],
+      "Define the privacy": [
+        "Określ prywatność"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "Czy ten endpoint jest chroniony? Jeśli tak, wybierz, kto ma do niego dostęp."
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "Pamiętaj, że do obsługi procesu uwierzytelniania potrzebna będzie zewnętrzna wtyczka."
+      ],
+      "Filters (%d)": [
+        "Filtry (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "W tej sekcji zawęzisz zakres wpisów, które zostaną usunięte:"
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "Dodaje nowe pole do wyniku Twojego własnego endpointu. Może to być własne pole, pole wpisu, pole z własnej tabeli itp."
+      ],
+      "Create": [
+        "Utwórz"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do tworzenia wpisu"
+      ],
+      "Display": [
+        "Wyświetl"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do wyświetlania wpisów"
+      ],
+      "Edit": [
+        "Edytuj"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do edycji wpisu"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do tworzenia terminów taksonomii"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do wyświetlania terminów taksonomii"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do tworzenia użytkowników"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do wyświetlania użytkowników"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do edycji użytkowników"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do wstawiania danych do dowolnych własnych tabel bazy danych"
+      ],
+      "Delete": [
+        "Usuń"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do usuwania danych z własnych tabel bazy danych"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do wyświetlania danych z własnych tabel bazy danych"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "Użyj tej akcji, jeśli chcesz utworzyć endpoint do edycji danych z własnych tabel bazy danych"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "Ta akcja umożliwia wykonywanie własnych zapytań SQL w celu wyświetlania, aktualizowania, tworzenia lub usuwania wpisów w tabelach"
+      ],
+      "REST API call": [
+        "Wywołanie REST API"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "Typ endpointu"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "Tutaj określasz istotę swojego endpointu. Ta opcja odblokowuje funkcje przeznaczone dla konkretnego rodzaju endpointu."
+      ],
+      "Posts": [
+        "Wpisy"
+      ],
+      "Taxonomies": [
+        "Taksonomie"
+      ],
+      "Users": [
+        "Użytkownicy"
+      ],
+      "Custom Table": [
+        "Własna tabela"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "Zaawansowane"
+      ],
+      "Endpoint Visibility": [
+        "Widoczność endpointu"
+      ],
+      "Switch on/off this particular endpoint": [
+        "Włącz/wyłącz ten endpoint"
+      ],
+      "Remove Endpoint": [
+        "Usuń endpoint"
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "W tej sekcji dodasz do endpointu jeden lub więcej filtrów własnych taksonomii. Możesz ustawić stałą wartość lub wybrać już zdefiniowany parametr."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "Jeśli chcesz pogrupować warunki, utwórz grupę zapytania, a następnie przypisz do niej swoje terminy."
+      ],
+      "Add term filter": [
+        "Dodaj filtr terminu"
+      ],
+      "User nice name": [
+        "Przyjazna nazwa użytkownika (nicename)"
+      ],
+      "User URL": [
+        "Adres URL użytkownika"
+      ],
+      "User registered": [
+        "Data rejestracji użytkownika"
+      ],
+      "User status": [
+        "Status użytkownika"
+      ],
+      "User display name": [
+        "Wyświetlana nazwa użytkownika"
+      ],
+      "Term group": [
+        "Grupa terminu"
+      ],
+      "Taxonomy ID": [
+        "ID taksonomii"
+      ],
+      "Description": [
+        "Opis"
+      ],
+      "Readable (GET)": [
+        "Odczyt (GET)"
+      ],
+      "Creatable (POST)": [
+        "Tworzenie (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "Edycja (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "Usuwanie (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "Wybierz poniżej jedną z dostępnych metod. Pamiętaj o dobrych praktykach REST dotyczących metod HTTP."
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

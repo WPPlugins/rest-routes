@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Compatibility;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\RouteFactory;
 use RestRoutes\Helpers\RoutesCollection;
 

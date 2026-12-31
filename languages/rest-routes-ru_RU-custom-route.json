@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "ru_RU",
+        "plural-forms": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+      },
+      "Default Fields (%d)": [
+        "Стандартные поля (%d)"
+      ],
+      "Select a field": [
+        "Выберите поле"
+      ],
+      "Post title": [
+        "Заголовок записи"
+      ],
+      "Post content": [
+        "Содержимое записи"
+      ],
+      "Post excerpt": [
+        "Отрывок записи"
+      ],
+      "Post date": [
+        "Дата записи"
+      ],
+      "Post password": [
+        "Пароль записи"
+      ],
+      "Post parent": [
+        "Родительская запись"
+      ],
+      "Menu order": [
+        "Порядок в меню"
+      ],
+      "Post author": [
+        "Автор записи"
+      ],
+      "Field type": [
+        "Тип поля"
+      ],
+      "Select a field type": [
+        "Выберите тип поля"
+      ],
+      "Add": [
+        "Добавить"
+      ],
+      "User role": [
+        "Роль пользователя"
+      ],
+      "User login": [
+        "Логин пользователя"
+      ],
+      "User email": [
+        "Email пользователя"
+      ],
+      "User ID": [
+        "ID пользователя"
+      ],
+      "User nice name": [
+        "Nicename пользователя"
+      ],
+      "User URL": [
+        "URL пользователя"
+      ],
+      "User registered": [
+        "Дата регистрации пользователя"
+      ],
+      "User status": [
+        "Статус пользователя"
+      ],
+      "User display name": [
+        "Отображаемое имя пользователя"
+      ],
+      "This is a dangerous endpoint type!": [
+        "Это опасный тип конечной точки!"
+      ],
+      "Delete Custom Table": [
+        "Удаление из пользовательской таблицы"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Вы должны точно понимать, что делаете. Эта конечная точка позволяет удалять как отдельные записи, так и целые диапазоны из любой таблицы базы данных, даже из стандартных таблиц WordPress. Поэтому обратите особое внимание на раздел «Фильтры» и всегда делайте резервную копию базы данных."
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "Это действие следует использовать всякий раз, когда нужно удалить записи из пользовательской таблицы базы данных."
+      ],
+      "Value": [
+        "Значение"
+      ],
+      "Type to store": [
+        "Тип для сохранения"
+      ],
+      "Select a data type": [
+        "Выберите тип данных"
+      ],
+      "Select a column:": [
+        "Выберите столбец:"
+      ],
+      "Add a column": [
+        "Добавить столбец"
+      ],
+      "Columns (%d)": [
+        "Столбцы (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "В этом разделе укажите, как будут обновляться столбцы пользовательской таблицы."
+      ],
+      "Custom field": [
+        "Произвольное поле"
+      ],
+      "Custom field name": [
+        "Имя произвольного поля"
+      ],
+      "Custom Fields (%d)": [
+        "Произвольные поля (%d)"
+      ],
+      "Add custom field": [
+        "Добавить произвольное поле"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Type": [
+        "Тип"
+      ],
+      "Comment count": [
+        "Количество комментариев"
+      ],
+      "Parent": [
+        "Родительский элемент"
+      ],
+      "Term ID": [
+        "ID элемента"
+      ],
+      "Name": [
+        "Имя"
+      ],
+      "Slug": [
+        "Slug"
+      ],
+      "Count": [
+        "Количество"
+      ],
+      "Fixed value": [
+        "Фиксированное значение"
+      ],
+      "Custom Parameter": [
+        "Пользовательский параметр"
+      ],
+      "Dynamic": [
+        "Динамическое"
+      ],
+      "Request body": [
+        "Тело запроса"
+      ],
+      "Raw": [
+        "Без обработки"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "Сериализованное"
+      ],
+      "Current user: id": [
+        "Текущий пользователь: ID"
+      ],
+      "Current user: login": [
+        "Текущий пользователь: логин"
+      ],
+      "Current user: email": [
+        "Текущий пользователь: email"
+      ],
+      "Current user: first name": [
+        "Текущий пользователь: имя"
+      ],
+      "Current user: last name": [
+        "Текущий пользователь: фамилия"
+      ],
+      "Current user: display name": [
+        "Текущий пользователь: отображаемое имя"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "Дата (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "Дата (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "Дата: текущая метка времени"
+      ],
+      "Day: current day (d)": [
+        "День: текущий день (d)"
+      ],
+      "Day: current day text (D)": [
+        "День: текущий день текстом (D)"
+      ],
+      "Day (j)": [
+        "День (j)"
+      ],
+      "Day (l)": [
+        "День (l)"
+      ],
+      "Day (N)": [
+        "День (N)"
+      ],
+      "Day (S)": [
+        "День (S)"
+      ],
+      "Day (w)": [
+        "День (w)"
+      ],
+      "Day (z)": [
+        "День (z)"
+      ],
+      "Week (W)": [
+        "Неделя (W)"
+      ],
+      "Month (F)": [
+        "Месяц (F)"
+      ],
+      "Month (m)": [
+        "Месяц (m)"
+      ],
+      "Month (M)": [
+        "Месяц (M)"
+      ],
+      "Month (n)": [
+        "Месяц (n)"
+      ],
+      "Month (t)": [
+        "Месяц (t)"
+      ],
+      "Year (L)": [
+        "Год (L)"
+      ],
+      "Year (o)": [
+        "Год (o)"
+      ],
+      "Year (Y)": [
+        "Год (Y)"
+      ],
+      "Year (y)": [
+        "Год (y)"
+      ],
+      "Time (a)": [
+        "Время (a)"
+      ],
+      "Time (A)": [
+        "Время (A)"
+      ],
+      "Time (B)": [
+        "Время (B)"
+      ],
+      "Time (g)": [
+        "Время (g)"
+      ],
+      "Time (G)": [
+        "Время (G)"
+      ],
+      "Time (h)": [
+        "Время (h)"
+      ],
+      "Time (H)": [
+        "Время (H)"
+      ],
+      "Time (i)": [
+        "Время (i)"
+      ],
+      "Time (s)": [
+        "Время (s)"
+      ],
+      "Time (u)": [
+        "Время (u)"
+      ],
+      "Timezone (e)": [
+        "Часовой пояс (e)"
+      ],
+      "Timezone (I)": [
+        "Часовой пояс (I)"
+      ],
+      "Timezone (O)": [
+        "Часовой пояс (O)"
+      ],
+      "Timezone (P)": [
+        "Часовой пояс (P)"
+      ],
+      "Timezone (T)": [
+        "Часовой пояс (T)"
+      ],
+      "Timezone (u)": [
+        "Часовой пояс (u)"
+      ],
+      "Yes": [
+        "Да"
+      ],
+      "No": [
+        "Нет"
+      ],
+      "Publish": [
+        "Опубликовано"
+      ],
+      "Draft": [
+        "Черновик"
+      ],
+      "Future": [
+        "Запланировано"
+      ],
+      "Pending": [
+        "На утверждении"
+      ],
+      "Private": [
+        "Личное"
+      ],
+      "Trash": [
+        "Корзина"
+      ],
+      "Auto-Draft": [
+        "Автоматический черновик"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User password": [
+        "Пароль пользователя"
+      ],
+      "User nicename": [
+        "Nicename пользователя"
+      ],
+      "Equal to (=)": [
+        "Равно (=)"
+      ],
+      "Different (!=)": [
+        "Не равно (!=)"
+      ],
+      "Less than (<)": [
+        "Меньше (<)"
+      ],
+      "Greater than (>)": [
+        "Больше (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "Больше или равно (>=)"
+      ],
+      "Less or equal (<=)": [
+        "Меньше или равно (<=)"
+      ],
+      "Like": [
+        "Похоже (LIKE)"
+      ],
+      "Not like": [
+        "Не похоже (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "Не входит в"
+      ],
+      "Between": [
+        "Между"
+      ],
+      "Not between": [
+        "Не между"
+      ],
+      "Not exists": [
+        "Не существует"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "Похоже (через запятую)"
+      ],
+      "Not like (comma separated)": [
+        "Не похоже (через запятую)"
+      ],
+      "IN (comma separated)": [
+        "IN (через запятую)"
+      ],
+      "Not in (comma separated)": [
+        "Не входит в (через запятую)"
+      ],
+      "In": [
+        "Входит в"
+      ],
+      "Numeric": [
+        "Числовой"
+      ],
+      "Binary": [
+        "Двоичный"
+      ],
+      "Character": [
+        "Символьный"
+      ],
+      "Date": [
+        "Дата"
+      ],
+      "Date and time": [
+        "Дата и время"
+      ],
+      "Decimal": [
+        "Десятичный"
+      ],
+      "Signed": [
+        "Со знаком"
+      ],
+      "Time": [
+        "Время"
+      ],
+      "Unsigned": [
+        "Без знака"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "ASC"
+      ],
+      "DESC": [
+        "DESC"
+      ],
+      "Author": [
+        "Автор"
+      ],
+      "Title": [
+        "Заголовок"
+      ],
+      "Modified": [
+        "Изменено"
+      ],
+      "Rand": [
+        "Случайно"
+      ],
+      "Relevance": [
+        "Релевантность"
+      ],
+      "Menu Order": [
+        "Порядок в меню"
+      ],
+      "Custom Field": [
+        "Произвольное поле"
+      ],
+      "Term taxonomy ID": [
+        "ID связи элемента с таксономией"
+      ],
+      "Display Users": [
+        "Вывод пользователей"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "Это действие следует использовать всякий раз, когда нужно вывести пользователей и их метаполя."
+      ],
+      "Compare": [
+        "Сравнение"
+      ],
+      "Select a comparison type": [
+        "Выберите тип сравнения"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "Используйте этот раздел, чтобы уточнить запрос, добавив фильтры по столбцам таблицы."
+      ],
+      "Relation Type:": [
+        "Тип связи:"
+      ],
+      "Add a filter": [
+        "Добавить фильтр"
+      ],
+      "Table Selection": [
+        "Выбор таблицы"
+      ],
+      "Select a database table:": [
+        "Выберите таблицу базы данных:"
+      ],
+      "Group": [
+        "Группа"
+      ],
+      "Group name": [
+        "Название группы"
+      ],
+      "Relation": [
+        "Связь"
+      ],
+      "Query Groups (%d)": [
+        "Группы запросов (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "Группы запросов служат для объединения метаполей и позволяют создавать вложенные уровни запросов."
+      ],
+      "Add a group": [
+        "Добавить группу"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "В этом разделе укажите, как будут заполняться столбцы новой записи в вашей пользовательской таблице."
+      ],
+      "Fields to display in the output: (%d)": [
+        "Поля для вывода в результате: (%d)"
+      ],
+      "Add field": [
+        "Добавить поле"
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "В базовой версии ограничение на количество пользовательских параметров URL: %d. Приобретите Pro, чтобы добавлять их без ограничений."
+      ],
+      "Select a parameter": [
+        "Выберите параметр"
+      ],
+      "Post status": [
+        "Статус записи"
+      ],
+      "Post type": [
+        "Тип записи"
+      ],
+      "Hide empty": [
+        "Скрывать пустые"
+      ],
+      "Select an option": [
+        "Выберите вариант"
+      ],
+      "Source": [
+        "Источник"
+      ],
+      "Select a source": [
+        "Выберите источник"
+      ],
+      "Parameter": [
+        "Параметр"
+      ],
+      "Conditional Display": [
+        "Условное отображение"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "Чтобы использовать условия, нужно добавить хотя бы один пользовательский параметр"
+      ],
+      "Conditional Parameter": [
+        "Параметр условия"
+      ],
+      "Conditional value": [
+        "Значение условия"
+      ],
+      "Strip HTML tags": [
+        "Удалить HTML-теги"
+      ],
+      "Trim the text": [
+        "Обрезать пробелы по краям текста"
+      ],
+      "Dynamic Value": [
+        "Динамическое значение"
+      ],
+      "Select a dynamic field": [
+        "Выберите динамическое поле"
+      ],
+      "Select a post type": [
+        "Выберите тип записи"
+      ],
+      "Select a status": [
+        "Выберите статус"
+      ],
+      "Roles": [
+        "Роли"
+      ],
+      "Select a role": [
+        "Выберите роль"
+      ],
+      "Please choose a table first!": [
+        "Сначала выберите таблицу!"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "Используйте это действие, чтобы через эту конечную точку создавать новые записи, а также таксономии и произвольные поля"
+      ],
+      "Create Users": [
+        "Создание пользователей"
+      ],
+      "Create Taxonomies": [
+        "Создание таксономий"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "Используйте это действие, чтобы через эту конечную точку создавать новые таксономии и поля элементов."
+      ],
+      "Endpoint Visibility": [
+        "Видимость конечной точки"
+      ],
+      "Switch on/off this particular endpoint": [
+        "Включить/выключить эту конечную точку"
+      ],
+      "Remove Endpoint": [
+        "Удалить конечную точку"
+      ],
+      "Request Body": [
+        "Тело запроса"
+      ],
+      "Here you can compose the body of the request.": [
+        "Здесь можно составить тело запроса."
+      ],
+      "Add request body": [
+        "Добавить тело запроса"
+      ],
+      "Remove": [
+        "Убрать"
+      ],
+      "Select a method": [
+        "Выберите метод"
+      ],
+      "Readable (GET)": [
+        "Чтение (GET)"
+      ],
+      "Creatable (POST)": [
+        "Создание (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "Изменение (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "Удаление (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "Выберите один из доступных методов ниже. Не забывайте следовать принципам REST при выборе методов HTTP."
+      ],
+      "Term": [
+        "Элемент"
+      ],
+      "Taxonomy": [
+        "Таксономия"
+      ],
+      "Select a taxonomy": [
+        "Выберите таксономию"
+      ],
+      "Taxonomies (%d)": [
+        "Таксономии (%d)"
+      ],
+      "Add term": [
+        "Добавить элемент"
+      ],
+      "Do you to append it to already associated terms?": [
+        "Добавить к уже назначенным элементам?"
+      ],
+      "Custom SQL Query": [
+        "Пользовательский SQL-запрос"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "Вы должны точно понимать, что делаете. Эта конечная точка позволяет обновлять как отдельные записи, так и целые диапазоны в любой таблице базы данных, даже в стандартных таблицах WordPress. Поэтому внимательно проверяйте запрос: ошибочные запросы могут полностью вывести сайт из строя."
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "Это очень продвинутый тип конечной точки. Он предназначен для разработчиков, которые пишут пользовательские SQL-запросы, выполняемые конечной точкой. Если вы напишете собственный запрос SELECT, будут возвращены его результаты."
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "Если вы не уверены в своих действиях, выберите другой тип конечной точки."
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "Вы можете использовать подстановочные переменные, чтобы вставлять параметры URL в пользовательский SQL-запрос. Для этого заключите имя в знаки %, например ID = %post_id%, где post_id — ваш пользовательский параметр URL для конечной точки."
+      ],
+      "Custom Field Name": [
+        "Имя произвольного поля"
+      ],
+      "Custom Field Value": [
+        "Значение произвольного поля"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "В базовой версии ограничение на количество произвольных полей: %d. Приобретите Pro, чтобы добавлять неограниченное число фильтров по произвольным полям."
+      ],
+      "User ID in": [
+        "ID пользователя в"
+      ],
+      "Roles in": [
+        "Роли в"
+      ],
+      "Blog ID": [
+        "ID блога"
+      ],
+      "Has Published Posts": [
+        "Есть опубликованные записи"
+      ],
+      "User ID not in": [
+        "ID пользователя не в"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "В этом разделе можно добавить фильтр по одному или нескольким стандартным полям пользователя. Задайте фиксированное значение или используйте уже определённый параметр."
+      ],
+      "Method": [
+        "Метод"
+      ],
+      "Namespace": [
+        "Пространство имён"
+      ],
+      "Route name": [
+        "Название маршрута"
+      ],
+      "Display Posts Data": [
+        "Вывод данных записей"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "Это действие следует использовать всякий раз, когда нужно вывести записи и их произвольные поля."
+      ],
+      "Order by": [
+        "Сортировать по"
+      ],
+      "Order": [
+        "Порядок"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "Используйте это действие, чтобы через эту конечную точку редактировать запись, а также связанные с ней таксономии и произвольные поля"
+      ],
+      "Edit User": [
+        "Редактировать пользователя"
+      ],
+      "User Password": [
+        "Пароль пользователя"
+      ],
+      "Post ID": [
+        "ID записи"
+      ],
+      "Post date GMT": [
+        "Дата записи (GMT)"
+      ],
+      "Comment status": [
+        "Статус комментариев"
+      ],
+      "Ping status": [
+        "Статус уведомлений"
+      ],
+      "Post name": [
+        "Имя записи (ярлык)"
+      ],
+      "To ping": [
+        "Для уведомлений"
+      ],
+      "Pinged": [
+        "Уведомлённые"
+      ],
+      "Post modified": [
+        "Запись изменена"
+      ],
+      "Post modified GMT": [
+        "Запись изменена (GMT)"
+      ],
+      "Post content filtered": [
+        "Отфильтрованное содержимое записи"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "Постоянная ссылка"
+      ],
+      "Post mime type": [
+        "MIME-тип записи"
+      ],
+      "Post format": [
+        "Формат записи"
+      ],
+      "Parent post: Post ID": [
+        "Родительская запись: ID записи"
+      ],
+      "Parent post: Post title": [
+        "Родительская запись: Заголовок записи"
+      ],
+      "Parent post: Post author": [
+        "Родительская запись: Автор записи"
+      ],
+      "Parent post: Post date": [
+        "Родительская запись: Дата записи"
+      ],
+      "Parent post: Post date GMT": [
+        "Родительская запись: Дата записи (GMT)"
+      ],
+      "Parent post: Post content": [
+        "Родительская запись: Содержимое записи"
+      ],
+      "Parent post: Post excerpt": [
+        "Родительская запись: Отрывок записи"
+      ],
+      "Parent post: Post status": [
+        "Родительская запись: Статус записи"
+      ],
+      "Parent post: Comment status": [
+        "Родительская запись: Статус комментариев"
+      ],
+      "Parent post: Ping status": [
+        "Родительская запись: Статус уведомлений"
+      ],
+      "Parent post: Post password": [
+        "Родительская запись: Пароль записи"
+      ],
+      "Parent post: Post name": [
+        "Родительская запись: Имя записи (ярлык)"
+      ],
+      "Parent post: To ping": [
+        "Родительская запись: Для уведомлений"
+      ],
+      "Parent post: Pinged": [
+        "Родительская запись: Уведомлённые"
+      ],
+      "Parent post: Post modified": [
+        "Родительская запись: Запись изменена"
+      ],
+      "Parent post: Post modified GMT": [
+        "Родительская запись: Запись изменена (GMT)"
+      ],
+      "Parent post: Post content filtered": [
+        "Родительская запись: Отфильтрованное содержимое записи"
+      ],
+      "Parent post: Post parent": [
+        "Родительская запись: Родительская запись"
+      ],
+      "Parent post: GUID": [
+        "Родительская запись: GUID"
+      ],
+      "Parent post: Permalink": [
+        "Родительская запись: Постоянная ссылка"
+      ],
+      "Parent post: Menu order": [
+        "Родительская запись: Порядок в меню"
+      ],
+      "Parent post: Post type": [
+        "Родительская запись: Тип записи"
+      ],
+      "Parent post: Post mime type": [
+        "Родительская запись: MIME-тип записи"
+      ],
+      "Parent post: Comment count": [
+        "Родительская запись: Число комментариев"
+      ],
+      "Parent post: Post format": [
+        "Родительская запись: Формат записи"
+      ],
+      "Parent post: Custom field": [
+        "Родительская запись: произвольное поле"
+      ],
+      "Custom field name display": [
+        "Отображаемое имя произвольного поля"
+      ],
+      "Custom field (Toolset Types)": [
+        "Произвольное поле (Toolset Types)"
+      ],
+      "Format": [
+        "Формат"
+      ],
+      "Fields": [
+        "Поля"
+      ],
+      "Term fields (separated by comma)": [
+        "Поля элемента (через запятую)"
+      ],
+      "Parent post: Taxonomy": [
+        "Родительская запись: таксономия"
+      ],
+      "Featured image": [
+        "Изображение записи"
+      ],
+      "Attached images": [
+        "Прикреплённые изображения"
+      ],
+      "Attached audios": [
+        "Прикреплённые аудио"
+      ],
+      "Attached videos": [
+        "Прикреплённые видео"
+      ],
+      "Parent post: Featured image": [
+        "Родительская запись: Изображение записи"
+      ],
+      "Parent post: Attached images": [
+        "Родительская запись: Прикреплённые изображения"
+      ],
+      "Parent post: Attached audios": [
+        "Родительская запись: Прикреплённые аудио"
+      ],
+      "Parent post: Attached videos": [
+        "Родительская запись: Прикреплённые видео"
+      ],
+      "Create Posts": [
+        "Создание записей"
+      ],
+      "Perform Custom External Requests": [
+        "Выполнение пользовательских внешних запросов"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "Используйте это действие, чтобы выполнять REST-вызов через собственную конечную точку. Это очень удобно, когда нужно уведомить сторонний сервис о выполнении определённого действия."
+      ],
+      "Request Parameter": [
+        "Параметр запроса"
+      ],
+      "Parameter Name": [
+        "Имя параметра"
+      ],
+      "Request Parameters": [
+        "Параметры запроса"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "Здесь задаются пользовательские параметры, отправляемые вместе с запросом. Добавьте столько параметров запроса, сколько нужно, чтобы составить URL запроса."
+      ],
+      "Add a request parameter": [
+        "Добавить параметр запроса"
+      ],
+      "Create": [
+        "Создать"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "Используйте это действие, чтобы создать конечную точку для создания записи"
+      ],
+      "Display": [
+        "Вывод"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "Используйте это действие, чтобы создать конечную точку для вывода записей"
+      ],
+      "Edit": [
+        "Изменить"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "Используйте это действие, чтобы создать конечную точку для редактирования записи"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "Используйте это действие, чтобы создать конечную точку для создания элементов таксономии"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "Используйте это действие, чтобы создать конечную точку для вывода элементов таксономии"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "Используйте это действие, чтобы создать конечную точку для создания пользователей"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "Используйте это действие, чтобы создать конечную точку для вывода пользователей"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "Используйте это действие, чтобы создать конечную точку для редактирования пользователей"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "Используйте это действие, чтобы создать конечную точку для добавления данных в любые пользовательские таблицы базы данных"
+      ],
+      "Delete": [
+        "Удалить"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "Используйте это действие, чтобы создать конечную точку для удаления данных из пользовательских таблиц базы данных"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "Используйте это действие, чтобы создать конечную точку для вывода данных из ваших пользовательских таблиц базы данных"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "Используйте это действие, чтобы создать конечную точку для редактирования данных из пользовательских таблиц базы данных"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "Это действие позволяет выполнять пользовательские SQL-запросы для вывода, обновления, создания или удаления записей в таблицах"
+      ],
+      "REST API call": [
+        "Вызов REST API"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "Тип конечной точки"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "Здесь задаётся основа вашей конечной точки. Этот параметр открывает функции, предназначенные для определённого вида конечных точек."
+      ],
+      "Posts": [
+        "Записи"
+      ],
+      "Taxonomies": [
+        "Таксономии"
+      ],
+      "Users": [
+        "Пользователи"
+      ],
+      "Custom Table": [
+        "Пользовательская таблица"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "Дополнительно"
+      ],
+      "Query Group": [
+        "Группа запроса"
+      ],
+      "Select a group": [
+        "Выберите группу"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "В этом разделе можно добавить к конечной точке один или несколько фильтров по произвольным полям. Задайте фиксированное значение или выберите уже определённый параметр."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "Если нужно сгруппировать условия, создайте группу запроса, а затем свяжите с ней метаполя."
+      ],
+      "Main relation type:": [
+        "Основной тип связи:"
+      ],
+      "Add custom field filter": [
+        "Добавить фильтр по произвольному полю"
+      ],
+      "Edit Custom Table": [
+        "Редактирование пользовательской таблицы"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Вы должны точно понимать, что делаете. Эта конечная точка позволяет обновлять как отдельные записи, так и целые диапазоны в любой таблице базы данных, даже в стандартных таблицах WordPress. Поэтому обратите особое внимание на раздел «Фильтры» и всегда делайте резервную копию базы данных."
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "Это действие следует использовать всякий раз, когда нужно изменить данные из пользовательской таблицы базы данных."
+      ],
+      "Should skip the first level on arrays": [
+        "Пропускать первый уровень массивов"
+      ],
+      "Select an order": [
+        "Выберите порядок"
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "В базовой версии ограничение на количество выводимых полей: %d. Приобретите Pro, чтобы выводить неограниченное число полей."
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "Включить/выключить весь маршрут"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "Вы используете базовую версию Rest Routes. Перейдите на Rest Routes Pro, чтобы открыть все мощные возможности!"
+      ],
+      "Save": [
+        "Сохранить"
+      ],
+      "Add new endpoint": [
+        "Добавить конечную точку"
+      ],
+      "Edit Post": [
+        "Редактировать запись"
+      ],
+      "Custom Parameters (%d)": [
+        "Пользовательские параметры (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "Задайте пользовательские параметры для конечной точки. С их помощью можно получать ввод конечного пользователя и использовать его в настройках конечной точки."
+      ],
+      "Add new parameter": [
+        "Добавить новый параметр"
+      ],
+      "Display Custom Table": [
+        "Вывод пользовательской таблицы"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "Это действие следует использовать всякий раз, когда нужно вывести данные из пользовательских таблиц базы данных."
+      ],
+      "cap": [
+        "права"
+      ],
+      "params:": [
+        "параметры:"
+      ],
+      "Namespace:": [
+        "Пространство имён:"
+      ],
+      "For example: v1/my-company": [
+        "Например: v1/my-company"
+      ],
+      "Route Name:": [
+        "Название маршрута:"
+      ],
+      "For example: products/list": [
+        "Например: products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "URL пользовательской конечной точки (после сохранения):"
+      ],
+      "Loading more options...": [
+        "Загрузка других вариантов..."
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "Добавляет новое поле в вывод пользовательской конечной точки. Это может быть произвольное поле, поле записи, поле пользовательской таблицы и т. д."
+      ],
+      "Request Header": [
+        "Заголовок запроса"
+      ],
+      "Header name": [
+        "Имя заголовка"
+      ],
+      "Request Headers": [
+        "Заголовки запроса"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "Здесь можно задать заголовки запроса. Если нужно передать заголовки аутентификации, сделайте это здесь."
+      ],
+      "Add a request header": [
+        "Добавить заголовок запроса"
+      ],
+      "Request Response": [
+        "Ответ запроса"
+      ],
+      "Normal Field": [
+        "Обычное поле"
+      ],
+      "Field Name": [
+        "Имя поля"
+      ],
+      "Field Value": [
+        "Значение поля"
+      ],
+      "Editing route: %s": [
+        "Редактирование маршрута: %s"
+      ],
+      "Adding new route": [
+        "Добавление нового маршрута"
+      ],
+      "Term name": [
+        "Название термина"
+      ],
+      "Term slug": [
+        "Ярлык термина"
+      ],
+      "Term description": [
+        "Описание термина"
+      ],
+      "Everyone is allowed": [
+        "Доступно всем"
+      ],
+      "Define the privacy": [
+        "Настройте приватность"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "Защищена ли эта конечная точка? Если да, выберите, кто может получить к ней доступ."
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "Учтите, что для управления аутентификацией понадобится сторонний плагин."
+      ],
+      "Basic Information": [
+        "Основная информация"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "Настройте основные параметры REST-запроса, например метод и тип аутентификации."
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "В этом разделе можно добавить к конечной точке один или несколько фильтров по пользовательским таксономиям. Задайте фиксированное значение или выберите уже определённый параметр."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "Если нужно сгруппировать условия, создайте группу запроса, а затем свяжите с ней элементы таксономии."
+      ],
+      "Add term filter": [
+        "Добавить фильтр по элементу"
+      ],
+      "Term group": [
+        "Группа термина"
+      ],
+      "Taxonomy ID": [
+        "ID таксономии"
+      ],
+      "Description": [
+        "Описание"
+      ],
+      "Pagination": [
+        "Пагинация"
+      ],
+      "Page number": [
+        "Номер страницы"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "Будет добавлен пользовательский параметр «page», с которым можно связать источник поля."
+      ],
+      "Add custom parameter": [
+        "Добавить пользовательский параметр"
+      ],
+      "The ID of the post you want to edit:": [
+        "ID записи, которую нужно отредактировать:"
+      ],
+      "The ID of the user you want to edit:": [
+        "ID пользователя, которого нужно отредактировать:"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "Базовая аутентификация"
+      ],
+      "User": [
+        "Пользователь"
+      ],
+      "Password": [
+        "Пароль"
+      ],
+      "Type the desired SQL query below": [
+        "Введите нужный SQL-запрос ниже"
+      ],
+      "Select a value": [
+        "Выберите значение"
+      ],
+      "Table": [
+        "Таблица"
+      ],
+      "Select a table": [
+        "Выберите таблицу"
+      ],
+      "Display Taxonomies": [
+        "Вывод таксономий"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "Это действие следует использовать всякий раз, когда нужно вывести элементы таксономий и их метаполя."
+      ],
+      "Filters (%d)": [
+        "Фильтры (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "Используйте этот раздел, чтобы уточнить, какие записи будут удалены:"
+      ],
+      "%s is required": [
+        "Поле «%s» обязательно"
+      ],
+      "Saved Successfully": [
+        "Успешно сохранено"
+      ],
+      "Route already exists!": [
+        "Такой маршрут уже существует!"
+      ],
+      "Limit & Offset": [
+        "Лимит и смещение"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "Используйте этот раздел, чтобы ограничить количество выводимых элементов (лимит) и пропустить часть элементов (смещение)."
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "Этот раздел также очень полезен, если нужно добавить к конечной точке постраничный вывод."
+      ],
+      "Offset": [
+        "Смещение"
+      ],
+      "Items Per Page": [
+        "Элементов на странице"
+      ],
+      "Page ID": [
+        "ID страницы"
+      ],
+      "Page name": [
+        "Имя страницы"
+      ],
+      "Post parent ID": [
+        "ID родительской записи"
+      ],
+      "Post parent ID NOT": [
+        "ID родительской записи НЕ"
+      ],
+      "Post ID NOT": [
+        "ID записи НЕ"
+      ],
+      "Author ID": [
+        "ID автора"
+      ],
+      "Author name": [
+        "Имя автора"
+      ],
+      "Author name NOT": [
+        "Имя автора НЕ"
+      ],
+      "Post search": [
+        "Поиск записей"
+      ],
+      "Post date exactly": [
+        "Точная дата записи"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "Значение: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "Параметр (YYYY-mm-dd)"
+      ],
+      "Post date before": [
+        "Дата записи до"
+      ],
+      "Post date after": [
+        "Дата записи после"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "В этом разделе можно добавить фильтр по одному или нескольким стандартным полям записи. Задайте фиксированное значение или используйте уже определённый параметр."
+      ],
+      "Select a filter type:": [
+        "Выберите тип фильтра:"
+      ],
+      "Post IDs": [
+        "ID записей"
+      ],
+      "Value (separated by comma)": [
+        "Значение (через запятую)"
+      ],
+      "Include term IDs": [
+        "Включить ID терминов"
+      ],
+      "Exclude term IDs": [
+        "Исключить ID терминов"
+      ],
+      "Term names": [
+        "Названия терминов"
+      ],
+      "Term slugs": [
+        "Ярлыки терминов"
+      ],
+      "Term taxonomy IDs": [
+        "ID таксономии терминов"
+      ],
+      "Hierarchical": [
+        "Иерархическая"
+      ],
+      "Search": [
+        "Поиск"
+      ],
+      "Name like": [
+        "Имя похоже"
+      ],
+      "Description like": [
+        "Описание похоже"
+      ],
+      "Child of": [
+        "Потомок"
+      ],
+      "Childless": [
+        "Без потомков"
+      ],
+      "Cache domain": [
+        "Домен кэша"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "В этом разделе можно добавить фильтр по одному или нескольким стандартным полям таксономии. Задайте фиксированное значение или используйте уже определённый параметр."
+      ],
+      "Create Entries on Custom Tables": [
+        "Создание записей в пользовательских таблицах"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "Это действие следует использовать всякий раз, когда нужно добавить данные в пользовательскую таблицу базы данных."
+      ],
+      "Any type": [
+        "Любой тип"
+      ],
+      "Number": [
+        "Число"
+      ],
+      "String": [
+        "Строка"
+      ],
+      "Boolean": [
+        "Логический"
+      ],
+      "Required?": [
+        "Обязательный?"
+      ],
+      "Default": [
+        "По умолчанию"
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "У вас есть пользовательские параметры, которые можно использовать в этом разделе. Везде, где вы видите слово «Источник», можно выбрать вариант «Пользовательский параметр», а затем один из своих параметров:"
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

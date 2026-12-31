@@ -4,17 +4,27 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class ColumnParser
 {
     public static function getColumns($fields, $request, $group)
     {
+        global $wpdb;
+
         $columns = self::buildColumns($fields, $request, $group);
 
         $columnsOutput = [];
-        foreach ($columns as $key => $val) {
-            $columnKey       = esc_sql($val['key']);
-            $columnValue     = esc_sql($val['value']);
-            $columnsOutput[] = "{$columnKey}='{$columnValue}'";
+        foreach ($columns as $val) {
+            if (! SqlIdentifier::isValid($val['key'])) {
+                continue;
+            }
+
+            $columnKey       = SqlIdentifier::quote($val['key']);
+            $columnValue     = $wpdb->prepare('%s', (string) $val['value']);
+            $columnsOutput[] = "{$columnKey}={$columnValue}";
         }
 
         return $columnsOutput;

@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "ja",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Value": [
+        "値"
+      ],
+      "Compare": [
+        "比較"
+      ],
+      "Select a comparison type": [
+        "比較方法を選択"
+      ],
+      "Select a parameter": [
+        "パラメーターを選択"
+      ],
+      "Post status": [
+        "投稿ステータス"
+      ],
+      "Post type": [
+        "投稿タイプ"
+      ],
+      "Hide empty": [
+        "空の項目を非表示"
+      ],
+      "Select an option": [
+        "オプションを選択"
+      ],
+      "Source": [
+        "ソース"
+      ],
+      "Select a source": [
+        "ソースを選択"
+      ],
+      "Parameter": [
+        "パラメーター"
+      ],
+      "Conditional Display": [
+        "条件付き表示"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "条件機能を使うには、カスタムパラメーターを 1 つ以上追加する必要があります"
+      ],
+      "Conditional Parameter": [
+        "条件パラメーター"
+      ],
+      "Conditional value": [
+        "条件の値"
+      ],
+      "Strip HTML tags": [
+        "HTML タグを除去"
+      ],
+      "Trim the text": [
+        "テキストを切り詰める"
+      ],
+      "Dynamic Value": [
+        "動的な値"
+      ],
+      "Select a dynamic field": [
+        "動的フィールドを選択"
+      ],
+      "Select a post type": [
+        "投稿タイプを選択"
+      ],
+      "Select a status": [
+        "ステータスを選択"
+      ],
+      "Roles": [
+        "ロール"
+      ],
+      "Select a role": [
+        "権限グループを選択"
+      ],
+      "Default Fields (%d)": [
+        "デフォルトフィールド (%d)"
+      ],
+      "Select a field": [
+        "フィールドを選択"
+      ],
+      "Post title": [
+        "投稿タイトル"
+      ],
+      "Post content": [
+        "投稿内容"
+      ],
+      "Post excerpt": [
+        "投稿の抜粋"
+      ],
+      "Post date": [
+        "投稿日"
+      ],
+      "Post password": [
+        "投稿パスワード"
+      ],
+      "Post parent": [
+        "親投稿"
+      ],
+      "Menu order": [
+        "メニュー順序"
+      ],
+      "Post author": [
+        "投稿者"
+      ],
+      "Field type": [
+        "フィールドタイプ"
+      ],
+      "Select a field type": [
+        "フィールドタイプを選択"
+      ],
+      "Add": [
+        "追加"
+      ],
+      "Endpoint Visibility": [
+        "エンドポイントの公開状態"
+      ],
+      "Switch on/off this particular endpoint": [
+        "このエンドポイントの有効/無効を切り替え"
+      ],
+      "Remove Endpoint": [
+        "エンドポイントを削除"
+      ],
+      "Fields to display in the output: (%d)": [
+        "出力に表示するフィールド: (%d)"
+      ],
+      "Add field": [
+        "フィールドを追加"
+      ],
+      "This is a dangerous endpoint type!": [
+        "これは危険なエンドポイントタイプです !"
+      ],
+      "Edit Custom Table": [
+        "カスタムテーブルを編集"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "操作内容を十分に理解した上で使用してください。このエンドポイントでは、WordPress のデフォルトテーブルを含むあらゆるデータベーステーブルで、単一または複数のエントリーを更新できます。特に「フィルター」セクションに注意し、必ずデータベースのバックアップを取ってください。"
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "カスタムデータベーステーブルのデータを編集する場合は、このアクションを使用してください。"
+      ],
+      "Custom Parameters (%d)": [
+        "カスタムパラメーター (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "エンドポイントのカスタムパラメーターを定義します。カスタムパラメーターを使うと、エンドユーザーの入力を受け取り、エンドポイントの設定で利用できます。"
+      ],
+      "Add new parameter": [
+        "新規パラメーターを追加"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "基本版で追加できるカスタムフィールドは %d 件までです。カスタムフィールドの絞り込みを無制限に追加するには Pro を入手してください。"
+      ],
+      "Create Taxonomies": [
+        "タクソノミーを作成"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "このエンドポイントを通じて、新しいタクソノミーとタームフィールドを作成する場合は、このアクションを使用します。"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Type": [
+        "タイプ"
+      ],
+      "Comment count": [
+        "コメント数"
+      ],
+      "Parent": [
+        "親"
+      ],
+      "Term ID": [
+        "ターム ID"
+      ],
+      "Name": [
+        "名前"
+      ],
+      "Slug": [
+        "スラッグ"
+      ],
+      "Count": [
+        "件数"
+      ],
+      "Fixed value": [
+        "固定値"
+      ],
+      "Custom Parameter": [
+        "カスタムパラメーター"
+      ],
+      "Dynamic": [
+        "動的"
+      ],
+      "Request body": [
+        "リクエスト本文"
+      ],
+      "Raw": [
+        "未加工"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "シリアライズ"
+      ],
+      "Current user: id": [
+        "現在のユーザー: ID"
+      ],
+      "Current user: login": [
+        "現在のユーザー: ログイン名"
+      ],
+      "Current user: email": [
+        "現在のユーザー: メールアドレス"
+      ],
+      "Current user: first name": [
+        "現在のユーザー: 名"
+      ],
+      "Current user: last name": [
+        "現在のユーザー: 姓"
+      ],
+      "Current user: display name": [
+        "現在のユーザー: 表示名"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "日付 (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "日付 (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "日付: 現在のタイムスタンプ"
+      ],
+      "Day: current day (d)": [
+        "日: 当日 (d)"
+      ],
+      "Day: current day text (D)": [
+        "日: 当日のテキスト表記 (D)"
+      ],
+      "Day (j)": [
+        "日 (j)"
+      ],
+      "Day (l)": [
+        "日 (l)"
+      ],
+      "Day (N)": [
+        "日 (N)"
+      ],
+      "Day (S)": [
+        "日 (S)"
+      ],
+      "Day (w)": [
+        "日 (w)"
+      ],
+      "Day (z)": [
+        "日 (z)"
+      ],
+      "Week (W)": [
+        "週 (W)"
+      ],
+      "Month (F)": [
+        "月 (F)"
+      ],
+      "Month (m)": [
+        "月 (m)"
+      ],
+      "Month (M)": [
+        "月 (M)"
+      ],
+      "Month (n)": [
+        "月 (n)"
+      ],
+      "Month (t)": [
+        "月 (t)"
+      ],
+      "Year (L)": [
+        "年 (L)"
+      ],
+      "Year (o)": [
+        "年 (o)"
+      ],
+      "Year (Y)": [
+        "年 (Y)"
+      ],
+      "Year (y)": [
+        "年 (y)"
+      ],
+      "Time (a)": [
+        "時刻 (a)"
+      ],
+      "Time (A)": [
+        "時刻 (A)"
+      ],
+      "Time (B)": [
+        "時刻 (B)"
+      ],
+      "Time (g)": [
+        "時刻 (g)"
+      ],
+      "Time (G)": [
+        "時刻 (G)"
+      ],
+      "Time (h)": [
+        "時刻 (h)"
+      ],
+      "Time (H)": [
+        "時刻 (H)"
+      ],
+      "Time (i)": [
+        "時刻 (i)"
+      ],
+      "Time (s)": [
+        "時刻 (s)"
+      ],
+      "Time (u)": [
+        "時刻 (u)"
+      ],
+      "Timezone (e)": [
+        "タイムゾーン (e)"
+      ],
+      "Timezone (I)": [
+        "タイムゾーン (I)"
+      ],
+      "Timezone (O)": [
+        "タイムゾーン (O)"
+      ],
+      "Timezone (P)": [
+        "タイムゾーン (P)"
+      ],
+      "Timezone (T)": [
+        "タイムゾーン (T)"
+      ],
+      "Timezone (u)": [
+        "タイムゾーン (u)"
+      ],
+      "Yes": [
+        "はい"
+      ],
+      "No": [
+        "いいえ"
+      ],
+      "Publish": [
+        "公開"
+      ],
+      "Draft": [
+        "下書き"
+      ],
+      "Future": [
+        "予約済み"
+      ],
+      "Pending": [
+        "レビュー待ち"
+      ],
+      "Private": [
+        "非公開"
+      ],
+      "Trash": [
+        "ゴミ箱"
+      ],
+      "Auto-Draft": [
+        "自動下書き"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User login": [
+        "ユーザーのログイン名"
+      ],
+      "User password": [
+        "ユーザーのパスワード"
+      ],
+      "User nicename": [
+        "ユーザーの nicename"
+      ],
+      "User email": [
+        "ユーザーのメールアドレス"
+      ],
+      "Equal to (=)": [
+        "等しい (=)"
+      ],
+      "Different (!=)": [
+        "等しくない (!=)"
+      ],
+      "Less than (<)": [
+        "より小さい (<)"
+      ],
+      "Greater than (>)": [
+        "より大きい (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "以上 (>=)"
+      ],
+      "Less or equal (<=)": [
+        "以下 (<=)"
+      ],
+      "Like": [
+        "部分一致 (LIKE)"
+      ],
+      "Not like": [
+        "部分一致しない (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "含まれない (NOT IN)"
+      ],
+      "Between": [
+        "範囲内 (BETWEEN)"
+      ],
+      "Not between": [
+        "範囲外 (NOT BETWEEN)"
+      ],
+      "Not exists": [
+        "存在しない"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "部分一致 (カンマ区切り)"
+      ],
+      "Not like (comma separated)": [
+        "部分一致しない (カンマ区切り)"
+      ],
+      "IN (comma separated)": [
+        "IN (カンマ区切り)"
+      ],
+      "Not in (comma separated)": [
+        "含まれない (カンマ区切り)"
+      ],
+      "In": [
+        "含まれる"
+      ],
+      "Numeric": [
+        "数値"
+      ],
+      "Binary": [
+        "バイナリ"
+      ],
+      "Character": [
+        "文字"
+      ],
+      "Date": [
+        "日付"
+      ],
+      "Date and time": [
+        "日付と時刻"
+      ],
+      "Decimal": [
+        "小数"
+      ],
+      "Signed": [
+        "符号付き"
+      ],
+      "Time": [
+        "時刻"
+      ],
+      "Unsigned": [
+        "符号なし"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "昇順 (ASC)"
+      ],
+      "DESC": [
+        "降順 (DESC)"
+      ],
+      "Author": [
+        "作成者"
+      ],
+      "Title": [
+        "タイトル"
+      ],
+      "Modified": [
+        "更新日"
+      ],
+      "Rand": [
+        "ランダム"
+      ],
+      "Relevance": [
+        "関連度"
+      ],
+      "Menu Order": [
+        "メニュー順"
+      ],
+      "Custom Field": [
+        "カスタムフィールド"
+      ],
+      "Term taxonomy ID": [
+        "タームタクソノミー ID"
+      ],
+      "Create Posts": [
+        "投稿を作成"
+      ],
+      "Everyone is allowed": [
+        "誰でもアクセス可能"
+      ],
+      "Define the privacy": [
+        "プライバシー設定"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "このエンドポイントを保護しますか ? 保護する場合は、アクセスできるユーザーを選択してください。"
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "認証処理を管理するには、サードパーティ製のプラグインが必要になることにご注意ください。"
+      ],
+      "Custom field": [
+        "カスタムフィールド"
+      ],
+      "Custom field name": [
+        "カスタムフィールド名"
+      ],
+      "Taxonomy": [
+        "タクソノミー"
+      ],
+      "Select a taxonomy": [
+        "タクソノミーを選択"
+      ],
+      "Post ID": [
+        "投稿 ID"
+      ],
+      "Post date GMT": [
+        "投稿日（GMT）"
+      ],
+      "Comment status": [
+        "コメント状態"
+      ],
+      "Ping status": [
+        "ピンバック状態"
+      ],
+      "Post name": [
+        "投稿スラッグ"
+      ],
+      "To ping": [
+        "ピンバック先"
+      ],
+      "Pinged": [
+        "ピンバック済み"
+      ],
+      "Post modified": [
+        "投稿更新日時"
+      ],
+      "Post modified GMT": [
+        "投稿更新日時（GMT）"
+      ],
+      "Post content filtered": [
+        "フィルタ済み投稿内容"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "パーマリンク"
+      ],
+      "Post mime type": [
+        "投稿のMIMEタイプ"
+      ],
+      "Post format": [
+        "投稿フォーマット"
+      ],
+      "Parent post: Post ID": [
+        "親投稿: 投稿ID"
+      ],
+      "Parent post: Post title": [
+        "親投稿: 投稿タイトル"
+      ],
+      "Parent post: Post author": [
+        "親投稿: 投稿者"
+      ],
+      "Parent post: Post date": [
+        "親投稿: 投稿日"
+      ],
+      "Parent post: Post date GMT": [
+        "親投稿: 投稿日（GMT）"
+      ],
+      "Parent post: Post content": [
+        "親投稿: 投稿内容"
+      ],
+      "Parent post: Post excerpt": [
+        "親投稿: 投稿の抜粋"
+      ],
+      "Parent post: Post status": [
+        "親投稿: 投稿ステータス"
+      ],
+      "Parent post: Comment status": [
+        "親投稿: コメント状態"
+      ],
+      "Parent post: Ping status": [
+        "親投稿: ピンバック状態"
+      ],
+      "Parent post: Post password": [
+        "親投稿: 投稿パスワード"
+      ],
+      "Parent post: Post name": [
+        "親投稿: 投稿スラッグ"
+      ],
+      "Parent post: To ping": [
+        "親投稿: ピンバック先"
+      ],
+      "Parent post: Pinged": [
+        "親投稿: ピンバック済み"
+      ],
+      "Parent post: Post modified": [
+        "親投稿: 投稿更新日時"
+      ],
+      "Parent post: Post modified GMT": [
+        "親投稿: 投稿更新日時（GMT）"
+      ],
+      "Parent post: Post content filtered": [
+        "親投稿: フィルタ済み投稿内容"
+      ],
+      "Parent post: Post parent": [
+        "親投稿: 親投稿"
+      ],
+      "Parent post: GUID": [
+        "親投稿: GUID"
+      ],
+      "Parent post: Permalink": [
+        "親投稿: パーマリンク"
+      ],
+      "Parent post: Menu order": [
+        "親投稿: メニュー順序"
+      ],
+      "Parent post: Post type": [
+        "親投稿: 投稿タイプ"
+      ],
+      "Parent post: Post mime type": [
+        "親投稿: 投稿のMIMEタイプ"
+      ],
+      "Parent post: Comment count": [
+        "親投稿: コメント数"
+      ],
+      "Parent post: Post format": [
+        "親投稿: 投稿フォーマット"
+      ],
+      "Parent post: Custom field": [
+        "親投稿: カスタムフィールド"
+      ],
+      "Custom field name display": [
+        "表示するカスタムフィールド名"
+      ],
+      "Custom field (Toolset Types)": [
+        "カスタムフィールド (Toolset Types)"
+      ],
+      "Format": [
+        "形式"
+      ],
+      "Fields": [
+        "フィールド"
+      ],
+      "Term fields (separated by comma)": [
+        "タームフィールド (カンマ区切り)"
+      ],
+      "Parent post: Taxonomy": [
+        "親投稿: タクソノミー"
+      ],
+      "Featured image": [
+        "アイキャッチ画像"
+      ],
+      "Attached images": [
+        "添付画像"
+      ],
+      "Attached audios": [
+        "添付音声"
+      ],
+      "Attached videos": [
+        "添付動画"
+      ],
+      "Parent post: Featured image": [
+        "親投稿: アイキャッチ画像"
+      ],
+      "Parent post: Attached images": [
+        "親投稿: 添付画像"
+      ],
+      "Parent post: Attached audios": [
+        "親投稿: 添付音声"
+      ],
+      "Parent post: Attached videos": [
+        "親投稿: 添付動画"
+      ],
+      "Term group": [
+        "タームグループ"
+      ],
+      "Taxonomy ID": [
+        "タクソノミーID"
+      ],
+      "Description": [
+        "説明"
+      ],
+      "Custom Fields (%d)": [
+        "カスタムフィールド (%d)"
+      ],
+      "Add custom field": [
+        "カスタムフィールドを追加"
+      ],
+      "Request Parameter": [
+        "リクエストパラメーター"
+      ],
+      "Parameter Name": [
+        "パラメーター名"
+      ],
+      "Request Parameters": [
+        "リクエストパラメーター"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "ここでは、リクエストと一緒に送信するカスタムクエリパラメーターを定義します。リクエスト URL を組み立てるために、必要な数だけリクエストパラメーターを追加してください。"
+      ],
+      "Add a request parameter": [
+        "リクエストパラメーターを追加"
+      ],
+      "Perform Custom External Requests": [
+        "カスタム外部リクエストを実行"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "独自のエンドポイントを通じて REST 呼び出しを実行する場合は、このアクションを使用します。特定の操作が完了したことをサードパーティのサービスに通知する必要がある場合に非常に便利です。"
+      ],
+      "Term": [
+        "ターム"
+      ],
+      "Taxonomies (%d)": [
+        "タクソノミー (%d)"
+      ],
+      "Query Group": [
+        "クエリグループ"
+      ],
+      "Select a group": [
+        "グループを選択"
+      ],
+      "Main relation type:": [
+        "主な関係タイプ:"
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "このセクションでは、エンドポイントにカスタムタクソノミーのフィルターを追加します。固定値を設定するか、定義済みのパラメーターを選択できます。"
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "条件をグループ化する必要がある場合は、クエリグループを作成してからタームを関連付けてください。"
+      ],
+      "Add term filter": [
+        "タームのフィルターを追加"
+      ],
+      "Display Custom Table": [
+        "カスタムテーブルを表示"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "カスタムデータベーステーブルのデータを出力する場合は、このアクションを使用してください。"
+      ],
+      "Select a method": [
+        "メソッドを選択"
+      ],
+      "Readable (GET)": [
+        "読み取り (GET)"
+      ],
+      "Creatable (POST)": [
+        "作成 (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "編集 (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "削除 (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "以下の利用可能なメソッドから 1 つ選択してください。HTTP メソッドについては、REST の適切な作法に従うようにしてください。"
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "このセクションで使用できるカスタムパラメーターがあります。「ソース」という項目がある箇所では、「カスタムパラメーター」を選択してから、次のいずれかのカスタムパラメーターを指定できます:"
+      ],
+      "Remove": [
+        "削除"
+      ],
+      "Add a filter": [
+        "フィルターを追加"
+      ],
+      "Post IDs": [
+        "投稿ID"
+      ],
+      "Value (separated by comma)": [
+        "値 (カンマ区切り)"
+      ],
+      "Include term IDs": [
+        "含めるタームID"
+      ],
+      "Exclude term IDs": [
+        "除外するタームID"
+      ],
+      "Term names": [
+        "ターム名"
+      ],
+      "Term slugs": [
+        "タームスラッグ"
+      ],
+      "Term taxonomy IDs": [
+        "タームタクソノミーID"
+      ],
+      "Hierarchical": [
+        "Hierarchical"
+      ],
+      "Search": [
+        "検索"
+      ],
+      "Name like": [
+        "名前の部分一致"
+      ],
+      "Description like": [
+        "説明の部分一致"
+      ],
+      "Child of": [
+        "子（親）"
+      ],
+      "Childless": [
+        "子なし"
+      ],
+      "Cache domain": [
+        "キャッシュドメイン"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "このセクションでは、タクソノミーのデフォルトフィールドに対するフィルターを追加します。固定値を設定するか、定義済みのパラメーターを使用できます。"
+      ],
+      "Display Posts Data": [
+        "投稿データを表示"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "投稿と投稿のカスタムフィールドを出力する場合は、このアクションを使用してください。"
+      ],
+      "Custom Field Name": [
+        "カスタムフィールド名"
+      ],
+      "Custom Field Value": [
+        "カスタムフィールドの値"
+      ],
+      "Add term": [
+        "タームを追加"
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "基本版で追加できる URL カスタムパラメーターは %d 件までです。URL カスタムパラメーターを無制限に追加するには Pro を入手してください。"
+      ],
+      "Request Body": [
+        "リクエスト本文"
+      ],
+      "Here you can compose the body of the request.": [
+        "ここではリクエストの本文を作成します。"
+      ],
+      "Add request body": [
+        "リクエスト本文を追加"
+      ],
+      "Do you to append it to already associated terms?": [
+        "すでに関連付けられているタームに追加しますか ?"
+      ],
+      "Table Selection": [
+        "テーブルの選択"
+      ],
+      "Select a database table:": [
+        "データベーステーブルを選択:"
+      ],
+      "cap": [
+        "権限"
+      ],
+      "params:": [
+        "パラメーター:"
+      ],
+      "%s is required": [
+        "%s は必須です"
+      ],
+      "Saved Successfully": [
+        "保存しました"
+      ],
+      "Route already exists!": [
+        "ルートはすでに存在します !"
+      ],
+      "Custom SQL Query": [
+        "カスタム SQL クエリ"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "操作内容を十分に理解した上で使用してください。このエンドポイントでは、WordPress のデフォルトテーブルを含むあらゆるデータベーステーブルで、単一または複数のエントリーを更新できます。誤ったクエリを使うとサイトがまったく使えなくなる可能性があるため、記述するクエリには十分注意してください。"
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "これは非常に高度なエンドポイントタイプです。エンドポイントで実行するカスタム SQL クエリを記述する開発者向けの機能です。カスタム SELECT クエリを記述した場合は、クエリの結果が返されます。"
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "操作内容がよくわからない場合は、別のエンドポイントタイプを選択してください。"
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "プレースホルダーを使うと、URL パラメーターをカスタム SQL クエリに埋め込めます。パラメーター名を % で囲んでください (例: ID = %post_id%)。post_id はエンドポイントのカスタム URL パラメーターです。"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "このエンドポイントを通じて、新しい投稿、タクソノミー、カスタムフィールドを作成する場合は、このアクションを使用します"
+      ],
+      "Create Users": [
+        "ユーザーを作成"
+      ],
+      "User role": [
+        "ユーザー権限グループ"
+      ],
+      "Create": [
+        "作成"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "投稿を作成するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Display": [
+        "表示"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "投稿を表示するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Edit": [
+        "編集"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "投稿を編集するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "タクソノミーのタームを作成するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "タクソノミーのタームを表示するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "ユーザーを作成するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "ユーザーを表示するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "ユーザーを編集するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "任意のカスタムデータベーステーブルにデータを挿入するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Delete": [
+        "削除"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "カスタムデータベーステーブルからデータを削除するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "カスタムデータベーステーブルのデータを表示するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "カスタムデータベーステーブルのデータを編集するエンドポイントを作る場合は、このアクションを使用します"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "このアクションでは、カスタム SQL クエリを実行して、テーブルのエントリーを表示、更新、作成、削除できます"
+      ],
+      "REST API call": [
+        "REST API 呼び出し"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "エンドポイントタイプ"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "ここではエンドポイントの中心となる動作を定義します。この選択によって、特定の種類のエンドポイント向けの機能が利用できるようになります。"
+      ],
+      "Posts": [
+        "投稿"
+      ],
+      "Taxonomies": [
+        "タクソノミー"
+      ],
+      "Users": [
+        "ユーザー"
+      ],
+      "Custom Table": [
+        "カスタムテーブル"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "高度な設定"
+      ],
+      "Display Taxonomies": [
+        "タクソノミーを表示"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "タクソノミーのタームとタームメタフィールドを出力する場合は、このアクションを使用してください。"
+      ],
+      "Request Header": [
+        "リクエストヘッダー"
+      ],
+      "Header name": [
+        "ヘッダー名"
+      ],
+      "Request Headers": [
+        "リクエストヘッダー"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "ここではリクエストのヘッダーを定義します。認証ヘッダーを渡す必要がある場合は、ここで指定してください。"
+      ],
+      "Add a request header": [
+        "リクエストヘッダーを追加"
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "カスタムエンドポイントの出力に新しいフィールドを追加します。カスタムフィールド、投稿フィールド、カスタムテーブルのフィールドなどを指定できます。"
+      ],
+      "Select a data type": [
+        "データ型を選択"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "このセクションでは、エンドポイントにカスタムフィールドのフィルターを追加します。固定値を設定するか、定義済みのパラメーターを選択できます。"
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "条件をグループ化する必要がある場合は、クエリグループを作成してからメタフィールドを関連付けてください。"
+      ],
+      "Add custom field filter": [
+        "カスタムフィールドのフィルターを追加"
+      ],
+      "Should skip the first level on arrays": [
+        "配列の最初の階層をスキップする"
+      ],
+      "Pagination": [
+        "ページ送り"
+      ],
+      "Page number": [
+        "ページ番号"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "\"page\" というカスタムパラメーターが追加されます。このカスタムパラメーターをフィールドのソースとして関連付けて使用できます。"
+      ],
+      "Add custom parameter": [
+        "カスタムパラメーターを追加"
+      ],
+      "Type to store": [
+        "保存するデータ型"
+      ],
+      "Select a column:": [
+        "カラムを選択:"
+      ],
+      "Add a column": [
+        "カラムを追加"
+      ],
+      "Columns (%d)": [
+        "カラム (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "このセクションでは、カスタムテーブルのカラムをどのように更新するかを定義します。"
+      ],
+      "Display Users": [
+        "ユーザーを表示"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "ユーザーとユーザーメタフィールドを出力する場合は、このアクションを使用してください。"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "このエンドポイントを通じて、投稿と、関連付けられたタクソノミーおよびカスタムフィールドを編集する場合は、このアクションを使用します"
+      ],
+      "Edit User": [
+        "ユーザーを編集"
+      ],
+      "Page ID": [
+        "ページID"
+      ],
+      "Page name": [
+        "ページ名"
+      ],
+      "Post parent ID": [
+        "親投稿ID"
+      ],
+      "Post parent ID NOT": [
+        "親投稿ID（除外）"
+      ],
+      "Post ID NOT": [
+        "投稿ID（除外）"
+      ],
+      "Author ID": [
+        "著者ID"
+      ],
+      "Author name": [
+        "著者名"
+      ],
+      "Author name NOT": [
+        "著者名（除外）"
+      ],
+      "Post search": [
+        "投稿検索"
+      ],
+      "Post date exactly": [
+        "投稿日の完全一致"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "値: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "パラメーター (YYYY-mm-dd)"
+      ],
+      "Post date before": [
+        "投稿日が指定日より前"
+      ],
+      "Post date after": [
+        "投稿日が指定日より後"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "このセクションでは、投稿のデフォルトフィールドに対するフィルターを追加します。固定値を設定するか、定義済みのパラメーターを使用できます。"
+      ],
+      "Select a filter type:": [
+        "フィルタータイプを選択:"
+      ],
+      "Group": [
+        "グループ"
+      ],
+      "Group name": [
+        "グループ名"
+      ],
+      "Relation": [
+        "関係"
+      ],
+      "Query Groups (%d)": [
+        "クエリグループ (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "クエリグループはメタフィールドをまとめるためのもので、入れ子になったクエリを作成できます。"
+      ],
+      "Add a group": [
+        "グループを追加"
+      ],
+      "Loading more options...": [
+        "オプションをさらに読み込んでいます..."
+      ],
+      "Method": [
+        "メソッド"
+      ],
+      "Namespace": [
+        "名前空間"
+      ],
+      "Route name": [
+        "ルート名"
+      ],
+      "User ID in": [
+        "ユーザーID（含む）"
+      ],
+      "Roles in": [
+        "ロール（含む）"
+      ],
+      "Blog ID": [
+        "ブログID"
+      ],
+      "Has Published Posts": [
+        "公開済み投稿あり"
+      ],
+      "User ID not in": [
+        "ユーザーID（除外）"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "このセクションでは、ユーザーのデフォルトフィールドに対するフィルターを追加します。固定値を設定するか、定義済みのパラメーターを使用できます。"
+      ],
+      "Request Response": [
+        "リクエスト応答"
+      ],
+      "Normal Field": [
+        "通常のフィールド"
+      ],
+      "Field Name": [
+        "フィールド名"
+      ],
+      "Field Value": [
+        "フィールドの値"
+      ],
+      "Edit Post": [
+        "投稿を編集"
+      ],
+      "Please choose a table first!": [
+        "先にテーブルを選択してください !"
+      ],
+      "Delete Custom Table": [
+        "カスタムテーブルから削除"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "操作内容を十分に理解した上で使用してください。このエンドポイントでは、WordPress のデフォルトテーブルを含むあらゆるデータベーステーブルから、単一または複数のエントリーを削除できます。特に「フィルター」セクションに注意し、必ずデータベースのバックアップを取ってください。"
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "カスタムデータベーステーブルからエントリーを削除する場合は、このアクションを使用してください。"
+      ],
+      "Basic Information": [
+        "基本情報"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "メソッドや認証タイプなど、REST リクエストの基本情報を設定します。"
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "ルート全体の有効/無効を切り替え"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "現在、Rest Routes の基本版をご利用中です。今すぐアップグレードして、Rest Routes Pro の強力な機能をすべて利用しましょう !"
+      ],
+      "Save": [
+        "保存"
+      ],
+      "Add new endpoint": [
+        "新規エンドポイントを追加"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "このセクションでは、テーブルのカラムにフィルターを追加してクエリを絞り込みます。"
+      ],
+      "Relation Type:": [
+        "関係タイプ:"
+      ],
+      "Order by": [
+        "並び替え基準"
+      ],
+      "Order": [
+        "並び順"
+      ],
+      "Filters (%d)": [
+        "フィルター (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "このセクションでは、削除するエントリーを絞り込みます:"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "このセクションでは、カスタムテーブルに追加する新しいエントリーのカラムに、どのように値を設定するかを定義します。"
+      ],
+      "Term name": [
+        "ターム名"
+      ],
+      "Term slug": [
+        "タームスラッグ"
+      ],
+      "Term description": [
+        "タームの説明"
+      ],
+      "Namespace:": [
+        "名前空間:"
+      ],
+      "For example: v1/my-company": [
+        "例: v1/my-company"
+      ],
+      "Route Name:": [
+        "ルート名:"
+      ],
+      "For example: products/list": [
+        "例: products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "カスタムエンドポイント URL (保存後):"
+      ],
+      "User Password": [
+        "ユーザーパスワード"
+      ],
+      "Any type": [
+        "すべてのタイプ"
+      ],
+      "Number": [
+        "数値"
+      ],
+      "String": [
+        "文字列"
+      ],
+      "Boolean": [
+        "真偽値"
+      ],
+      "Required?": [
+        "必須 ?"
+      ],
+      "Default": [
+        "デフォルト値"
+      ],
+      "User ID": [
+        "ユーザー ID"
+      ],
+      "User nice name": [
+        "ユーザーの nicename"
+      ],
+      "User URL": [
+        "ユーザー URL"
+      ],
+      "User registered": [
+        "ユーザー登録日時"
+      ],
+      "User status": [
+        "ユーザーステータス"
+      ],
+      "User display name": [
+        "ユーザーの表示名"
+      ],
+      "The ID of the post you want to edit:": [
+        "編集する投稿の ID:"
+      ],
+      "The ID of the user you want to edit:": [
+        "編集するユーザーの ID:"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "Basic 認証"
+      ],
+      "User": [
+        "ユーザー"
+      ],
+      "Password": [
+        "パスワード"
+      ],
+      "Type the desired SQL query below": [
+        "実行する SQL クエリを下に入力してください"
+      ],
+      "Select an order": [
+        "並び順を選択"
+      ],
+      "Select a value": [
+        "値を選択"
+      ],
+      "Table": [
+        "テーブル"
+      ],
+      "Select a table": [
+        "テーブルを選択"
+      ],
+      "Create Entries on Custom Tables": [
+        "カスタムテーブルにエントリーを作成"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "任意のカスタムデータベーステーブルにデータを挿入する場合は、このアクションを使用してください。"
+      ],
+      "Limit & Offset": [
+        "件数制限とオフセット"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "このセクションでは、表示する項目数の制限 (Limit) と、項目のスキップ (Offset) を設定します。"
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "このセクションは、エンドポイントにページ送りを追加する場合にも非常に便利です。"
+      ],
+      "Offset": [
+        "オフセット"
+      ],
+      "Items Per Page": [
+        "1 ページあたりの項目数"
+      ],
+      "Editing route: %s": [
+        "ルートを編集中: %s"
+      ],
+      "Adding new route": [
+        "新規ルートを追加中"
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "基本版で出力できるのは %d 件までです。フィールドを無制限に出力するには Pro を入手してください。"
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

@@ -4,14 +4,31 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
+use RestRoutes\Authoring\RouteRepository;
+use RestRoutes\Capabilities\ManageRoutes;
 use RestRoutes\Hooks\IHook;
+use RestRoutes\Schema\RouteSettingsValidator;
 
 class NewRoute extends \WP_REST_Controller implements IHook
 {
-    public function __construct()
-    {
-        $this->namespace = 'rest-routes/v2';
-        $this->rest_base = 'routes';
+    /** @var RouteSettingsValidator */
+    private $validator;
+
+    /** @var RouteRepository */
+    private $repository;
+
+    public function __construct(
+        ?RouteSettingsValidator $validator = null,
+        ?RouteRepository $repository = null
+    ) {
+        $this->namespace  = 'rest-routes/v2';
+        $this->rest_base  = 'routes';
+        $this->validator  = $validator ?: new RouteSettingsValidator();
+        $this->repository = $repository ?: new RouteRepository();
     }
 
     public function registerHooks()
@@ -75,20 +92,18 @@ class NewRoute extends \WP_REST_Controller implements IHook
 
     public function getItemsPermissionsCheck($request)
     {
-        return true;
+        return ManageRoutes::permissionOrError(
+            'rest_cannot_view_routes',
+            __('Sorry, you are not allowed to view routes.', 'rest-routes')
+        );
     }
 
     public function createItemPermissionsCheck($request)
     {
-        if (! current_user_can('manage_options')) {
-            return new \WP_Error(
-                'rest_cannot_create_route',
-                __('Sorry, you are not allowed to create new routes.'),
-                array('status' => rest_authorization_required_code())
-            );
-        }
-
-        return true;
+        return ManageRoutes::permissionOrError(
+            'rest_cannot_create_route',
+            __('Sorry, you are not allowed to create new routes.', 'rest-routes')
+        );
     }
 
     public function createItem($request)
@@ -96,58 +111,50 @@ class NewRoute extends \WP_REST_Controller implements IHook
         if (! empty($request['id'])) {
             return new \WP_Error(
                 'rest_route_exists',
-                __('Cannot create existing route.'),
+                __('Cannot create existing route.', 'rest-routes'),
                 array('status' => 400)
             );
         }
 
-        $rest_server = rest_get_server();
-        $settings    = $request->get_param('settings');
-        $route_name  = sprintf(
-            '/%s/%s',
-            $settings['namespace'],
-            $settings['routeName']
-        );
-
-        if ($request->get_param('routeId')) {
-            $saved_settings = get_post_meta(
-                $request->get_param('routeId'),
-                'rest_route_settings',
-                $settings
-            );
-            $saved_route    = '/' . $saved_settings['namespace'] . '/'
-                . $saved_settings['routeName'];
-
-            if (
-                isset($rest_server->get_routes()[$route_name])
-                && $route_name !== $saved_route
-            ) {
-                wp_send_json_error(array('message' => 'Route already exists'));
-            }
-
-            $route = wp_update_post(
+        $settings = $request->get_param('settings');
+        if (! is_array($settings)) {
+            wp_send_json_error(
                 array(
-                    'ID'          => $request->get_param('routeId'),
-                    'post_title'  => $route_name,
-                    'post_type'   => CustomRoutes::ROUTE_CPT,
-                    'post_status' => 'publish',
-                )
-            );
-        } else {
-            if (isset($rest_server->get_routes()[$route_name])) {
-                wp_send_json_error(array('message' => 'Route already exists'));
-            }
-
-            $route = wp_insert_post(
-                array(
-                    'post_title'  => $route_name,
-                    'post_type'   => CustomRoutes::ROUTE_CPT,
-                    'post_status' => 'publish',
+                    'message' => __('Invalid settings', 'rest-routes'),
                 )
             );
         }
 
-        update_post_meta($route, 'rest_route_settings', $settings);
-        wp_send_json_success(array('route_id' => $route));
+        $validated = $this->validator->validate($settings);
+        if (is_wp_error($validated)) {
+            wp_send_json_error(
+                array(
+                    'message' => $validated->get_error_message(),
+                    'errors'  => $validated->get_error_data()['errors'] ?? [],
+                )
+            );
+        }
+
+        $routeIdParam = $request->get_param('routeId');
+        if ($routeIdParam) {
+            $result = $this->repository->update(
+                (int) $routeIdParam,
+                $validated,
+                ['source' => 'admin_ui']
+            );
+        } else {
+            $result = $this->repository->create($validated, ['source' => 'admin_ui']);
+        }
+
+        if (is_wp_error($result)) {
+            wp_send_json_error(
+                array(
+                    'message' => $result->get_error_message(),
+                    'errors'  => $result->get_error_data()['errors'] ?? [],
+                )
+            );
+        }
+
+        wp_send_json_success(array('route_id' => $result['id']));
     }
 }

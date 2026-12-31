@@ -1,0 +1,3385 @@
+# Copyright (C) 2026 Rest Routes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rest Routes 5.6.0\n"
+"Report-Msgid-Bugs-To: https://www.restroutes.com\n"
+"POT-Creation-Date: 2026-12-31T08:32:30+00:00\n"
+"PO-Revision-Date: 2026-12-31 08:14+0000\n"
+"Last-Translator: Rest Routes\n"
+"Language-Team: Rest Routes\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: rest-routes\n"
+"X-Generator: rest-routes i18n-json-to-po\n"
+
+#. Plugin Name of the plugin
+#: rest-routes.php:3
+msgid "Rest Routes – Custom Endpoints for the REST API"
+msgstr "Rest Routes – Endpoint personalizzati per la REST API"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: rest-routes.php:4 rest-routes.php:7
+msgid "https://www.restroutes.com"
+msgstr "https://www.restroutes.com"
+
+#. Description of the plugin
+#: rest-routes.php:5
+msgid ""
+"Extend the WordPress REST API by creating unlimited advanced custom routes "
+"for your site."
+msgstr ""
+"Estendi la REST API di WordPress creando un numero illimitato di route "
+"personalizzate avanzate per il tuo sito."
+
+#. Author of the plugin
+#: rest-routes.php:6 includes/Hooks/Abilities/Registration.php:42
+#: includes/Hooks/Menu/Admin.php:35
+msgid "Rest Routes"
+msgstr "Rest Routes"
+
+#: includes/AI/Providers/AnthropicProvider.php:73
+msgid "Anthropic request failed."
+msgstr "Richiesta ad Anthropic non riuscita."
+
+#: includes/AI/Providers/AnthropicProvider.php:90
+#: includes/AI/Providers/OpenAIProvider.php:77
+#: includes/AI/Providers/OpenAIProvider.php:128
+msgid "The AI provider returned an empty response."
+msgstr "Il provider di IA ha restituito una risposta vuota."
+
+#: includes/AI/Providers/AnthropicProvider.php:102
+#: includes/AI/Providers/OpenAIProvider.php:174
+msgid "The AI provider returned invalid JSON."
+msgstr "Il provider di IA ha restituito un JSON non valido."
+
+#: includes/AI/Providers/OpenAIProvider.php:63
+#: includes/AI/Providers/OpenAIProvider.php:119
+msgid "OpenAI request failed."
+msgstr "Richiesta a OpenAI non riuscita."
+
+#: includes/AI/RouteGenerator.php:72
+msgid ""
+"You must consent to sending prompts and site context to your configured AI "
+"provider."
+msgstr ""
+"Devi acconsentire all'invio dei prompt e del contesto del sito al provider "
+"di IA configurato."
+
+#: includes/AI/RouteGenerator.php:85
+msgid "Configure an AI API key before generating routes."
+msgstr "Configura una API key per l'IA prima di generare le route."
+
+#: includes/AI/RouteGenerator.php:94
+msgid "AI generation rate limit exceeded. Try again later."
+msgstr "Limite di richieste di generazione con IA superato. Riprova più tardi."
+
+#: includes/AI/RouteGenerator.php:160
+msgid "AI generation failed after retries."
+msgstr "La generazione con IA non è riuscita dopo diversi tentativi."
+
+#: includes/Authoring/RouteRepository.php:80
+msgid "Route not found."
+msgstr "Route non trovata."
+
+#: includes/Authoring/RouteRepository.php:238
+msgid "A route with this namespace and name already exists."
+msgstr "Esiste già una route con questo namespace e nome."
+
+#: includes/Hooks/Abilities/Registration.php:43
+msgid "Author and validate custom REST API routes."
+msgstr "Crea e convalida route personalizzate della REST API."
+
+#: includes/Hooks/Abilities/Registration.php:63
+msgid "Get Rest Routes schema"
+msgstr "Ottieni lo schema di Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:64
+msgid "Returns the JSON Schema for rest_route_settings."
+msgstr "Restituisce il JSON Schema di rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:93
+msgid "Validate Rest Routes config"
+msgstr "Convalida la configurazione di Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:94
+msgid "Dry-run validation of a rest_route_settings object."
+msgstr "Convalida di prova (dry-run) di un oggetto rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:136
+msgid "List Rest Routes"
+msgstr "Elenca le route di Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:137
+msgid "List custom routes (id, namespace, routeName, enabled)."
+msgstr "Elenca le route personalizzate (id, namespace, routeName, enabled)."
+
+#: includes/Hooks/Abilities/Registration.php:159
+msgid "Get Rest Route"
+msgstr "Ottieni una route di Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:160
+msgid "Fetch full settings for a route by ID."
+msgstr "Recupera tutte le impostazioni di una route tramite ID."
+
+#: includes/Hooks/Abilities/Registration.php:189
+msgid "Get Rest Routes site context"
+msgstr "Ottieni il contesto del sito per Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:190
+msgid "Post types, taxonomies, and hints for route generation."
+msgstr ""
+"Tipi di contenuto, tassonomie e suggerimenti per la generazione delle route."
+
+#: includes/Hooks/Abilities/Registration.php:212
+msgid "Create Rest Route"
+msgstr "Crea route di Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:213
+msgid "Create a validated custom route from rest_route_settings JSON."
+msgstr ""
+"Crea una route personalizzata convalidata a partire dal JSON "
+"rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:247
+msgid "Update Rest Route"
+msgstr "Aggiorna route di Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:248
+msgid "Update a route with validated rest_route_settings JSON."
+msgstr "Aggiorna una route con un JSON rest_route_settings convalidato."
+
+#: includes/Hooks/CLI/Commands.php:113
+msgid "Valid."
+msgstr "Valido."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:159
+#, php-format
+msgid "Created route %d."
+msgstr "Route %d creata."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:194
+#, php-format
+msgid "Updated route %d."
+msgstr "Route %d aggiornata."
+
+#: includes/Hooks/CLI/Commands.php:209
+msgid "Missing capability rest_routes_manage_routes."
+msgstr "Manca il permesso rest_routes_manage_routes."
+
+#: includes/Hooks/CLI/Commands.php:231
+msgid "This command requires Rest Routes Pro."
+msgstr "Questo comando richiede Rest Routes Pro."
+
+#: includes/Hooks/CLI/Commands.php:244
+msgid "Pass --file=path/to/route.json"
+msgstr "Specifica --file=percorso/di/route.json"
+
+#. translators: %s: file path
+#: includes/Hooks/CLI/Commands.php:253
+#, php-format
+msgid "File is not readable: %s"
+msgstr "Il file non è leggibile: %s"
+
+#: includes/Hooks/CLI/Commands.php:262
+msgid "Invalid JSON in file."
+msgstr "JSON non valido nel file."
+
+#: includes/Hooks/Menu/Admin.php:32
+msgid "Rest Routes Pro"
+msgstr "Rest Routes Pro"
+
+#: includes/Hooks/Menu/Admin.php:56
+msgid "Rest Routes: Routes"
+msgstr "Rest Routes: Route"
+
+#: includes/Hooks/Menu/Admin.php:57
+msgid "Routes"
+msgstr "Route"
+
+#: includes/Hooks/Menu/Admin.php:67
+msgid "Rest Routes: Add New Route"
+msgstr "Rest Routes: Aggiungi nuova route"
+
+#: includes/Hooks/Menu/Admin.php:68 includes/Hooks/Menu/Admin.php:141
+#: includes/Hooks/PostType/Registration.php:29
+msgid "Add New Route"
+msgstr "Aggiungi nuova route"
+
+#: includes/Hooks/Menu/Admin.php:78 includes/Hooks/Menu/Admin.php:79
+msgid "Rest Routes: Edit Route"
+msgstr "Rest Routes: Modifica route"
+
+#. translators: %s: plugin name (Rest Routes or Rest Routes Pro).
+#: includes/Hooks/Menu/Admin.php:102
+#, php-format
+msgid "Welcome to %s"
+msgstr "Ti diamo il benvenuto in %s"
+
+#. translators: 1: documentation URL, 2: contact page URL.
+#: includes/Hooks/Menu/Admin.php:108
+#, php-format
+msgid ""
+"All the features are fully covered in our <a href=\"%1$s\" "
+"target=\"_blank\">Documentation</a>. If you need any further assistance you "
+"can reach us through the <a href=\"%2$s\" target=\"_blank\">Contact Us</a> "
+"page or writing to hello@restroutes.com."
+msgstr ""
+"Tutte le funzionalità sono descritte nel dettaglio nella nostra <a "
+"href=\"%1$s\" target=\"_blank\">Documentazione</a>. Se ti serve ulteriore "
+"assistenza, puoi contattarci tramite la pagina <a href=\"%2$s\" "
+"target=\"_blank\">Contattaci</a> o scrivendo a hello@restroutes.com."
+
+#. translators: %s: blog URL.
+#: includes/Hooks/Menu/Admin.php:121
+#, php-format
+msgid ""
+"Make sure to subscribe to <a href=\"%s\" target=\"_blank\">Our Blog</a> to "
+"receive hints, updates and announcements."
+msgstr ""
+"Ricordati di iscriverti al <a href=\"%s\" target=\"_blank\">nostro blog</a> "
+"per ricevere suggerimenti, aggiornamenti e annunci."
+
+#: includes/Hooks/Menu/Admin.php:136
+msgid "Manage your routes or create a fresh one."
+msgstr "Gestisci le tue route o creane una nuova."
+
+#: includes/Hooks/Menu/Admin.php:143
+msgid "My Routes"
+msgstr "Le mie route"
+
+#: includes/Hooks/Menu/Admin.php:147
+msgid "Front-end Developers"
+msgstr "Sviluppatori front-end"
+
+#: includes/Hooks/Menu/Admin.php:148
+msgid ""
+"If you are a WordPress front-end developer or a mobile developer that uses "
+"WordPress as a back-end service you would take a lot from Rest Routes. You "
+"can build your front-end applications using any framework of your choice "
+"(React, Vue, etc.) and then use Rest Routes to design the custom endpoints "
+"that they will consume without the need of touching PHP code for it."
+msgstr ""
+"Se sei uno sviluppatore front-end WordPress o uno sviluppatore mobile che "
+"usa WordPress come servizio back-end, Rest Routes ti sarà molto utile. Puoi "
+"realizzare le tue applicazioni front-end con il framework che preferisci "
+"(React, Vue, ecc.) e poi usare Rest Routes per progettare gli endpoint "
+"personalizzati che utilizzeranno, senza dover toccare codice PHP."
+
+#: includes/Hooks/Menu/Admin.php:158
+msgid "Integration with third-party APIs"
+msgstr "Integrazione con API di terze parti"
+
+#: includes/Hooks/Menu/Admin.php:159
+msgid ""
+"This plugin is recommended for you that is developing WordPress applications "
+"that need to communicate with external servers. You can easily build custom "
+"routes that will both expose data to the third-party server and populate "
+"data into your WordPress application database."
+msgstr ""
+"Questo plugin è consigliato se sviluppi applicazioni WordPress che devono "
+"comunicare con server esterni. Puoi creare facilmente route personalizzate "
+"che espongono dati al server di terze parti e inseriscono dati nel database "
+"della tua applicazione WordPress."
+
+#: includes/Hooks/Menu/Admin.php:167
+msgid "WordPress Headless Applications"
+msgstr "Applicazioni WordPress headless"
+
+#: includes/Hooks/Menu/Admin.php:168
+msgid ""
+"If you are simply using the WordPress as a back-end application, which means "
+"that you are not using anything related to the front-end of the WordPress, "
+"such as Themes, then this plugin is fully recommended for you. You can "
+"easily build custom routes that will let you expose your back-end data and "
+"also populate existing database tables."
+msgstr ""
+"Se usi WordPress semplicemente come applicazione back-end, cioè senza "
+"utilizzare nulla che riguardi il front-end di WordPress, come i temi, questo "
+"plugin è assolutamente consigliato. Puoi creare facilmente route "
+"personalizzate che espongono i dati del back-end e popolano anche tabelle "
+"esistenti del database."
+
+#: includes/Hooks/Menu/Admin.php:178
+msgid "Documentation & Help"
+msgstr "Documentazione e assistenza"
+
+#: includes/Hooks/Menu/Admin.php:183
+msgid "Using the Custom SQL Query endpoint type"
+msgstr "Usare il tipo di endpoint Query SQL personalizzata"
+
+#: includes/Hooks/Menu/Admin.php:188
+msgid ""
+"Showing custom post types / custom fields and filtering through URL parameter"
+msgstr ""
+"Mostrare tipi di contenuto personalizzati / campi personalizzati e filtrare "
+"tramite parametro URL"
+
+#: includes/Hooks/Menu/Admin.php:193
+msgid "Creating custom post types / custom fields"
+msgstr "Creare tipi di contenuto personalizzati / campi personalizzati"
+
+#: includes/Hooks/Menu/Admin.php:216
+msgid "Dashboard"
+msgstr "Bacheca"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:36
+#: includes/Hooks/Menu/AiBuilderPage.php:117
+#: includes/Hooks/Menu/AiBuilderPage.php:138
+msgid "AI Route Builder"
+msgstr "Generatore di route con IA"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:37
+msgid "AI Builder"
+msgstr "Generatore IA"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:88
+msgid "Request failed"
+msgstr "Richiesta non riuscita"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:89
+msgid "API key is saved (hidden). Enter a new key to replace it."
+msgstr ""
+"La API key è salvata (nascosta). Inserisci una nuova chiave per sostituirla."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:93
+msgid "No API key saved yet."
+msgstr "Nessuna API key ancora salvata."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:94
+msgid "Saving…"
+msgstr "Salvataggio…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:95
+msgid "Saved."
+msgstr "Salvato."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:96
+msgid "Generating…"
+msgstr "Generazione…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:97
+msgid "Preview ready."
+msgstr "Anteprima pronta."
+
+#. translators: %d: saved route post ID
+#: includes/Hooks/Menu/AiBuilderPage.php:99
+#, php-format
+msgid "Saved route #%d."
+msgstr "Route n. %d salvata."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:100
+msgid "enabled:"
+msgstr "attivata:"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:110
+msgid "You do not have permission to access this page."
+msgstr "Non hai i permessi per accedere a questa pagina."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:119
+msgid "The AI Route Builder is available in Rest Routes Pro."
+msgstr "Il Generatore di route con IA è disponibile in Rest Routes Pro."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:131
+msgid ""
+"GET published products, filter by category slug param, return title and "
+"featured image; require edit_posts"
+msgstr ""
+"GET dei prodotti pubblicati, filtra per il parametro slug della categoria, "
+"restituisci titolo e immagine in evidenza; richiedi edit_posts"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:142
+msgid ""
+"Describe the endpoint you want. Preview the validated JSON, then save. "
+"Custom SQL is never generated."
+msgstr ""
+"Descrivi l'endpoint che desideri. Visualizza l'anteprima del JSON "
+"convalidato, poi salva. Non viene mai generato SQL personalizzato."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:156
+msgid "Provider settings (BYO key)"
+msgstr "Impostazioni del provider (chiave BYO)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:161
+msgid ""
+"Keys are encrypted at rest and never sent back to the browser after save. "
+"Prompts go only to the provider you configure — Rest Routes does not host an "
+"LLM proxy."
+msgstr ""
+"Le chiavi sono archiviate in forma crittografata e, dopo il salvataggio, non "
+"vengono mai rinviate al browser. I prompt vengono inviati solo al provider "
+"che configuri: Rest Routes non ospita alcun proxy LLM."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:172
+msgid "Provider"
+msgstr "Provider"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:179
+msgid "OpenAI-compatible"
+msgstr "Compatibile con OpenAI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:186
+msgid "Anthropic"
+msgstr "Anthropic"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:194
+msgid "Model"
+msgstr "Modello"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:209
+msgid "Base URL (optional)"
+msgstr "URL di base (facoltativo)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:224
+msgid "API key"
+msgstr "API key"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:239
+msgid "Consent"
+msgstr "Consenso"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:246
+msgid ""
+"I understand prompts and site context (post types, taxonomies) will be sent "
+"to my configured AI provider."
+msgstr ""
+"Sono consapevole che i prompt e il contesto del sito (tipi di contenuto, "
+"tassonomie) saranno inviati al provider di IA configurato."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:262
+msgid "Save AI settings"
+msgstr "Salva impostazioni IA"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:269
+msgid "Build with AI"
+msgstr "Crea con l'IA"
+
+#. translators: %d: route ID
+#: includes/Hooks/Menu/AiBuilderPage.php:275
+#, php-format
+msgid ""
+"Iterating on route #%d. Clear the route ID below to create a new route "
+"instead."
+msgstr ""
+"Stai iterando sulla route n. %d. Svuota l'ID route qui sotto per creare una "
+"nuova route."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:287
+msgid "Existing route ID (optional)"
+msgstr "ID di una route esistente (facoltativo)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:302
+msgid "Describe the route"
+msgstr "Descrivi la route"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:317
+msgid "Generate preview"
+msgstr "Genera anteprima"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:322
+msgid "Preview"
+msgstr "Anteprima"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:327
+msgid "View JSON"
+msgstr "Visualizza JSON"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:337
+msgid "Save route"
+msgstr "Salva route"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:345
+msgid "Open in visual editor"
+msgstr "Apri nell'editor visuale"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:386
+msgid "Want help authoring this route?"
+msgstr "Vuoi aiuto per creare questa route?"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:388
+msgid "Edit with AI"
+msgstr "Modifica con l'IA"
+
+#: includes/Hooks/PostType/Registration.php:24
+msgctxt "post type general name"
+msgid "Routes"
+msgstr "Route"
+
+#: includes/Hooks/PostType/Registration.php:25
+msgctxt "post type singular name"
+msgid "Route"
+msgstr "Route"
+
+#: includes/Hooks/PostType/Registration.php:26
+msgctxt "admin menu"
+msgid "Routes"
+msgstr "Route"
+
+#: includes/Hooks/PostType/Registration.php:27
+msgctxt "add new on admin bar"
+msgid "Route"
+msgstr "Route"
+
+#: includes/Hooks/PostType/Registration.php:28
+msgctxt "book"
+msgid "Add New"
+msgstr "Aggiungi nuovo"
+
+#: includes/Hooks/PostType/Registration.php:30
+msgid "New Route"
+msgstr "Nuova route"
+
+#: includes/Hooks/PostType/Registration.php:31
+msgid "Edit Route"
+msgstr "Modifica route"
+
+#: includes/Hooks/PostType/Registration.php:32
+msgid "View Route"
+msgstr "Visualizza route"
+
+#: includes/Hooks/PostType/Registration.php:33
+msgid "All Routes"
+msgstr "Tutte le route"
+
+#: includes/Hooks/PostType/Registration.php:34
+msgid "Search Routes"
+msgstr "Cerca route"
+
+#: includes/Hooks/PostType/Registration.php:35
+msgid "Parent Routes:"
+msgstr "Route genitore:"
+
+#: includes/Hooks/PostType/Registration.php:36
+msgid "No routes found."
+msgstr "Nessuna route trovata."
+
+#: includes/Hooks/PostType/Registration.php:37
+msgid "No routes found in Trash."
+msgstr "Nessuna route trovata nel cestino."
+
+#: includes/Hooks/PostType/Registration.php:42
+msgid "Description."
+msgstr "Descrizione."
+
+#: includes/Hooks/PostType/RouteDuplication.php:42
+msgid "Duplicate this item"
+msgstr "Duplica questo elemento"
+
+#: includes/Hooks/PostType/RouteDuplication.php:43
+msgid "Duplicate"
+msgstr "Duplica"
+
+#: includes/Hooks/PostType/RouteDuplication.php:52
+msgid "Sorry, you are not allowed to duplicate routes."
+msgstr "Spiacenti, non hai i permessi per duplicare le route."
+
+#: includes/Hooks/PostType/RouteDuplication.php:61
+msgid "No post to duplicate has been supplied!"
+msgstr "Non è stato indicato alcun articolo da duplicare!"
+
+#: includes/Hooks/PostType/RouteDuplication.php:83
+msgid "Invalid route to duplicate."
+msgstr "Route da duplicare non valida."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:33
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:32
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:32
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:31
+#: includes/Hooks/REST/Actions/DeleteCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/DisplayCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:34
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:31
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:33
+msgid "Endpoint could not be found"
+msgstr "Impossibile trovare l'endpoint"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:44
+msgid ""
+"There was a problem while trying to insert a new entity. Please double-check "
+"your custom route settings and see if you are not missing something."
+msgstr ""
+"Si è verificato un problema durante l'inserimento di una nuova entità. "
+"Ricontrolla le impostazioni della route personalizzata e verifica che non "
+"manchi nulla."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:35
+#: includes/Hooks/REST/Actions/DisplayCustomTable/QueryBuilder.php:47
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:34
+msgid "Please choose a valid table."
+msgstr "Scegli una tabella valida."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:52
+msgid "Please provide at least one valid column to insert."
+msgstr "Specifica almeno una colonna valida da inserire."
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:45
+msgid "Post could not be created"
+msgstr "Impossibile creare l'articolo"
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:82
+msgid "Post created"
+msgstr "Articolo creato"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:54
+msgid "Taxonomy term could not be created"
+msgstr "Impossibile creare il termine della tassonomia"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:82
+msgid "Taxonomy created"
+msgstr "Tassonomia creata"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:48
+msgid "User could not be created"
+msgstr "Impossibile creare l'utente"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:68
+msgid "User created"
+msgstr "Utente creato"
+
+#: includes/Hooks/REST/Actions/CreateUsers/UserCreation.php:39
+msgid "Password is a required parameter"
+msgstr "La password è un parametro obbligatorio"
+
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:75
+msgid "Multiple SQL statements are not allowed."
+msgstr "Non sono consentite istruzioni SQL multiple."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:35
+msgid ""
+"You want to delete items from a custom table but forgot to choose a valid "
+"table."
+msgstr ""
+"Vuoi eliminare elementi da una tabella personalizzata, ma hai dimenticato di "
+"scegliere una tabella valida."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:49
+msgid "Delete requires at least one WHERE filter."
+msgstr "L'eliminazione richiede almeno un filtro WHERE."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:58
+msgid "No data has been updated"
+msgstr "Nessun dato è stato aggiornato"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:44
+msgid "Please provide at least one column to update."
+msgstr "Specifica almeno una colonna da aggiornare."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:56
+msgid "Update requires at least one WHERE filter."
+msgstr "L'aggiornamento richiede almeno un filtro WHERE."
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:46
+msgid "Post could not be updated"
+msgstr "Impossibile aggiornare l'articolo"
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:78
+msgid "Post updated"
+msgstr "Articolo aggiornato"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:43
+msgid "User could not be updated"
+msgstr "Impossibile aggiornare l'utente"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:63
+msgid "User updated"
+msgstr "Utente aggiornato"
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:56
+msgid "Invalid HTTP method configured for REST API call."
+msgstr "Metodo HTTP non valido configurato per la chiamata alla REST API."
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:64
+msgid "Invalid or disallowed outbound URL configured for REST API call."
+msgstr ""
+"URL in uscita non valido o non consentito configurato per la chiamata alla "
+"REST API."
+
+#: includes/Hooks/REST/AuthoringController.php:209
+msgid "Sorry, you are not allowed to manage Rest Routes."
+msgstr "Spiacenti, non hai i permessi per gestire Rest Routes."
+
+#: includes/Hooks/REST/AuthoringController.php:228
+msgid ""
+"Creating and updating routes via the authoring API requires Rest Routes Pro."
+msgstr ""
+"La creazione e l'aggiornamento delle route tramite l'API di creazione "
+"richiedono Rest Routes Pro."
+
+#: includes/Hooks/REST/AuthoringController.php:328
+msgid "Pass confirm=1 to apply updates via the authoring API."
+msgstr ""
+"Specifica confirm=1 per applicare gli aggiornamenti tramite l'API di "
+"creazione."
+
+#: includes/Hooks/REST/AuthoringController.php:429
+msgid "Prompt is required."
+msgstr "Il prompt è obbligatorio."
+
+#: includes/Hooks/REST/AuthoringController.php:496
+msgid "AI Builder requires Pro."
+msgstr "Il Generatore IA richiede la versione Pro."
+
+#: includes/Hooks/REST/CustomTables.php:92
+msgid "Sorry, you are not allowed to access custom table schema."
+msgstr ""
+"Spiacenti, non hai i permessi per accedere allo schema delle tabelle "
+"personalizzate."
+
+#: includes/Hooks/REST/NewRoute.php:97
+msgid "Sorry, you are not allowed to view routes."
+msgstr "Spiacenti, non hai i permessi per visualizzare le route."
+
+#: includes/Hooks/REST/NewRoute.php:105
+msgid "Sorry, you are not allowed to create new routes."
+msgstr "Spiacenti, non hai i permessi per creare nuove route."
+
+#: includes/Hooks/REST/NewRoute.php:114
+msgid "Cannot create existing route."
+msgstr "Impossibile creare una route già esistente."
+
+#: includes/Hooks/REST/NewRoute.php:123
+msgid "Invalid settings"
+msgstr "Impostazioni non valide"
+
+#: includes/Repository/CustomTable.php:103
+msgid "Invalid table name."
+msgstr "Nome tabella non valido."
+
+#: includes/Repository/CustomTable.php:113
+msgid "Table is not in the allowlist of known tables."
+msgstr "La tabella non è nell'elenco delle tabelle consentite."
+
+#: includes/Schema/RouteSettingsValidator.php:35
+msgid "Route settings must be an object."
+msgstr "Le impostazioni della route devono essere un oggetto."
+
+#: includes/Schema/RouteSettingsValidator.php:102
+msgid "Route settings failed schema validation."
+msgstr ""
+"Le impostazioni della route non hanno superato la convalida dello schema."
+
+#: assets/ai-builder/ai-builder.js:131
+msgid "cap"
+msgstr "permesso"
+
+#: assets/ai-builder/ai-builder.js:135
+msgid "params:"
+msgstr "parametri:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:14
+msgid "Namespace:"
+msgstr "Namespace:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:21
+msgid "For example: v1/my-company"
+msgstr "Ad esempio: v1/mia-azienda"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:25
+msgid "Route Name:"
+msgstr "Nome della route:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:32
+msgid "For example: products/list"
+msgstr "Ad esempio: prodotti/elenco"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:36
+msgid "Custom endpoint URL (after save):"
+msgstr "URL dell'endpoint personalizzato (dopo il salvataggio):"
+
+#. translators: %d: maximum custom field filters in free
+#: src/js/components/customRoute/ClassicCustomFieldsNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d Custom Field. Get "
+"Pro to add unlimited custom field filters."
+msgstr ""
+"Con la versione base puoi aggiungere solo %d campo personalizzato. Passa a "
+"Pro per aggiungere filtri illimitati sui campi personalizzati."
+
+#. translators: %d: maximum URL custom parameters in free
+#: src/js/components/customRoute/ClassicCustomParametersNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d URL custom "
+"parameter. Get Pro to add unlimited URL custom parameters."
+msgstr ""
+"Con la versione base puoi aggiungere solo %d parametro URL personalizzato. "
+"Passa a Pro per aggiungere parametri URL personalizzati illimitati."
+
+#. translators: %d: maximum output fields in free
+#: src/js/components/customRoute/ClassicOutputNotice.js:11
+msgid ""
+"Through the basic version you are limited to output only %d. Get Pro to "
+"output unlimited fields."
+msgstr ""
+"Con la versione base puoi mostrare solo %d. Passa a Pro per mostrare campi "
+"illimitati."
+
+#: src/js/components/customRoute/customRoute.js:177
+#: src/js/components/customRoute/customRoute.js:224
+msgid "createPost"
+msgstr "createPost"
+
+#: src/js/components/customRoute/customRoute.js:250
+#: src/js/components/customRoute/customRoute.js:258
+msgid "mainRelationType"
+msgstr "mainRelationType"
+
+#: src/js/components/customRoute/customRoute.js:284
+msgid "Switch on/off the whole route"
+msgstr "Attiva/disattiva l'intera route"
+
+#: src/js/components/customRoute/customRoute.js:295
+msgid ""
+"You are using a basic version of Rest Routes. Upgrade now for unlocking all "
+"the powerful features of Rest Routes Pro!"
+msgstr ""
+"Stai usando la versione base di Rest Routes. Passa subito alla versione "
+"superiore per sbloccare tutte le potenti funzionalità di Rest Routes Pro!"
+
+#: src/js/components/customRoute/customRoute.js:301
+msgid "Save"
+msgstr "Salva"
+
+#: src/js/components/customRoute/customRoute.js:302
+msgid "Add new endpoint"
+msgstr "Aggiungi nuovo endpoint"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:13
+#: src/js/components/customRoute/Endpoints/Action/Action.js:30
+#: src/js/components/customRoute/Endpoints/Action/Action.js:42
+#: src/js/components/customRoute/Endpoints/Action/Action.js:59
+msgid "Create"
+msgstr "Crea"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:15
+msgid "Use this action if you want to create an endpoint for creating a post"
+msgstr "Usa questa azione se vuoi creare un endpoint per creare un articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:18
+#: src/js/components/customRoute/Endpoints/Action/Action.js:35
+#: src/js/components/customRoute/Endpoints/Action/Action.js:47
+#: src/js/components/customRoute/Endpoints/Action/Action.js:69
+msgid "Display"
+msgstr "Mostra"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:20
+msgid "Use this action if you want to create an endpoint for displaying posts"
+msgstr "Usa questa azione se vuoi creare un endpoint per mostrare gli articoli"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:23
+#: src/js/components/customRoute/Endpoints/Action/Action.js:52
+#: src/js/components/customRoute/Endpoints/Action/Action.js:74
+msgid "Edit"
+msgstr "Modifica"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:25
+msgid "Use this action if you want to create an endpoint for editing a post"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per modificare un articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:32
+msgid ""
+"Use this action if you want to create an endpoint for creating taxonomy terms"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per creare termini di tassonomia"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:37
+msgid ""
+"Use this action if you want to create an endpoint for displaying taxonomy "
+"terms"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per mostrare i termini di "
+"tassonomia"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:44
+msgid "Use this action if you want to create an endpoint creating users"
+msgstr "Usa questa azione se vuoi creare un endpoint per creare utenti"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:49
+msgid "Use this action if you want to create an endpoint for displaying users"
+msgstr "Usa questa azione se vuoi creare un endpoint per mostrare gli utenti"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:54
+msgid "Use this action if you want to create an endpoint for editing users"
+msgstr "Usa questa azione se vuoi creare un endpoint per modificare gli utenti"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:61
+msgid ""
+"Use this action if you want to create an endpoint for inserting data into "
+"any custom database tables"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per inserire dati in qualsiasi "
+"tabella personalizzata del database"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:64
+msgid "Delete"
+msgstr "Elimina"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:66
+msgid ""
+"Use this action if you want to create an endpoint for deleting data from "
+"custom database tables"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per eliminare dati dalle "
+"tabelle personalizzate del database"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:71
+msgid ""
+"Use this action if you want to create an endpoint for displaying data from "
+"your custom database tables"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per mostrare i dati delle tue "
+"tabelle personalizzate del database"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:76
+#: src/js/components/customRoute/Endpoints/Action/Action.js:88
+msgid ""
+"Use this action if you want to create an endpoint for editing data from "
+"custom database tables"
+msgstr ""
+"Usa questa azione se vuoi creare un endpoint per modificare i dati delle "
+"tabelle personalizzate del database"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:81
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:50
+msgid "Custom SQL Query"
+msgstr "Query SQL personalizzata"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:83
+msgid ""
+"This action can be used to perform custom SQL queries to display, update, "
+"create or delete table entries"
+msgstr ""
+"Questa azione permette di eseguire query SQL personalizzate per mostrare, "
+"aggiornare, creare o eliminare voci delle tabelle"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:86
+msgid "REST API call"
+msgstr "Chiamata alla REST API"
+
+#. translators: 1: label, 2: value
+#: src/js/components/customRoute/Endpoints/Action/Action.js:109
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:126
+msgid "Endpoint Type"
+msgstr "Tipo di endpoint"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:128
+msgid ""
+"Here is where you define the heart of your endpoint. This option will unlock "
+"you features that are supposed to be used to a particular kind of endpoint."
+msgstr ""
+"Qui definisci il cuore del tuo endpoint. Questa opzione sblocca le "
+"funzionalità specifiche di ciascun tipo di endpoint."
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:130
+msgid "Posts"
+msgstr "Articoli"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:133
+msgid "Taxonomies"
+msgstr "Tassonomie"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:136
+msgid "Users"
+msgstr "Utenti"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:139
+msgid "Custom Table"
+msgstr "Tabella personalizzata"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:140
+#: src/js/components/customRoute/Endpoints/Action/Action.js:143
+msgid "(PRO)"
+msgstr "(PRO)"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:142
+msgid "Advanced"
+msgstr "Avanzate"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:13
+msgid "Create Entries on Custom Tables"
+msgstr "Crea voci in tabelle personalizzate"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to insert data into any custom "
+"database table."
+msgstr ""
+"Usa questa azione ogni volta che vuoi inserire dati in qualsiasi tabella "
+"personalizzata del database."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:60
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:74
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:146
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:192
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:201
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:233
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:251
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:269
+msgid "Value"
+msgstr "Valore"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:36
+msgid "Type to store"
+msgstr "Tipo da memorizzare"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:37
+msgid "Select a data type"
+msgstr "Seleziona un tipo di dato"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:45
+msgid "Default Fields (%d)"
+msgstr "Campi predefiniti (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for define how the columns of the new entry will be "
+"populated on your custom table."
+msgstr ""
+"Usa questa sezione per definire come verranno popolate le colonne della "
+"nuova voce nella tabella personalizzata."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:62
+msgid "Select a column:"
+msgstr "Seleziona una colonna:"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:41
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:108
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:228
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:69
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:78
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:63
+msgid "Select a field"
+msgstr "Seleziona un campo"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:75
+msgid "Add a column"
+msgstr "Aggiungi una colonna"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateData.js:11
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:14
+msgid "Create Posts"
+msgstr "Crea articoli"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:17
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:16
+msgid ""
+"Use this action if you want to create new posts through this particular "
+"endpoint, as well as taxonomies and custom fields"
+msgstr ""
+"Usa questa azione se vuoi creare nuovi articoli tramite questo endpoint, "
+"oltre a tassonomie e campi personalizzati"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:94
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:35
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:19
+msgid "Custom field"
+msgstr "Campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:120
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:42
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:423
+msgid "Custom field name"
+msgstr "Nome del campo personalizzato"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:37
+msgid "Custom Fields (%d)"
+msgstr "Campi personalizzati (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:42
+msgid "Add custom field"
+msgstr "Aggiungi campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:26
+msgid "Post title"
+msgstr "Titolo del post"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:26
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:32
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:27
+msgid "Post content"
+msgstr "Contenuto del post"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:28
+msgid "Post excerpt"
+msgstr "Riassunto del post"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:30
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:29
+msgid "Post date"
+msgstr "Data del post"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:30
+msgid "Post password"
+msgstr "Password del post"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:30
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:31
+msgid "Post parent"
+msgstr "Post genitore"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:31
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:47
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:32
+msgid "Menu order"
+msgstr "Ordine del menu"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:29
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:37
+msgid "Post author"
+msgstr "Autore dell'articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:39
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:38
+msgid "Field type"
+msgstr "Tipo di campo"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:39
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:155
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:191
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:50
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:40
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:49
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:39
+msgid "Select a field type"
+msgstr "Seleziona un tipo di campo"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:61
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:59
+msgid "Add"
+msgstr "Aggiungi"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:16
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:16
+msgid "Term"
+msgstr "Termine"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:134
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:143
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:179
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:27
+msgid "Taxonomy"
+msgstr "Tassonomia"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:144
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:180
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:28
+msgid "Select a taxonomy"
+msgstr "Seleziona una tassonomia"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:48
+msgid "Custom Field Name"
+msgstr "Nome del campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:55
+msgid "Custom Field Value"
+msgstr "Valore del campo personalizzato"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:52
+msgid "Taxonomies (%d)"
+msgstr "Tassonomie (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:70
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:60
+msgid "Add term"
+msgstr "Aggiungi termine"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:13
+msgid "Create Taxonomies"
+msgstr "Crea tassonomie"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:16
+msgid ""
+"Use this action if you want to create new taxonomies through this particular "
+"endpoint, as well as term fields."
+msgstr ""
+"Usa questa azione se vuoi creare nuove tassonomie tramite questo endpoint, "
+"oltre ai campi dei termini."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:25
+msgid "Term name"
+msgstr "Nome del termine"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:26
+msgid "Term slug"
+msgstr "Slug del termine"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:27
+msgid "Term description"
+msgstr "Descrizione del termine"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:13
+msgid "Create Users"
+msgstr "Crea utenti"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:16
+msgid "User role"
+msgstr "Ruolo utente"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:39
+msgid "User Password"
+msgstr "Password utente"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid "This is a dangerous endpoint type!"
+msgstr "Questo è un tipo di endpoint pericoloso!"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention to the query you are writing, you "
+"may turn your site completely unusable when using wrong queries."
+msgstr ""
+"Devi essere sicuro di ciò che stai facendo. Questo endpoint permette di "
+"aggiornare sia una singola voce sia un intervallo di voci di qualsiasi "
+"tabella del database, comprese quelle predefinite di WordPress. Presta "
+"quindi attenzione alla query che scrivi: con query errate puoi rendere il "
+"sito completamente inutilizzabile."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"This a very advanced endpoint type. It should be used by developers in order "
+"to write custom SQL queries that will be executed by the endpoint. If you "
+"write a custom SELECT query, the results of the query will be returned."
+msgstr ""
+"Questo è un tipo di endpoint molto avanzato. È pensato per gli sviluppatori "
+"che vogliono scrivere query SQL personalizzate eseguite dall'endpoint. Se "
+"scrivi una query SELECT personalizzata, verranno restituiti i risultati "
+"della query."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"If you don't know what you are doing, please choose another endpoint type."
+msgstr "Se non sai cosa stai facendo, scegli un altro tipo di endpoint."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:57
+msgid ""
+"You can use placeholders for replacing URL parameters into your custom SQL "
+"query. For this, you must wrap it with %, like ID = %post_id% - where "
+"post_id is your custom URL parameter for the endpoint."
+msgstr ""
+"Puoi usare dei segnaposto per inserire i parametri URL nella tua query SQL "
+"personalizzata. Per farlo, racchiudili tra %, come in ID = %post_id%, dove "
+"post_id è il tuo parametro URL personalizzato per l'endpoint."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:13
+msgid "Delete Custom Table"
+msgstr "Elimina da tabella personalizzata"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you delete "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"Devi essere sicuro di ciò che stai facendo. Questo endpoint permette di "
+"eliminare sia una singola voce sia un intervallo di voci di qualsiasi "
+"tabella del database, comprese quelle predefinite di WordPress. Presta "
+"quindi particolare attenzione alla sezione Filtri ed esegui sempre un backup "
+"del database."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to delete entries from a custom "
+"database table."
+msgstr ""
+"Usa questa azione ogni volta che vuoi eliminare voci da una tabella "
+"personalizzata del database."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:74
+msgid "Compare"
+msgstr "Confronto"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:75
+msgid "Select a comparison type"
+msgstr "Seleziona un tipo di confronto"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for refining your query by adding filters for the table "
+"columns."
+msgstr ""
+"Usa questa sezione per affinare la query aggiungendo filtri sulle colonne "
+"della tabella."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:64
+msgid "Relation Type:"
+msgstr "Tipo di relazione:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:78
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:55
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:514
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:528
+msgid "AND"
+msgstr "AND"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:79
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:56
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:518
+msgid "OR"
+msgstr "OR"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:85
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:117
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:74
+msgid "Add a filter"
+msgstr "Aggiungi un filtro"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:16
+msgid "Display Custom Table"
+msgstr "Mostra tabella personalizzata"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:19
+msgid ""
+"This action should be used whenever you want to output data from custom "
+"database tables."
+msgstr ""
+"Usa questa azione ogni volta che vuoi mostrare i dati di tabelle "
+"personalizzate del database."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:225
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:75
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:60
+msgid "Fields to display in the output: (%d)"
+msgstr "Campi da mostrare nell'output: (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:53
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:238
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:72
+msgid "Add field"
+msgstr "Aggiungi campo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:30
+msgid "Table Selection"
+msgstr "Selezione della tabella"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:32
+msgid "Select a database table:"
+msgstr "Seleziona una tabella del database:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:568
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:31
+msgid "Type"
+msgstr "Tipo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:54
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:50
+msgid "Query Group"
+msgstr "Gruppo di query"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:51
+msgid "Select a group"
+msgstr "Seleziona un gruppo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:70
+msgid ""
+"Use this section for adding one or more custom field filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"Usa questa sezione per aggiungere uno o più filtri sui campi personalizzati "
+"al tuo endpoint. Puoi impostare un valore fisso o scegliere un parametro già "
+"definito."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:72
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your meta fields."
+msgstr ""
+"Se devi raggruppare alcune condizioni, crea un Gruppo di query e poi collega "
+"i tuoi campi meta."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:53
+msgid "Main relation type:"
+msgstr "Tipo di relazione principale:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:83
+msgid "Add custom field filter"
+msgstr "Aggiungi filtro sul campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:14
+msgid "Post ID"
+msgstr "ID articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:29
+msgid "Page ID"
+msgstr "ID della pagina"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:30
+msgid "Page name"
+msgstr "Nome della pagina"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:31
+msgid "Post parent ID"
+msgstr "ID del post genitore"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:32
+msgid "Post parent ID NOT"
+msgstr "ID del post genitore NON"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:33
+msgid "Post ID NOT"
+msgstr "ID del post NON"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:34
+msgid "Author ID"
+msgstr "ID dell’autore"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:35
+msgid "Author name"
+msgstr "Nome dell’autore"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:36
+msgid "Author name NOT"
+msgstr "Nome dell’autore NON"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:37
+msgid "Post search"
+msgstr "Ricerca post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:40
+msgid "Post date exactly"
+msgstr "Data esatta dell'articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:61
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:79
+msgid "Value: (YYYY-mm-dd)"
+msgstr "Valore: (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:83
+msgid "Parameter (YYYY-mm-dd)"
+msgstr "Parametro (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:70
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:88
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:37
+msgid "Select a parameter"
+msgstr "Seleziona un parametro"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:58
+msgid "Post date before"
+msgstr "Data dell'articolo precedente a"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:76
+msgid "Post date after"
+msgstr "Data dell'articolo successiva a"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:102
+msgid ""
+"Use this section for adding a filter for one or more default post fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"Usa questa sezione per aggiungere un filtro su uno o più campi predefiniti "
+"degli articoli. Puoi impostare un valore fisso o usare un parametro già "
+"definito."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:106
+msgid "Select a filter type:"
+msgstr "Seleziona un tipo di filtro:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:18
+msgid "Display Posts Data"
+msgstr "Mostra dati degli articoli"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:21
+msgid ""
+"This action should be used whenever you want to output posts as well as post "
+"custom fields."
+msgstr ""
+"Usa questa azione ogni volta che vuoi mostrare gli articoli e i relativi "
+"campi personalizzati."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:34
+msgid "Limit & Offset"
+msgstr "Limite e offset"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:35
+msgid ""
+"Use this section for limiting (Limit) the number of items you want to "
+"display and for skipping (Offset) items."
+msgstr ""
+"Usa questa sezione per limitare (Limit) il numero di elementi da mostrare e "
+"per saltare (Offset) degli elementi."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:36
+msgid ""
+"This section is very useful also in case you want to add pagination to your "
+"endpoint."
+msgstr ""
+"Questa sezione è molto utile anche se vuoi aggiungere la paginazione al tuo "
+"endpoint."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:40
+msgid "Offset"
+msgstr "Offset"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:48
+msgid "Items Per Page"
+msgstr "Elementi per pagina"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:237
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:415
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:524
+#: src/js/store/reducers/subFields.js:99
+msgid "Order by"
+msgstr "Ordina per"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:216
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:301
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:394
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:503
+#: src/js/store/reducers/subFields.js:78
+msgid "Order"
+msgstr "Ordine"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:31
+msgid "Post date GMT"
+msgstr "Data del post (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:242
+msgid "Post status"
+msgstr "Stato dell'articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:35
+msgid "Comment status"
+msgstr "Stato dei commenti"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:36
+msgid "Ping status"
+msgstr "Stato dei ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:38
+msgid "Post name"
+msgstr "Nome del post (slug)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:39
+msgid "To ping"
+msgstr "Da pingare"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:40
+msgid "Pinged"
+msgstr "Pingati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:41
+msgid "Post modified"
+msgstr "Post modificato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:42
+msgid "Post modified GMT"
+msgstr "Post modificato (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:43
+msgid "Post content filtered"
+msgstr "Contenuto del post filtrato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:45
+msgid "GUID"
+msgstr "GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:46
+msgid "Permalink"
+msgstr "Permalink"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:224
+msgid "Post type"
+msgstr "Tipo di contenuto"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:49
+msgid "Post mime type"
+msgstr "Tipo MIME del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:50
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:588
+msgid "Comment count"
+msgstr "Numero di commenti"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:51
+msgid "Post format"
+msgstr "Formato del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:53
+msgid "Parent post: Post ID"
+msgstr "Post genitore: ID del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:54
+msgid "Parent post: Post title"
+msgstr "Post genitore: Titolo del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:55
+msgid "Parent post: Post author"
+msgstr "Post genitore: Autore del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:56
+msgid "Parent post: Post date"
+msgstr "Post genitore: Data del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:57
+msgid "Parent post: Post date GMT"
+msgstr "Post genitore: Data del post (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:58
+msgid "Parent post: Post content"
+msgstr "Post genitore: Contenuto del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:59
+msgid "Parent post: Post excerpt"
+msgstr "Post genitore: Riassunto del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:60
+msgid "Parent post: Post status"
+msgstr "Post genitore: Stato del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:61
+msgid "Parent post: Comment status"
+msgstr "Post genitore: Stato dei commenti"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:62
+msgid "Parent post: Ping status"
+msgstr "Post genitore: Stato dei ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:63
+msgid "Parent post: Post password"
+msgstr "Post genitore: Password del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:64
+msgid "Parent post: Post name"
+msgstr "Post genitore: Nome del post (slug)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:65
+msgid "Parent post: To ping"
+msgstr "Post genitore: Da pingare"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:66
+msgid "Parent post: Pinged"
+msgstr "Post genitore: Pingati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:67
+msgid "Parent post: Post modified"
+msgstr "Post genitore: Post modificato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:68
+msgid "Parent post: Post modified GMT"
+msgstr "Post genitore: Post modificato (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:69
+msgid "Parent post: Post content filtered"
+msgstr "Post genitore: Contenuto del post filtrato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:70
+msgid "Parent post: Post parent"
+msgstr "Post genitore: Post genitore"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:71
+msgid "Parent post: GUID"
+msgstr "Post genitore: GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:72
+msgid "Parent post: Permalink"
+msgstr "Post genitore: Permalink"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:73
+msgid "Parent post: Menu order"
+msgstr "Post genitore: Ordine del menu"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:74
+msgid "Parent post: Post type"
+msgstr "Post genitore: Tipo di post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:75
+msgid "Parent post: Post mime type"
+msgstr "Post genitore: Tipo MIME del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:76
+msgid "Parent post: Comment count"
+msgstr "Post genitore: Numero di commenti"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:77
+msgid "Parent post: Post format"
+msgstr "Post genitore: Formato del post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:81
+msgid "Parent post: Custom field"
+msgstr "Articolo genitore: campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:107
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:49
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:48
+msgid "Custom field name display"
+msgstr "Nome visualizzato del campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:114
+msgid "Custom field (Toolset Types)"
+msgstr "Campo personalizzato (Toolset Types)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:127
+msgid "Format"
+msgstr "Formato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:154
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:190
+msgid "Fields"
+msgstr "Campi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:162
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:198
+msgid "Term fields (separated by comma)"
+msgstr "Campi del termine (separati da virgola)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:170
+msgid "Parent post: Taxonomy"
+msgstr "Articolo genitore: tassonomia"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:204
+msgid "Featured image"
+msgstr "Immagine in evidenza"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:205
+msgid "Attached images"
+msgstr "Immagini allegate"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:206
+msgid "Attached audios"
+msgstr "Audio allegati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:207
+msgid "Attached videos"
+msgstr "Video allegati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:209
+msgid "Parent post: Featured image"
+msgstr "Post genitore: Immagine in evidenza"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:210
+msgid "Parent post: Attached images"
+msgstr "Post genitore: Immagini allegate"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:211
+msgid "Parent post: Attached audios"
+msgstr "Post genitore: Audio allegati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:212
+msgid "Parent post: Attached videos"
+msgstr "Post genitore: Video allegati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:24
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:195
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:280
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:373
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:482
+msgid "Pagination"
+msgstr "Paginazione"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:27
+msgid "Page number"
+msgstr "Numero di pagina"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:36
+msgid ""
+"This will add a custom parameter called \"page\" that can be used by you to "
+"connect the field source with this custom parameter."
+msgstr ""
+"Verrà aggiunto un parametro personalizzato chiamato \"page\", che potrai "
+"usare per collegare l'origine del campo a questo parametro."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:44
+msgid "Add custom parameter"
+msgstr "Aggiungi parametro personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:32
+msgid "Group"
+msgstr "Gruppo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:40
+msgid "Group name"
+msgstr "Nome del gruppo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:49
+msgid "Relation"
+msgstr "Relazione"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:62
+msgid "Query Groups (%d)"
+msgstr "Gruppi di query (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:64
+msgid ""
+"Query Groups are used for grouping meta fields, so you can have nested query "
+"levels."
+msgstr ""
+"I Gruppi di query servono a raggruppare i campi meta, così da avere livelli "
+"di query annidati."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:67
+msgid "Add a group"
+msgstr "Aggiungi un gruppo"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:67
+msgid ""
+"Use this section for adding one or more custom taxonomy filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"Usa questa sezione per aggiungere uno o più filtri sulle tassonomie "
+"personalizzate al tuo endpoint. Puoi impostare un valore fisso o scegliere "
+"un parametro già definito."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:69
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your terms."
+msgstr ""
+"Se devi raggruppare alcune condizioni, crea un Gruppo di query e poi collega "
+"i tuoi termini."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:80
+msgid "Add term filter"
+msgstr "Aggiungi filtro sul termine"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+msgid "Post IDs"
+msgstr "ID dei post"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Value (separated by comma)"
+msgstr "Valore (separato da virgola)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:113
+msgid "Hide empty"
+msgstr "Nascondi vuoti"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+msgid "Include term IDs"
+msgstr "Includi ID dei termini"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+msgid "Exclude term IDs"
+msgstr "Escludi ID dei termini"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+msgid "Term names"
+msgstr "Nomi dei termini"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+msgid "Term slugs"
+msgstr "Slug dei termini"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Term taxonomy IDs"
+msgstr "ID tassonomia dei termini"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:50
+msgid "Hierarchical"
+msgstr "Gerarchica"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:51
+msgid "Search"
+msgstr "Cerca"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:52
+msgid "Name like"
+msgstr "Nome simile"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:53
+msgid "Description like"
+msgstr "Descrizione simile"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:54
+msgid "Child of"
+msgstr "Figlio di"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:580
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:626
+msgid "Parent"
+msgstr "Genitore"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:56
+msgid "Childless"
+msgstr "Senza figli"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:57
+msgid "Cache domain"
+msgstr "Dominio della cache"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:68
+msgid ""
+"Use this section for adding a filter for one or more default taxonomy "
+"fields. You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"Usa questa sezione per aggiungere un filtro su uno o più campi predefiniti "
+"delle tassonomie. Puoi impostare un valore fisso o usare un parametro già "
+"definito."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:17
+msgid "Display Taxonomies"
+msgstr "Mostra tassonomie"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:20
+msgid ""
+"This action should be used whenever you want to output term taxonomies as "
+"well as term meta fields."
+msgstr ""
+"Usa questa azione ogni volta che vuoi mostrare i termini delle tassonomie e "
+"i relativi campi meta."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:26
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:274
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:606
+msgid "Term ID"
+msgstr "ID del termine"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:278
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:292
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:564
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:610
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:30
+msgid "Name"
+msgstr "Nome"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:282
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:614
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:622
+msgid "Slug"
+msgstr "Slug"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:29
+msgid "Term group"
+msgstr "Gruppo del termine"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:30
+msgid "Taxonomy ID"
+msgstr "ID tassonomia"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:31
+msgid "Description"
+msgstr "Descrizione"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:618
+msgid "Count"
+msgstr "Conteggio"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:29
+msgid "User ID in"
+msgstr "ID utente in"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:37
+msgid "Roles in"
+msgstr "Ruoli in"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:38
+msgid "Blog ID"
+msgstr "ID del blog"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:39
+msgid "Has Published Posts"
+msgstr "Ha post pubblicati"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:40
+msgid "User ID not in"
+msgstr "ID utente non in"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:50
+msgid ""
+"Use this section for adding a filter for one or more default user fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"Usa questa sezione per aggiungere un filtro su uno o più campi predefiniti "
+"degli utenti. Puoi impostare un valore fisso o usare un parametro già "
+"definito."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:17
+msgid "Display Users"
+msgstr "Mostra utenti"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:20
+msgid ""
+"This action should be used whenever you want to output users as well as user "
+"meta fields."
+msgstr ""
+"Usa questa azione ogni volta che vuoi mostrare gli utenti e i relativi campi "
+"meta."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:58
+msgid "Should skip the first level on arrays"
+msgstr "Salta il primo livello negli array"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:59
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:102
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:114
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:129
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:186
+msgid "Select an option"
+msgstr "Seleziona un'opzione"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:57
+msgid "Columns (%d)"
+msgstr "Colonne (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:59
+msgid ""
+"Use this section for define how the columns of the custom table will be "
+"updated."
+msgstr ""
+"Usa questa sezione per definire come verranno aggiornate le colonne della "
+"tabella personalizzata."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:14
+msgid "Edit Custom Table"
+msgstr "Modifica tabella personalizzata"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"Devi essere sicuro di ciò che stai facendo. Questo endpoint permette di "
+"aggiornare sia una singola voce sia un intervallo di voci di qualsiasi "
+"tabella del database, comprese quelle predefinite di WordPress. Presta "
+"quindi particolare attenzione alla sezione Filtri ed esegui sempre un backup "
+"del database."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:17
+msgid ""
+"This action should be used whenever you want to edit data from a custom "
+"database table."
+msgstr ""
+"Usa questa azione ogni volta che vuoi modificare i dati di una tabella "
+"personalizzata del database."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:47
+msgid "Filters (%d)"
+msgstr "Filtri (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:49
+msgid "Use this section for refining the entries that will be deleted:"
+msgstr "Usa questa sezione per affinare le voci che verranno eliminate:"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:14
+msgid "Edit Post"
+msgstr "Modifica articolo"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:16
+msgid ""
+"Use this action if you want to edit a post through this particular endpoint, "
+"as well as attached taxonomies and custom fields"
+msgstr ""
+"Usa questa azione se vuoi modificare un articolo tramite questo endpoint, "
+"oltre alle tassonomie e ai campi personalizzati associati"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:54
+msgid "Do you to append it to already associated terms?"
+msgstr "Vuoi aggiungerlo ai termini già associati?"
+
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:13
+msgid "Edit User"
+msgstr "Modifica utente"
+
+#: src/js/components/customRoute/Endpoints/Action/Field.js:101
+msgid "Loading more options..."
+msgstr "Caricamento di altre opzioni..."
+
+#: src/js/components/customRoute/Endpoints/Action/FieldGroups.js:87
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:39
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:23
+msgid "Basic Information"
+msgstr "Informazioni di base"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:24
+msgid ""
+"Configure the basic information of the REST request, such as method and "
+"authentication type."
+msgstr ""
+"Configura le informazioni di base della richiesta REST, come il metodo e il "
+"tipo di autenticazione."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:17
+msgid "Request Header"
+msgstr "Header della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:23
+msgid "Header name"
+msgstr "Nome dell'header"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:39
+msgid "Request Headers"
+msgstr "Header della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:40
+msgid ""
+"Here you can define headers for your request. If you need to pass "
+"authentication headers then here is the place."
+msgstr ""
+"Qui puoi definire gli header della richiesta. Se devi passare header di "
+"autenticazione, questo è il posto giusto."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:45
+msgid "Add a request header"
+msgstr "Aggiungi un header alla richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:23
+msgid "Request Response"
+msgstr "Risposta della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:26
+msgid "Normal Field"
+msgstr "Campo normale"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:32
+msgid "Field Name"
+msgstr "Nome del campo"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:39
+msgid "Field Value"
+msgstr "Valore del campo"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:16
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:22
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:36
+msgid "Request Body"
+msgstr "Corpo della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:37
+msgid "Here you can compose the body of the request."
+msgstr "Qui puoi comporre il corpo della richiesta."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:42
+msgid "Add request body"
+msgstr "Aggiungi corpo della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:17
+msgid "Request Parameter"
+msgstr "Parametro della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:23
+msgid "Parameter Name"
+msgstr "Nome del parametro"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:38
+msgid "Request Parameters"
+msgstr "Parametri della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:39
+msgid ""
+"Here you should define custom query parameters you want to send along with "
+"the request. For this, you should add as many Request Parameters as you wish "
+"in order to compose request URL."
+msgstr ""
+"Qui devi definire i parametri di query personalizzati da inviare insieme "
+"alla richiesta. Aggiungi tutti i Parametri della richiesta che desideri per "
+"comporre l'URL della richiesta."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:44
+msgid "Add a request parameter"
+msgstr "Aggiungi un parametro alla richiesta"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:18
+msgid "Perform Custom External Requests"
+msgstr "Esegui richieste esterne personalizzate"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:21
+msgid ""
+"Use this action if you want to perform a REST call through your own "
+"endpoint. This can be very handy when you need to notify a third party "
+"service when certain action is done."
+msgstr ""
+"Usa questa azione se vuoi eseguire una chiamata REST tramite un tuo "
+"endpoint. È molto comodo quando devi notificare un servizio di terze parti "
+"al termine di una determinata azione."
+
+#: src/js/components/customRoute/Endpoints/CustomTableNotice.js:8
+msgid "Please choose a table first!"
+msgstr "Scegli prima una tabella!"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:27
+msgid "Fixed value"
+msgstr "Valore fisso"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:12
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:30
+msgid "Custom Parameter"
+msgstr "Parametro personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:17
+msgid "Dynamic"
+msgstr "Dinamico"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:21
+msgid "Request body"
+msgstr "Corpo della richiesta"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:37
+msgid "Raw"
+msgstr "Non elaborato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:41
+msgid "JSON"
+msgstr "JSON"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:45
+msgid "Serialized"
+msgstr "Serializzato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:51
+msgid "Current user: id"
+msgstr "Utente attuale: ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:55
+msgid "Current user: login"
+msgstr "Utente attuale: nome utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:59
+msgid "Current user: email"
+msgstr "Utente attuale: email"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:63
+msgid "Current user: first name"
+msgstr "Utente attuale: nome"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:67
+msgid "Current user: last name"
+msgstr "Utente attuale: cognome"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:71
+msgid "Current user: display name"
+msgstr "Utente attuale: nome visualizzato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:75
+msgid "Date (YYYY-mm-dd)"
+msgstr "Data (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:79
+msgid "Date (YYYY-mm-dd hh:mm:ss)"
+msgstr "Data (YYYY-mm-dd hh:mm:ss)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:83
+msgid "Date: current timestamp"
+msgstr "Data: timestamp attuale"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:87
+msgid "Day: current day (d)"
+msgstr "Giorno: giorno corrente (d)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:91
+msgid "Day: current day text (D)"
+msgstr "Giorno: nome del giorno corrente (D)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:95
+msgid "Day (j)"
+msgstr "Giorno (j)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:99
+msgid "Day (l)"
+msgstr "Giorno (l)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:103
+msgid "Day (N)"
+msgstr "Giorno (N)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:107
+msgid "Day (S)"
+msgstr "Giorno (S)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:111
+msgid "Day (w)"
+msgstr "Giorno (w)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:115
+msgid "Day (z)"
+msgstr "Giorno (z)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:120
+msgid "Week (W)"
+msgstr "Settimana (W)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:125
+msgid "Month (F)"
+msgstr "Mese (F)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:129
+msgid "Month (m)"
+msgstr "Mese (m)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:133
+msgid "Month (M)"
+msgstr "Mese (M)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:137
+msgid "Month (n)"
+msgstr "Mese (n)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:141
+msgid "Month (t)"
+msgstr "Mese (t)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:146
+msgid "Year (L)"
+msgstr "Anno (L)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:150
+msgid "Year (o)"
+msgstr "Anno (o)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:154
+msgid "Year (Y)"
+msgstr "Anno (Y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:158
+msgid "Year (y)"
+msgstr "Anno (y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:163
+msgid "Time (a)"
+msgstr "Ora (a)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:167
+msgid "Time (A)"
+msgstr "Ora (A)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:171
+msgid "Time (B)"
+msgstr "Ora (B)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:175
+msgid "Time (g)"
+msgstr "Ora (g)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:179
+msgid "Time (G)"
+msgstr "Ora (G)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:183
+msgid "Time (h)"
+msgstr "Ora (h)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:187
+msgid "Time (H)"
+msgstr "Ora (H)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:191
+msgid "Time (i)"
+msgstr "Ora (i)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:195
+msgid "Time (s)"
+msgstr "Ora (s)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:199
+msgid "Time (u)"
+msgstr "Ora (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:204
+msgid "Timezone (e)"
+msgstr "Fuso orario (e)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:208
+msgid "Timezone (I)"
+msgstr "Fuso orario (I)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:212
+msgid "Timezone (O)"
+msgstr "Fuso orario (O)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:216
+msgid "Timezone (P)"
+msgstr "Fuso orario (P)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:220
+msgid "Timezone (T)"
+msgstr "Fuso orario (T)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:224
+msgid "Timezone (u)"
+msgstr "Fuso orario (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:230
+msgid "Yes"
+msgstr "Sì"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:234
+msgid "No"
+msgstr "No"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:241
+msgid "Publish"
+msgstr "Pubblicato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:245
+msgid "Draft"
+msgstr "Bozza"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:249
+msgid "Future"
+msgstr "Programmato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:253
+msgid "Pending"
+msgstr "In attesa"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:257
+msgid "Private"
+msgstr "Privato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:261
+msgid "Trash"
+msgstr "Cestino"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:265
+msgid "Auto-Draft"
+msgstr "Bozza automatica"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:288
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:552
+msgid "ID"
+msgstr "ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:296
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:8
+msgid "User login"
+msgstr "Nome utente per l'accesso"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:300
+msgid "User password"
+msgstr "Password dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:304
+msgid "User nicename"
+msgstr "Nicename dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:308
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:20
+msgid "User email"
+msgstr "Email dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:314
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:380
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:422
+msgid "Equal to (=)"
+msgstr "Uguale a (=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:318
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:384
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:426
+msgid "Different (!=)"
+msgstr "Diverso (!=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:388
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:430
+msgid "Less than (<)"
+msgstr "Minore di (<)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:326
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:392
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:434
+msgid "Greater than (>)"
+msgstr "Maggiore di (>)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:396
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:438
+msgid "Greater or equal than (>=)"
+msgstr "Maggiore o uguale a (>=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:334
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:400
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:442
+msgid "Less or equal (<=)"
+msgstr "Minore o uguale a (<=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:338
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:446
+msgid "Like"
+msgstr "Contiene"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:342
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:450
+msgid "Not like"
+msgstr "Non contiene"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:346
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:524
+msgid "IN"
+msgstr "IN"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:350
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:458
+msgid "Not in"
+msgstr "Non in"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:354
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:462
+msgid "Between"
+msgstr "Compreso tra"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:358
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:466
+msgid "Not between"
+msgstr "Non compreso tra"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:362
+msgid "Not exists"
+msgstr "Non esiste"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:366
+msgid "REGEXP"
+msgstr "REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:370
+msgid "NOT REGEXP"
+msgstr "NOT REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:374
+msgid "RLIKE"
+msgstr "RLIKE"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:404
+msgid "Like (comma separated)"
+msgstr "Contiene (separati da virgola)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:408
+msgid "Not like (comma separated)"
+msgstr "Non contiene (separati da virgola)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:412
+msgid "IN (comma separated)"
+msgstr "IN (separati da virgola)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:416
+msgid "Not in (comma separated)"
+msgstr "Non in (separati da virgola)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:454
+msgid "In"
+msgstr "In"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:472
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:508
+msgid "Numeric"
+msgstr "Numerico"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:476
+msgid "Binary"
+msgstr "Binario"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:480
+msgid "Character"
+msgstr "Carattere"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:484
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:572
+msgid "Date"
+msgstr "Data"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:488
+msgid "Date and time"
+msgstr "Data e ora"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:492
+msgid "Decimal"
+msgstr "Decimale"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:496
+msgid "Signed"
+msgstr "Con segno"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:500
+msgid "Time"
+msgstr "Ora"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:504
+msgid "Unsigned"
+msgstr "Senza segno"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:532
+msgid "EXISTS"
+msgstr "EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:536
+msgid "NOT EXISTS"
+msgstr "NOT EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:542
+msgid "ASC"
+msgstr "ASC"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:546
+msgid "DESC"
+msgstr "DESC"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:556
+msgid "Author"
+msgstr "Autore"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:560
+msgid "Title"
+msgstr "Titolo"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:576
+msgid "Modified"
+msgstr "Ultima modifica"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:584
+msgid "Rand"
+msgstr "Casuale"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:592
+msgid "Relevance"
+msgstr "Pertinenza"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:596
+msgid "Menu Order"
+msgstr "Ordine del menu"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:600
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:642
+msgid "Custom Field"
+msgstr "Campo personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:630
+msgid "Term taxonomy ID"
+msgstr "ID tassonomia del termine"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:21
+msgid "Source"
+msgstr "Origine"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:13
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:25
+msgid "Select a source"
+msgstr "Seleziona un'origine"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:43
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:28
+msgid "Parameter"
+msgstr "Parametro"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:72
+msgid "Endpoint Visibility"
+msgstr "Visibilità dell'endpoint"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:74
+msgid "Switch on/off this particular endpoint"
+msgstr "Attiva/disattiva questo endpoint"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:159
+msgid "Remove Endpoint"
+msgstr "Rimuovi endpoint"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:10
+msgid "The ID of the post you want to edit:"
+msgstr "L'ID dell'articolo che vuoi modificare:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:32
+msgid "The ID of the user you want to edit:"
+msgstr "L'ID dell'utente che vuoi modificare:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:4
+msgid "User ID"
+msgstr "ID utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:51
+#: src/js/store-basic/reducers/index.js:29 src/js/store/reducers/index.js:30
+msgid "Method"
+msgstr "Metodo"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:62
+#: src/js/components/customRoute/Endpoints/Method/Method.js:14
+#: src/js/components/customRoute/Endpoints/Method/Method.js:39
+msgid "Select a method"
+msgstr "Seleziona un metodo"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:68
+msgid "URL"
+msgstr "URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:82
+msgid "Basic authentication"
+msgstr "Autenticazione di base"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:88
+msgid "User"
+msgstr "Utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:96
+msgid "Password"
+msgstr "Password"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:115
+msgid "Type the desired SQL query below"
+msgstr "Digita qui sotto la query SQL desiderata"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:217
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:302
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:395
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:504
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:525
+#: src/js/store/reducers/subFields.js:79 src/js/store/reducers/subFields.js:100
+msgid "Select an order"
+msgstr "Seleziona un ordine"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:238
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:323
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:416
+msgid "Select a value"
+msgstr "Seleziona un valore"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:447
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:552
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:578
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:606
+msgid "Table"
+msgstr "Tabella"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:448
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:553
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:579
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:607
+msgid "Select a table"
+msgstr "Seleziona una tabella"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:45
+msgid "Conditional Display"
+msgstr "Visualizzazione condizionale"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:55
+msgid ""
+"You will need to add at least one custom parameter in order to use the "
+"conditional feature"
+msgstr ""
+"Per usare la funzione condizionale devi aggiungere almeno un parametro "
+"personalizzato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:66
+msgid "Conditional Parameter"
+msgstr "Parametro condizionale"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:85
+msgid "Conditional value"
+msgstr "Valore condizionale"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:101
+msgid "Strip HTML tags"
+msgstr "Rimuovi i tag HTML"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:128
+msgid "Trim the text"
+msgstr "Tronca il testo"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:138
+msgid "Dynamic Value"
+msgstr "Valore dinamico"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:143
+msgid "Select a dynamic field"
+msgstr "Seleziona un campo dinamico"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:234
+msgid "Select a post type"
+msgstr "Seleziona un tipo di contenuto"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:252
+msgid "Select a status"
+msgstr "Seleziona uno stato"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:257
+msgid "Roles"
+msgstr "Ruoli"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:270
+msgid "Select a role"
+msgstr "Seleziona un ruolo"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:12
+msgid "User nice name"
+msgstr "Nicename dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:24
+msgid "User URL"
+msgstr "URL dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:28
+msgid "User registered"
+msgstr "Data di registrazione dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:32
+msgid "User status"
+msgstr "Stato dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:36
+msgid "User display name"
+msgstr "Nome visualizzato dell'utente"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:18
+msgid "Readable (GET)"
+msgstr "Lettura (GET)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:22
+msgid "Creatable (POST)"
+msgstr "Creazione (POST)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:26
+msgid "Editable (PUT, PATCH)"
+msgstr "Modifica (PUT, PATCH)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:30
+msgid "Deletable (DELETE)"
+msgstr "Eliminazione (DELETE)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:41
+msgid ""
+"Choose one of the available methods below. Do not forget to follow the good "
+"REST practices for HTTP methods."
+msgstr ""
+"Scegli uno dei metodi disponibili qui sotto. Ricorda di seguire le buone "
+"pratiche REST per i metodi HTTP."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:14
+msgid "Any type"
+msgstr "Qualsiasi tipo"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:17
+msgid "Number"
+msgstr "Numero"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:20
+msgid "String"
+msgstr "Stringa"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:23
+msgid "Boolean"
+msgstr "Booleano"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:34
+msgid "Required?"
+msgstr "Obbligatorio?"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:35
+msgid "Default"
+msgstr "Predefinito"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:17
+msgid "Custom Parameters (%d)"
+msgstr "Parametri personalizzati (%d)"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:19
+msgid ""
+"Define custom parameters for your endpoint. Those custom parameters are a "
+"way to catch end user input and use it on your endpoint settings."
+msgstr ""
+"Definisci parametri personalizzati per il tuo endpoint. Permettono di "
+"acquisire l'input dell'utente finale e usarlo nelle impostazioni "
+"dell'endpoint."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:26
+msgid "Add new parameter"
+msgstr "Aggiungi nuovo parametro"
+
+#: src/js/components/customRoute/Endpoints/Parameters/ParametersNotice.js:17
+msgid ""
+"You currently have some custom parameters that can be used in this section. "
+"Whenever you see the word \"Source\" you can select the option \"Custom "
+"Parameter\" and then choose one of your custom parameters:"
+msgstr ""
+"Al momento hai alcuni parametri personalizzati che puoi usare in questa "
+"sezione. Ogni volta che vedi la parola \"Origine\", puoi selezionare "
+"l'opzione \"Parametro personalizzato\" e poi scegliere uno dei tuoi "
+"parametri personalizzati:"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:15
+msgid "Everyone is allowed"
+msgstr "Consentito a tutti"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:33
+msgid "Define the privacy"
+msgstr "Definisci la privacy"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:35
+msgid "Is this endpoint protected? If so, choose who can access it."
+msgstr "Questo endpoint è protetto? In tal caso, scegli chi può accedervi."
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:36
+msgid ""
+"Bear in mind that you will need some third-party plugin for managing the "
+"authentication process."
+msgstr ""
+"Tieni presente che ti servirà un plugin di terze parti per gestire il "
+"processo di autenticazione."
+
+#. translators: %s: field label
+#: src/js/components/customRoute/Notices.js:8
+msgid "%s is required"
+msgstr "%s è obbligatorio"
+
+#: src/js/components/customRoute/Notices.js:9
+msgid "Saved Successfully"
+msgstr "Salvato correttamente"
+
+#: src/js/components/customRoute/Notices.js:10
+msgid "Route already exists!"
+msgstr "La route esiste già!"
+
+#. translators: %s: namespace/route name
+#: src/js/components/customRoute/routeHeader.js:9
+msgid "Editing route: %s"
+msgstr "Modifica della route: %s"
+
+#: src/js/components/customRoute/routeHeader.js:10
+msgid "Adding new route"
+msgstr "Aggiunta di una nuova route"
+
+#: src/js/components/customRoute/Tooltips/OutputAddButtonTooltip.js:7
+msgid ""
+"Adds a new field in the output of your custom endpoint. That can be a custom "
+"field, post field, custom table field and so on."
+msgstr ""
+"Aggiunge un nuovo campo all'output del tuo endpoint personalizzato. Può "
+"essere un campo personalizzato, un campo dell'articolo, un campo di una "
+"tabella personalizzata e così via."
+
+#: src/js/store-basic/reducers/index.js:22 src/js/store/reducers/index.js:23
+msgid "Namespace"
+msgstr "Namespace"
+
+#: src/js/store-basic/reducers/index.js:25 src/js/store/reducers/index.js:26
+msgid "Route name"
+msgstr "Nome della route"
+
+#~ msgid "post_title"
+#~ msgstr "post_title"
+
+#~ msgid "rest-routes"
+#~ msgstr "rest-routes"
+
+#~ msgid "post_content"
+#~ msgstr "post_content"
+
+#~ msgid "post_excerpt"
+#~ msgstr "post_excerpt"
+
+#~ msgid "post_date"
+#~ msgstr "post_date"
+
+#~ msgid "post_password"
+#~ msgstr "post_password"
+
+#~ msgid "post_parent"
+#~ msgstr "post_parent"
+
+#~ msgid "menu_order"
+#~ msgstr "menu_order"
+
+#~ msgid "name"
+#~ msgstr "name"
+
+#~ msgid "slug"
+#~ msgstr "slug"
+
+#~ msgid "description"
+#~ msgstr "description"
+
+#~ msgid "user_pass"
+#~ msgstr "user_pass"
+
+#~ msgid "title"
+#~ msgstr "title"
+
+#~ msgid "post__in"
+#~ msgstr "post__in"
+
+#~ msgid "page_id"
+#~ msgstr "page_id"
+
+#~ msgid "pagename"
+#~ msgstr "pagename"
+
+#~ msgid "post_parent__in"
+#~ msgstr "post_parent__in"
+
+#~ msgid "post_parent__not_in"
+#~ msgstr "post_parent__not_in"
+
+#~ msgid "post__not_in"
+#~ msgstr "post__not_in"
+
+#~ msgid "author__in"
+#~ msgstr "author__in"
+
+#~ msgid "author_name"
+#~ msgstr "author_name"
+
+#~ msgid "author__not_in"
+#~ msgstr "author__not_in"
+
+#~ msgid "s"
+#~ msgstr "s"
+
+#~ msgid "post_author"
+#~ msgstr "post_author"
+
+#~ msgid "post_date_gmt"
+#~ msgstr "post_date_gmt"
+
+#~ msgid "post_status"
+#~ msgstr "post_status"
+
+#~ msgid "comment_status"
+#~ msgstr "comment_status"
+
+#~ msgid "ping_status"
+#~ msgstr "ping_status"
+
+#~ msgid "post_name"
+#~ msgstr "post_name"
+
+#~ msgid "to_ping"
+#~ msgstr "to_ping"
+
+#~ msgid "pinged"
+#~ msgstr "pinged"
+
+#~ msgid "post_modified"
+#~ msgstr "post_modified"
+
+#~ msgid "post_modified_gmt"
+#~ msgstr "post_modified_gmt"
+
+#~ msgid "post_content_filtered"
+#~ msgstr "post_content_filtered"
+
+#~ msgid "guid"
+#~ msgstr "guid"
+
+#~ msgid "permalink"
+#~ msgstr "permalink"
+
+#~ msgid "post_type"
+#~ msgstr "post_type"
+
+#~ msgid "post_mime_type"
+#~ msgstr "post_mime_type"
+
+#~ msgid "comment_count"
+#~ msgstr "comment_count"
+
+#~ msgid "post_format"
+#~ msgstr "post_format"
+
+#~ msgid "parent_ID"
+#~ msgstr "parent_ID"
+
+#~ msgid "parent_post_title"
+#~ msgstr "parent_post_title"
+
+#~ msgid "parent_post_author"
+#~ msgstr "parent_post_author"
+
+#~ msgid "parent_post_date"
+#~ msgstr "parent_post_date"
+
+#~ msgid "parent_post_date_gmt"
+#~ msgstr "parent_post_date_gmt"
+
+#~ msgid "parent_post_content"
+#~ msgstr "parent_post_content"
+
+#~ msgid "parent_post_excerpt"
+#~ msgstr "parent_post_excerpt"
+
+#~ msgid "parent_post_status"
+#~ msgstr "parent_post_status"
+
+#~ msgid "parent_comment_status"
+#~ msgstr "parent_comment_status"
+
+#~ msgid "parent_ping_status"
+#~ msgstr "parent_ping_status"
+
+#~ msgid "parent_post_password"
+#~ msgstr "parent_post_password"
+
+#~ msgid "parent_post_name"
+#~ msgstr "parent_post_name"
+
+#~ msgid "parent_to_ping"
+#~ msgstr "parent_to_ping"
+
+#~ msgid "parent_pinged"
+#~ msgstr "parent_pinged"
+
+#~ msgid "parent_post_modified"
+#~ msgstr "parent_post_modified"
+
+#~ msgid "parent_post_modified_gmt"
+#~ msgstr "parent_post_modified_gmt"
+
+#~ msgid "parent_post_content_filtered"
+#~ msgstr "parent_post_content_filtered"
+
+#~ msgid "parent_post_parent"
+#~ msgstr "parent_post_parent"
+
+#~ msgid "parent_guid"
+#~ msgstr "parent_guid"
+
+#~ msgid "parent_permalink"
+#~ msgstr "parent_permalink"
+
+#~ msgid "parent_menu_order"
+#~ msgstr "parent_menu_order"
+
+#~ msgid "parent_post_type"
+#~ msgstr "parent_post_type"
+
+#~ msgid "parent_post_mime_type"
+#~ msgstr "parent_post_mime_type"
+
+#~ msgid "parent_comment_count"
+#~ msgstr "parent_comment_count"
+
+#~ msgid "parent_post_format"
+#~ msgstr "parent_post_format"
+
+#~ msgid "parent_custom-field"
+#~ msgstr "parent_custom-field"
+
+#~ msgid "custom-field"
+#~ msgstr "custom-field"
+
+#~ msgid "custom-field-toolset"
+#~ msgstr "custom-field-toolset"
+
+#~ msgid "featured_image"
+#~ msgstr "featured_image"
+
+#~ msgid "attached_images"
+#~ msgstr "attached_images"
+
+#~ msgid "attached_audios"
+#~ msgstr "attached_audios"
+
+#~ msgid "attached_videos"
+#~ msgstr "attached_videos"
+
+#~ msgid "parent_featured_image"
+#~ msgstr "parent_featured_image"
+
+#~ msgid "parent_attached_images"
+#~ msgstr "parent_attached_images"
+
+#~ msgid "parent_attached_audios"
+#~ msgstr "parent_attached_audios"
+
+#~ msgid "parent_attached_videos"
+#~ msgstr "parent_attached_videos"
+
+#~ msgid "object_ids"
+#~ msgstr "object_ids"
+
+#~ msgid "hide_empty"
+#~ msgstr "hide_empty"
+
+#~ msgid "include"
+#~ msgstr "include"
+
+#~ msgid "exclude"
+#~ msgstr "exclude"
+
+#~ msgid "term_taxonomy_id"
+#~ msgstr "term_taxonomy_id"
+
+#~ msgid "search"
+#~ msgstr "search"
+
+#~ msgid "name__like"
+#~ msgstr "name__like"
+
+#~ msgid "description__like"
+#~ msgstr "description__like"
+
+#~ msgid "child_of"
+#~ msgstr "child_of"
+
+#~ msgid "parent"
+#~ msgstr "parent"
+
+#~ msgid "childless"
+#~ msgstr "childless"
+
+#~ msgid "cache_domain"
+#~ msgstr "cache_domain"
+
+#~ msgid "term_id"
+#~ msgstr "term_id"
+
+#~ msgid "term_group"
+#~ msgstr "term_group"
+
+#~ msgid "count"
+#~ msgstr "count"
+
+#~ msgid "checkboxes"
+#~ msgstr "checkboxes"
+
+#~ msgid "blog_id"
+#~ msgstr "blog_id"
+
+#~ msgid "has_published_posts"
+#~ msgstr "has_published_posts"
+
+#~ msgid "request_response"
+#~ msgstr "request_response"
+
+#~ msgid "request-body"
+#~ msgstr "request-body"

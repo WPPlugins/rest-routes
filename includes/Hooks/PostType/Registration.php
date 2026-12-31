@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\PostType;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Hooks\IHook;
 use RestRoutes\Hooks\REST\CustomRoutes;
 
@@ -17,25 +21,25 @@ class Registration implements IHook
     public function registerPostType()
     {
         $labels = array(
-            'name'               => _x('Routes', 'post type general name', REST_ROUTES_TEXTDOMAIN),
-            'singular_name'      => _x('Route', 'post type singular name', REST_ROUTES_TEXTDOMAIN),
-            'menu_name'          => _x('Routes', 'admin menu', REST_ROUTES_TEXTDOMAIN),
-            'name_admin_bar'     => _x('Route', 'add new on admin bar', REST_ROUTES_TEXTDOMAIN),
-            'add_new'            => _x('Add New', 'book', REST_ROUTES_TEXTDOMAIN),
-            'add_new_item'       => __('Add New Route', REST_ROUTES_TEXTDOMAIN),
-            'new_item'           => __('New Route', REST_ROUTES_TEXTDOMAIN),
-            'edit_item'          => __('Edit Route', REST_ROUTES_TEXTDOMAIN),
-            'view_item'          => __('View Route', REST_ROUTES_TEXTDOMAIN),
-            'all_items'          => __('All Routes', REST_ROUTES_TEXTDOMAIN),
-            'search_items'       => __('Search Routes', REST_ROUTES_TEXTDOMAIN),
-            'parent_item_colon'  => __('Parent Routes:', REST_ROUTES_TEXTDOMAIN),
-            'not_found'          => __('No routes found.', REST_ROUTES_TEXTDOMAIN),
-            'not_found_in_trash' => __('No routes found in Trash.', REST_ROUTES_TEXTDOMAIN)
+            'name'               => _x('Routes', 'post type general name', 'rest-routes'),
+            'singular_name'      => _x('Route', 'post type singular name', 'rest-routes'),
+            'menu_name'          => _x('Routes', 'admin menu', 'rest-routes'),
+            'name_admin_bar'     => _x('Route', 'add new on admin bar', 'rest-routes'),
+            'add_new'            => _x('Add New', 'book', 'rest-routes'),
+            'add_new_item'       => __('Add New Route', 'rest-routes'),
+            'new_item'           => __('New Route', 'rest-routes'),
+            'edit_item'          => __('Edit Route', 'rest-routes'),
+            'view_item'          => __('View Route', 'rest-routes'),
+            'all_items'          => __('All Routes', 'rest-routes'),
+            'search_items'       => __('Search Routes', 'rest-routes'),
+            'parent_item_colon'  => __('Parent Routes:', 'rest-routes'),
+            'not_found'          => __('No routes found.', 'rest-routes'),
+            'not_found_in_trash' => __('No routes found in Trash.', 'rest-routes')
         );
 
         $args = array(
             'labels'             => $labels,
-            'description'        => __('Description.', REST_ROUTES_TEXTDOMAIN),
+            'description'        => __('Description.', 'rest-routes'),
             'public'             => false,
             'publicly_queryable' => false,
             'show_ui'            => true,

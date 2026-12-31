@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
 
@@ -60,6 +64,7 @@ class Ordering implements ICallbackParser
         }
 
         if ($value === 'custom_field') {
+            // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- Intentional: user-configured route orders by a custom field.
             $args['meta_key'] = FieldValueParser::getFieldValue($fields[0]['fields'], 'customFieldOrderBy');
             $args['orderby'] = 'meta_value';
         } else {

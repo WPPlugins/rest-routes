@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "id_ID",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "Pada versi dasar, Anda hanya dapat menambahkan %d Bidang Kustom. Dapatkan Pro untuk menambahkan filter bidang kustom tanpa batas."
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "Pada versi dasar, Anda hanya dapat menampilkan %d. Dapatkan Pro untuk menampilkan bidang tanpa batas."
+      ],
+      "Field type": [
+        "Tipe bidang"
+      ],
+      "Select a field type": [
+        "Pilih tipe bidang"
+      ],
+      "Term": [
+        "Istilah"
+      ],
+      "Taxonomy": [
+        "Taksonomi"
+      ],
+      "Select a taxonomy": [
+        "Pilih taksonomi"
+      ],
+      "Taxonomies (%d)": [
+        "Taksonomi (%d)"
+      ],
+      "Add term": [
+        "Tambah istilah"
+      ],
+      "Do you to append it to already associated terms?": [
+        "Apakah Anda ingin menambahkannya ke istilah yang sudah terkait?"
+      ],
+      "Table Selection": [
+        "Pemilihan Tabel"
+      ],
+      "Select a database table:": [
+        "Pilih tabel database:"
+      ],
+      "Type": [
+        "Tipe"
+      ],
+      "Name": [
+        "Nama"
+      ],
+      "Remove": [
+        "Buang"
+      ],
+      "Any type": [
+        "Tipe apa pun"
+      ],
+      "Number": [
+        "Angka"
+      ],
+      "String": [
+        "String"
+      ],
+      "Boolean": [
+        "Boolean"
+      ],
+      "Required?": [
+        "Wajib?"
+      ],
+      "Default": [
+        "Bawaan"
+      ],
+      "Create Taxonomies": [
+        "Buat Taksonomi"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "Gunakan tindakan ini jika Anda ingin membuat taksonomi baru melalui endpoint ini, beserta bidang istilah."
+      ],
+      "Pagination": [
+        "Paginasi"
+      ],
+      "Page number": [
+        "Nomor halaman"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "Ini akan menambahkan parameter kustom bernama \"page\" yang dapat Anda gunakan untuk menghubungkan sumber bidang dengan parameter kustom ini."
+      ],
+      "Add custom parameter": [
+        "Tambah parameter kustom"
+      ],
+      "Display Custom Table": [
+        "Tampilkan Tabel Kustom"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menampilkan data dari tabel database kustom."
+      ],
+      "Custom field": [
+        "Bidang kustom"
+      ],
+      "Custom field name": [
+        "Nama bidang kustom"
+      ],
+      "Custom Fields (%d)": [
+        "Bidang Kustom (%d)"
+      ],
+      "Add custom field": [
+        "Tambah bidang kustom"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Comment count": [
+        "Jumlah komentar"
+      ],
+      "Parent": [
+        "Induk"
+      ],
+      "Term ID": [
+        "ID Istilah"
+      ],
+      "Slug": [
+        "Slug"
+      ],
+      "Count": [
+        "Jumlah"
+      ],
+      "Fixed value": [
+        "Nilai tetap"
+      ],
+      "Custom Parameter": [
+        "Parameter Kustom"
+      ],
+      "Dynamic": [
+        "Dinamis"
+      ],
+      "Request body": [
+        "Isi permintaan"
+      ],
+      "Raw": [
+        "Mentah"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "Terserialisasi"
+      ],
+      "Current user: id": [
+        "Pengguna saat ini: ID"
+      ],
+      "Current user: login": [
+        "Pengguna saat ini: nama pengguna"
+      ],
+      "Current user: email": [
+        "Pengguna saat ini: email"
+      ],
+      "Current user: first name": [
+        "Pengguna saat ini: nama depan"
+      ],
+      "Current user: last name": [
+        "Pengguna saat ini: nama belakang"
+      ],
+      "Current user: display name": [
+        "Pengguna saat ini: nama tampilan"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "Tanggal (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "Tanggal (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "Tanggal: timestamp saat ini"
+      ],
+      "Day: current day (d)": [
+        "Hari: hari ini (d)"
+      ],
+      "Day: current day text (D)": [
+        "Hari: teks hari ini (D)"
+      ],
+      "Day (j)": [
+        "Hari (j)"
+      ],
+      "Day (l)": [
+        "Hari (l)"
+      ],
+      "Day (N)": [
+        "Hari (N)"
+      ],
+      "Day (S)": [
+        "Hari (S)"
+      ],
+      "Day (w)": [
+        "Hari (w)"
+      ],
+      "Day (z)": [
+        "Hari (z)"
+      ],
+      "Week (W)": [
+        "Minggu (W)"
+      ],
+      "Month (F)": [
+        "Bulan (F)"
+      ],
+      "Month (m)": [
+        "Bulan (m)"
+      ],
+      "Month (M)": [
+        "Bulan (M)"
+      ],
+      "Month (n)": [
+        "Bulan (n)"
+      ],
+      "Month (t)": [
+        "Bulan (t)"
+      ],
+      "Year (L)": [
+        "Tahun (L)"
+      ],
+      "Year (o)": [
+        "Tahun (o)"
+      ],
+      "Year (Y)": [
+        "Tahun (Y)"
+      ],
+      "Year (y)": [
+        "Tahun (y)"
+      ],
+      "Time (a)": [
+        "Waktu (a)"
+      ],
+      "Time (A)": [
+        "Waktu (A)"
+      ],
+      "Time (B)": [
+        "Waktu (B)"
+      ],
+      "Time (g)": [
+        "Waktu (g)"
+      ],
+      "Time (G)": [
+        "Waktu (G)"
+      ],
+      "Time (h)": [
+        "Waktu (h)"
+      ],
+      "Time (H)": [
+        "Waktu (H)"
+      ],
+      "Time (i)": [
+        "Waktu (i)"
+      ],
+      "Time (s)": [
+        "Waktu (s)"
+      ],
+      "Time (u)": [
+        "Waktu (u)"
+      ],
+      "Timezone (e)": [
+        "Zona waktu (e)"
+      ],
+      "Timezone (I)": [
+        "Zona waktu (I)"
+      ],
+      "Timezone (O)": [
+        "Zona waktu (O)"
+      ],
+      "Timezone (P)": [
+        "Zona waktu (P)"
+      ],
+      "Timezone (T)": [
+        "Zona waktu (T)"
+      ],
+      "Timezone (u)": [
+        "Zona waktu (u)"
+      ],
+      "Yes": [
+        "Ya"
+      ],
+      "No": [
+        "Tidak"
+      ],
+      "Publish": [
+        "Telah Terbit"
+      ],
+      "Draft": [
+        "Konsep"
+      ],
+      "Future": [
+        "Terjadwal"
+      ],
+      "Pending": [
+        "Tertunda"
+      ],
+      "Private": [
+        "Pribadi"
+      ],
+      "Trash": [
+        "Tong Sampah"
+      ],
+      "Auto-Draft": [
+        "Konsep Otomatis"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User login": [
+        "Nama login pengguna"
+      ],
+      "User password": [
+        "Kata sandi pengguna"
+      ],
+      "User nicename": [
+        "Nicename pengguna"
+      ],
+      "User email": [
+        "Email pengguna"
+      ],
+      "Equal to (=)": [
+        "Sama dengan (=)"
+      ],
+      "Different (!=)": [
+        "Berbeda (!=)"
+      ],
+      "Less than (<)": [
+        "Kurang dari (<)"
+      ],
+      "Greater than (>)": [
+        "Lebih dari (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "Lebih dari atau sama dengan (>=)"
+      ],
+      "Less or equal (<=)": [
+        "Kurang dari atau sama dengan (<=)"
+      ],
+      "Like": [
+        "Mirip"
+      ],
+      "Not like": [
+        "Tidak mirip"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "Tidak termasuk dalam"
+      ],
+      "Between": [
+        "Di antara"
+      ],
+      "Not between": [
+        "Tidak di antara"
+      ],
+      "Not exists": [
+        "Tidak ada"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "Mirip (dipisahkan koma)"
+      ],
+      "Not like (comma separated)": [
+        "Tidak mirip (dipisahkan koma)"
+      ],
+      "IN (comma separated)": [
+        "IN (dipisahkan koma)"
+      ],
+      "Not in (comma separated)": [
+        "Tidak termasuk dalam (dipisahkan koma)"
+      ],
+      "In": [
+        "Termasuk dalam"
+      ],
+      "Numeric": [
+        "Numerik"
+      ],
+      "Binary": [
+        "Biner"
+      ],
+      "Character": [
+        "Karakter"
+      ],
+      "Date": [
+        "Tanggal"
+      ],
+      "Date and time": [
+        "Tanggal dan waktu"
+      ],
+      "Decimal": [
+        "Desimal"
+      ],
+      "Signed": [
+        "Bertanda"
+      ],
+      "Time": [
+        "Waktu"
+      ],
+      "Unsigned": [
+        "Tak bertanda"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "ASC"
+      ],
+      "DESC": [
+        "DESC"
+      ],
+      "Author": [
+        "Penulis"
+      ],
+      "Title": [
+        "Judul"
+      ],
+      "Modified": [
+        "Diubah"
+      ],
+      "Rand": [
+        "Acak"
+      ],
+      "Relevance": [
+        "Relevansi"
+      ],
+      "Menu Order": [
+        "Urutan Menu"
+      ],
+      "Custom Field": [
+        "Bidang Kustom"
+      ],
+      "Term taxonomy ID": [
+        "ID taksonomi istilah"
+      ],
+      "Everyone is allowed": [
+        "Semua orang diizinkan"
+      ],
+      "Define the privacy": [
+        "Tentukan privasi"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "Apakah endpoint ini dilindungi? Jika ya, pilih siapa yang dapat mengaksesnya."
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "Ingat bahwa Anda akan memerlukan plugin pihak ketiga untuk mengelola proses autentikasi."
+      ],
+      "Custom Parameters (%d)": [
+        "Parameter Kustom (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "Tentukan parameter kustom untuk endpoint Anda. Parameter kustom tersebut merupakan cara untuk menangkap masukan pengguna akhir dan menggunakannya pada pengaturan endpoint."
+      ],
+      "Add new parameter": [
+        "Tambah parameter baru"
+      ],
+      "Default Fields (%d)": [
+        "Bidang Bawaan (%d)"
+      ],
+      "Select a field": [
+        "Pilih bidang"
+      ],
+      "Post title": [
+        "Judul pos"
+      ],
+      "Post content": [
+        "Konten pos"
+      ],
+      "Post excerpt": [
+        "Kutipan pos"
+      ],
+      "Post date": [
+        "Tanggal pos"
+      ],
+      "Post password": [
+        "Kata sandi pos"
+      ],
+      "Post parent": [
+        "Pos induk"
+      ],
+      "Menu order": [
+        "Urutan menu"
+      ],
+      "Post author": [
+        "Penulis pos"
+      ],
+      "Add": [
+        "Tambah"
+      ],
+      "Display Users": [
+        "Tampilkan Pengguna"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menampilkan pengguna beserta bidang meta pengguna."
+      ],
+      "Select a method": [
+        "Pilih metode"
+      ],
+      "Readable (GET)": [
+        "Dapat dibaca (GET)"
+      ],
+      "Creatable (POST)": [
+        "Dapat dibuat (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "Dapat disunting (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "Dapat dihapus (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "Pilih salah satu metode yang tersedia di bawah ini. Jangan lupa mengikuti praktik REST yang baik untuk metode HTTP."
+      ],
+      "Fields to display in the output: (%d)": [
+        "Bidang yang ditampilkan dalam keluaran: (%d)"
+      ],
+      "Add field": [
+        "Tambah bidang"
+      ],
+      "Post ID": [
+        "ID Pos"
+      ],
+      "Post date GMT": [
+        "Tanggal pos (GMT)"
+      ],
+      "Post status": [
+        "Status pos"
+      ],
+      "Comment status": [
+        "Status komentar"
+      ],
+      "Ping status": [
+        "Status ping"
+      ],
+      "Post name": [
+        "Nama pos (slug)"
+      ],
+      "To ping": [
+        "Untuk di-ping"
+      ],
+      "Pinged": [
+        "Sudah di-ping"
+      ],
+      "Post modified": [
+        "Pos dimodifikasi"
+      ],
+      "Post modified GMT": [
+        "Pos dimodifikasi (GMT)"
+      ],
+      "Post content filtered": [
+        "Konten pos terfilter"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "Permalink"
+      ],
+      "Post type": [
+        "Tipe pos"
+      ],
+      "Post mime type": [
+        "Tipe MIME pos"
+      ],
+      "Post format": [
+        "Format pos"
+      ],
+      "Parent post: Post ID": [
+        "Pos induk: ID pos"
+      ],
+      "Parent post: Post title": [
+        "Pos induk: Judul pos"
+      ],
+      "Parent post: Post author": [
+        "Pos induk: Penulis pos"
+      ],
+      "Parent post: Post date": [
+        "Pos induk: Tanggal pos"
+      ],
+      "Parent post: Post date GMT": [
+        "Pos induk: Tanggal pos (GMT)"
+      ],
+      "Parent post: Post content": [
+        "Pos induk: Konten pos"
+      ],
+      "Parent post: Post excerpt": [
+        "Pos induk: Kutipan pos"
+      ],
+      "Parent post: Post status": [
+        "Pos induk: Status pos"
+      ],
+      "Parent post: Comment status": [
+        "Pos induk: Status komentar"
+      ],
+      "Parent post: Ping status": [
+        "Pos induk: Status ping"
+      ],
+      "Parent post: Post password": [
+        "Pos induk: Kata sandi pos"
+      ],
+      "Parent post: Post name": [
+        "Pos induk: Nama pos (slug)"
+      ],
+      "Parent post: To ping": [
+        "Pos induk: Untuk di-ping"
+      ],
+      "Parent post: Pinged": [
+        "Pos induk: Sudah di-ping"
+      ],
+      "Parent post: Post modified": [
+        "Pos induk: Pos dimodifikasi"
+      ],
+      "Parent post: Post modified GMT": [
+        "Pos induk: Pos dimodifikasi (GMT)"
+      ],
+      "Parent post: Post content filtered": [
+        "Pos induk: Konten pos terfilter"
+      ],
+      "Parent post: Post parent": [
+        "Pos induk: Pos induk"
+      ],
+      "Parent post: GUID": [
+        "Pos induk: GUID"
+      ],
+      "Parent post: Permalink": [
+        "Pos induk: Permalink"
+      ],
+      "Parent post: Menu order": [
+        "Pos induk: Urutan menu"
+      ],
+      "Parent post: Post type": [
+        "Pos induk: Tipe pos"
+      ],
+      "Parent post: Post mime type": [
+        "Pos induk: Tipe MIME pos"
+      ],
+      "Parent post: Comment count": [
+        "Pos induk: Jumlah komentar"
+      ],
+      "Parent post: Post format": [
+        "Pos induk: Format pos"
+      ],
+      "Parent post: Custom field": [
+        "Pos induk: Bidang kustom"
+      ],
+      "Custom field name display": [
+        "Nama tampilan bidang kustom"
+      ],
+      "Custom field (Toolset Types)": [
+        "Bidang kustom (Toolset Types)"
+      ],
+      "Format": [
+        "Format"
+      ],
+      "Fields": [
+        "Bidang"
+      ],
+      "Term fields (separated by comma)": [
+        "Bidang istilah (dipisahkan koma)"
+      ],
+      "Parent post: Taxonomy": [
+        "Pos induk: Taksonomi"
+      ],
+      "Featured image": [
+        "Gambar unggulan"
+      ],
+      "Attached images": [
+        "Gambar terlampir"
+      ],
+      "Attached audios": [
+        "Audio terlampir"
+      ],
+      "Attached videos": [
+        "Video terlampir"
+      ],
+      "Parent post: Featured image": [
+        "Pos induk: Gambar unggulan"
+      ],
+      "Parent post: Attached images": [
+        "Pos induk: Gambar terlampir"
+      ],
+      "Parent post: Attached audios": [
+        "Pos induk: Audio terlampir"
+      ],
+      "Parent post: Attached videos": [
+        "Pos induk: Video terlampir"
+      ],
+      "Request Body": [
+        "Isi Permintaan"
+      ],
+      "Here you can compose the body of the request.": [
+        "Di sini Anda dapat menyusun isi permintaan."
+      ],
+      "Add request body": [
+        "Tambah isi permintaan"
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "Aktifkan/nonaktifkan seluruh rute"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "Anda menggunakan versi dasar Rest Routes. Tingkatkan sekarang untuk membuka semua fitur andal Rest Routes Pro!"
+      ],
+      "Save": [
+        "Simpan"
+      ],
+      "Add new endpoint": [
+        "Tambah endpoint baru"
+      ],
+      "Add a filter": [
+        "Tambah filter"
+      ],
+      "Page ID": [
+        "ID halaman"
+      ],
+      "Page name": [
+        "Nama halaman"
+      ],
+      "Post parent ID": [
+        "ID pos induk"
+      ],
+      "Post parent ID NOT": [
+        "ID pos induk BUKAN"
+      ],
+      "Post ID NOT": [
+        "ID pos BUKAN"
+      ],
+      "Author ID": [
+        "ID penulis"
+      ],
+      "Author name": [
+        "Nama penulis"
+      ],
+      "Author name NOT": [
+        "Nama penulis BUKAN"
+      ],
+      "Post search": [
+        "Pencarian pos"
+      ],
+      "Post date exactly": [
+        "Tanggal pos tepat"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "Nilai: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "Parameter (YYYY-mm-dd)"
+      ],
+      "Select a parameter": [
+        "Pilih parameter"
+      ],
+      "Post date before": [
+        "Tanggal pos sebelum"
+      ],
+      "Post date after": [
+        "Tanggal pos setelah"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Gunakan bagian ini untuk menambahkan filter pada satu atau beberapa bidang bawaan pos. Anda dapat menetapkan nilai tetap atau menggunakan parameter yang sudah ditentukan."
+      ],
+      "Select a filter type:": [
+        "Pilih tipe filter:"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "Gunakan tindakan ini jika Anda ingin membuat pos baru melalui endpoint ini, beserta taksonomi dan bidang kustom"
+      ],
+      "Create Users": [
+        "Buat Pengguna"
+      ],
+      "Value": [
+        "Nilai"
+      ],
+      "Compare": [
+        "Perbandingan"
+      ],
+      "Select a comparison type": [
+        "Pilih tipe perbandingan"
+      ],
+      "Hide empty": [
+        "Sembunyikan yang kosong"
+      ],
+      "Select an option": [
+        "Pilih opsi"
+      ],
+      "Source": [
+        "Sumber"
+      ],
+      "Select a source": [
+        "Pilih sumber"
+      ],
+      "Parameter": [
+        "Parameter"
+      ],
+      "Conditional Display": [
+        "Tampilan Bersyarat"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "Anda perlu menambahkan setidaknya satu parameter kustom untuk menggunakan fitur bersyarat"
+      ],
+      "Conditional Parameter": [
+        "Parameter Bersyarat"
+      ],
+      "Conditional value": [
+        "Nilai bersyarat"
+      ],
+      "Strip HTML tags": [
+        "Hapus tag HTML"
+      ],
+      "Trim the text": [
+        "Pangkas teks"
+      ],
+      "Dynamic Value": [
+        "Nilai Dinamis"
+      ],
+      "Select a dynamic field": [
+        "Pilih bidang dinamis"
+      ],
+      "Select a post type": [
+        "Pilih tipe pos"
+      ],
+      "Select a status": [
+        "Pilih status"
+      ],
+      "Roles": [
+        "Peran"
+      ],
+      "Select a role": [
+        "Pilih peran"
+      ],
+      "Basic Information": [
+        "Informasi Dasar"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "Konfigurasikan informasi dasar permintaan REST, seperti metode dan tipe autentikasi."
+      ],
+      "Method": [
+        "Metode"
+      ],
+      "Namespace": [
+        "Namespace"
+      ],
+      "Route name": [
+        "Nama rute"
+      ],
+      "Request Response": [
+        "Respons permintaan"
+      ],
+      "Normal Field": [
+        "Bidang Normal"
+      ],
+      "Field Name": [
+        "Nama Bidang"
+      ],
+      "Field Value": [
+        "Nilai Bidang"
+      ],
+      "cap": [
+        "kapabilitas"
+      ],
+      "params:": [
+        "parameter:"
+      ],
+      "%s is required": [
+        "%s wajib diisi"
+      ],
+      "Saved Successfully": [
+        "Berhasil Disimpan"
+      ],
+      "Route already exists!": [
+        "Rute sudah ada!"
+      ],
+      "Editing route: %s": [
+        "Menyunting rute: %s"
+      ],
+      "Adding new route": [
+        "Menambahkan rute baru"
+      ],
+      "Term name": [
+        "Nama term"
+      ],
+      "Term slug": [
+        "Slug term"
+      ],
+      "Term description": [
+        "Deskripsi term"
+      ],
+      "Select a column:": [
+        "Pilih kolom:"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "Gunakan bagian ini untuk mempertajam kueri dengan menambahkan filter pada kolom tabel."
+      ],
+      "Relation Type:": [
+        "Tipe Relasi:"
+      ],
+      "Query Group": [
+        "Grup Kueri"
+      ],
+      "Select a group": [
+        "Pilih grup"
+      ],
+      "Main relation type:": [
+        "Tipe relasi utama:"
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "Gunakan bagian ini untuk menambahkan satu atau beberapa filter taksonomi kustom pada endpoint Anda. Anda dapat menetapkan nilai tetap atau memilih parameter yang sudah ditentukan."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "Jika perlu mengelompokkan beberapa kondisi, buat Grup Kueri lalu hubungkan istilah Anda."
+      ],
+      "Add term filter": [
+        "Tambah filter istilah"
+      ],
+      "User role": [
+        "Peran pengguna"
+      ],
+      "User ID": [
+        "ID Pengguna"
+      ],
+      "User nice name": [
+        "Nice name pengguna"
+      ],
+      "User URL": [
+        "URL Pengguna"
+      ],
+      "User registered": [
+        "Tanggal pendaftaran pengguna"
+      ],
+      "User status": [
+        "Status pengguna"
+      ],
+      "User display name": [
+        "Nama tampilan pengguna"
+      ],
+      "Order by": [
+        "Urutkan berdasarkan"
+      ],
+      "Order": [
+        "Urutan"
+      ],
+      "The ID of the post you want to edit:": [
+        "ID pos yang ingin Anda sunting:"
+      ],
+      "The ID of the user you want to edit:": [
+        "ID pengguna yang ingin Anda sunting:"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "Autentikasi dasar"
+      ],
+      "User": [
+        "Pengguna"
+      ],
+      "Password": [
+        "Kata sandi"
+      ],
+      "Type the desired SQL query below": [
+        "Ketik kueri SQL yang diinginkan di bawah ini"
+      ],
+      "Select an order": [
+        "Pilih urutan"
+      ],
+      "Select a value": [
+        "Pilih nilai"
+      ],
+      "Table": [
+        "Tabel"
+      ],
+      "Select a table": [
+        "Pilih tabel"
+      ],
+      "Group": [
+        "Grup"
+      ],
+      "Group name": [
+        "Nama grup"
+      ],
+      "Relation": [
+        "Relasi"
+      ],
+      "Query Groups (%d)": [
+        "Grup Kueri (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "Grup Kueri digunakan untuk mengelompokkan bidang meta, sehingga Anda dapat memiliki tingkatan kueri bersarang."
+      ],
+      "Add a group": [
+        "Tambah grup"
+      ],
+      "User ID in": [
+        "ID pengguna dalam"
+      ],
+      "Roles in": [
+        "Peran dalam"
+      ],
+      "Blog ID": [
+        "ID blog"
+      ],
+      "Has Published Posts": [
+        "Memiliki pos terbit"
+      ],
+      "User ID not in": [
+        "ID pengguna tidak dalam"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Gunakan bagian ini untuk menambahkan filter pada satu atau beberapa bidang bawaan pengguna. Anda dapat menetapkan nilai tetap atau menggunakan parameter yang sudah ditentukan."
+      ],
+      "This is a dangerous endpoint type!": [
+        "Ini adalah tipe endpoint yang berbahaya!"
+      ],
+      "Delete Custom Table": [
+        "Hapus dari Tabel Kustom"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Anda harus yakin dengan apa yang Anda lakukan. Endpoint ini memungkinkan Anda menghapus satu entri maupun serangkaian entri dari tabel database mana pun, bahkan tabel bawaan WordPress. Jadi, perhatikan khususnya bagian Filter dan selalu cadangkan database."
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menghapus entri dari tabel database kustom."
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "Menambahkan bidang baru pada keluaran endpoint kustom Anda. Bisa berupa bidang kustom, bidang pos, bidang tabel kustom, dan sebagainya."
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "Pada versi dasar, Anda hanya dapat menambahkan %d parameter kustom URL. Dapatkan Pro untuk menambahkan parameter kustom URL tanpa batas."
+      ],
+      "Endpoint Visibility": [
+        "Visibilitas Endpoint"
+      ],
+      "Switch on/off this particular endpoint": [
+        "Aktifkan/nonaktifkan endpoint ini"
+      ],
+      "Remove Endpoint": [
+        "Buang Endpoint"
+      ],
+      "Edit Custom Table": [
+        "Sunting Tabel Kustom"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Anda harus yakin dengan apa yang Anda lakukan. Endpoint ini memungkinkan Anda memperbarui satu entri maupun serangkaian entri dari tabel database mana pun, bahkan tabel bawaan WordPress. Jadi, perhatikan khususnya bagian Filter dan selalu cadangkan database."
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menyunting data dari tabel database kustom."
+      ],
+      "Loading more options...": [
+        "Memuat opsi lainnya..."
+      ],
+      "Edit Post": [
+        "Sunting Pos"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "Gunakan tindakan ini jika Anda ingin menyunting pos melalui endpoint ini, beserta taksonomi dan bidang kustom yang terkait"
+      ],
+      "Type to store": [
+        "Tipe yang disimpan"
+      ],
+      "Select a data type": [
+        "Pilih tipe data"
+      ],
+      "Add a column": [
+        "Tambah kolom"
+      ],
+      "Columns (%d)": [
+        "Kolom (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "Gunakan bagian ini untuk menentukan cara kolom tabel kustom akan diperbarui."
+      ],
+      "Term group": [
+        "Grup term"
+      ],
+      "Taxonomy ID": [
+        "ID taksonomi"
+      ],
+      "Description": [
+        "Deskripsi"
+      ],
+      "Please choose a table first!": [
+        "Pilih tabel terlebih dahulu!"
+      ],
+      "Custom Field Name": [
+        "Nama Bidang Kustom"
+      ],
+      "Custom Field Value": [
+        "Nilai Bidang Kustom"
+      ],
+      "Create Posts": [
+        "Buat Pos"
+      ],
+      "Request Header": [
+        "Header Permintaan"
+      ],
+      "Header name": [
+        "Nama header"
+      ],
+      "Request Headers": [
+        "Header Permintaan"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "Di sini Anda dapat menentukan header untuk permintaan Anda. Jika perlu mengirim header autentikasi, di sinilah tempatnya."
+      ],
+      "Add a request header": [
+        "Tambah header permintaan"
+      ],
+      "Limit & Offset": [
+        "Batas & Offset"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "Gunakan bagian ini untuk membatasi (Limit) jumlah item yang ingin ditampilkan dan untuk melewati (Offset) item."
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "Bagian ini juga sangat berguna jika Anda ingin menambahkan paginasi pada endpoint."
+      ],
+      "Offset": [
+        "Offset"
+      ],
+      "Items Per Page": [
+        "Item Per Halaman"
+      ],
+      "Display Posts Data": [
+        "Tampilkan Data Pos"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menampilkan pos beserta bidang kustom pos."
+      ],
+      "Edit User": [
+        "Sunting Pengguna"
+      ],
+      "Namespace:": [
+        "Namespace:"
+      ],
+      "For example: v1/my-company": [
+        "Contoh: v1/perusahaan-saya"
+      ],
+      "Route Name:": [
+        "Nama Rute:"
+      ],
+      "For example: products/list": [
+        "Contoh: produk/daftar"
+      ],
+      "Custom endpoint URL (after save):": [
+        "URL endpoint kustom (setelah disimpan):"
+      ],
+      "Post IDs": [
+        "ID pos"
+      ],
+      "Value (separated by comma)": [
+        "Nilai (dipisahkan koma)"
+      ],
+      "Include term IDs": [
+        "Sertakan ID term"
+      ],
+      "Exclude term IDs": [
+        "Kecualikan ID term"
+      ],
+      "Term names": [
+        "Nama term"
+      ],
+      "Term slugs": [
+        "Slug term"
+      ],
+      "Term taxonomy IDs": [
+        "ID taksonomi term"
+      ],
+      "Hierarchical": [
+        "Hierarkis"
+      ],
+      "Search": [
+        "Cari"
+      ],
+      "Name like": [
+        "Nama mirip"
+      ],
+      "Description like": [
+        "Deskripsi mirip"
+      ],
+      "Child of": [
+        "Anak dari"
+      ],
+      "Childless": [
+        "Tanpa anak"
+      ],
+      "Cache domain": [
+        "Domain cache"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Gunakan bagian ini untuk menambahkan filter pada satu atau beberapa bidang bawaan taksonomi. Anda dapat menetapkan nilai tetap atau menggunakan parameter yang sudah ditentukan."
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "Gunakan bagian ini untuk menentukan cara kolom entri baru akan diisi pada tabel kustom Anda."
+      ],
+      "User Password": [
+        "Kata sandi pengguna"
+      ],
+      "Request Parameter": [
+        "Parameter Permintaan"
+      ],
+      "Parameter Name": [
+        "Nama Parameter"
+      ],
+      "Request Parameters": [
+        "Parameter Permintaan"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "Di sini Anda menentukan parameter kueri kustom yang ingin dikirim bersama permintaan. Tambahkan Parameter Permintaan sebanyak yang Anda inginkan untuk menyusun URL permintaan."
+      ],
+      "Add a request parameter": [
+        "Tambah parameter permintaan"
+      ],
+      "Create": [
+        "Buat"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk membuat pos"
+      ],
+      "Display": [
+        "Tampilkan"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan pos"
+      ],
+      "Edit": [
+        "Sunting"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyunting pos"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk membuat istilah taksonomi"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan istilah taksonomi"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk membuat pengguna"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan pengguna"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyunting pengguna"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyisipkan data ke tabel database kustom mana pun"
+      ],
+      "Delete": [
+        "Hapus"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menghapus data dari tabel database kustom"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan data dari tabel database kustom Anda"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyunting data dari tabel database kustom"
+      ],
+      "Custom SQL Query": [
+        "Kueri SQL Kustom"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "Tindakan ini dapat digunakan untuk menjalankan kueri SQL kustom guna menampilkan, memperbarui, membuat, atau menghapus entri tabel"
+      ],
+      "REST API call": [
+        "Panggilan REST API"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "Tipe Endpoint"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "Di sinilah Anda menentukan inti endpoint Anda. Opsi ini akan membuka fitur yang dikhususkan untuk tipe endpoint tertentu."
+      ],
+      "Posts": [
+        "Pos"
+      ],
+      "Taxonomies": [
+        "Taksonomi"
+      ],
+      "Users": [
+        "Pengguna"
+      ],
+      "Custom Table": [
+        "Tabel Kustom"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "Lanjutan"
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "Saat ini Anda memiliki beberapa parameter kustom yang dapat digunakan di bagian ini. Setiap kali melihat kata \"Sumber\", Anda dapat memilih opsi \"Parameter Kustom\" lalu memilih salah satu parameter kustom Anda:"
+      ],
+      "Should skip the first level on arrays": [
+        "Lewati tingkat pertama pada array"
+      ],
+      "Create Entries on Custom Tables": [
+        "Buat Entri di Tabel Kustom"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menyisipkan data ke tabel database kustom mana pun."
+      ],
+      "Perform Custom External Requests": [
+        "Lakukan Permintaan Eksternal Kustom"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "Gunakan tindakan ini jika Anda ingin melakukan panggilan REST melalui endpoint Anda sendiri. Ini sangat praktis ketika Anda perlu memberi tahu layanan pihak ketiga setelah tindakan tertentu selesai."
+      ],
+      "Filters (%d)": [
+        "Filter (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "Gunakan bagian ini untuk mempersempit entri yang akan dihapus:"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "Gunakan bagian ini untuk menambahkan satu atau beberapa filter bidang kustom pada endpoint Anda. Anda dapat menetapkan nilai tetap atau memilih parameter yang sudah ditentukan."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "Jika perlu mengelompokkan beberapa kondisi, buat Grup Kueri lalu hubungkan bidang meta Anda."
+      ],
+      "Add custom field filter": [
+        "Tambah filter bidang kustom"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "Anda harus yakin dengan apa yang Anda lakukan. Endpoint ini memungkinkan Anda memperbarui satu entri maupun serangkaian entri dari tabel database mana pun, bahkan tabel bawaan WordPress. Jadi, perhatikan kueri yang Anda tulis; kueri yang salah dapat membuat situs Anda sama sekali tidak bisa digunakan."
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "Ini adalah tipe endpoint yang sangat lanjutan. Tipe ini ditujukan bagi pengembang untuk menulis kueri SQL kustom yang akan dijalankan oleh endpoint. Jika Anda menulis kueri SELECT kustom, hasil kueri tersebut akan dikembalikan."
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "Jika Anda tidak yakin dengan apa yang Anda lakukan, pilih tipe endpoint lain."
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "Anda dapat menggunakan placeholder untuk menggantikan parameter URL ke dalam kueri SQL kustom Anda. Caranya, apit dengan %, seperti ID = %post_id% - dengan post_id adalah parameter URL kustom Anda untuk endpoint tersebut."
+      ],
+      "Display Taxonomies": [
+        "Tampilkan Taksonomi"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "Tindakan ini digunakan setiap kali Anda ingin menampilkan istilah taksonomi beserta bidang meta istilah."
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

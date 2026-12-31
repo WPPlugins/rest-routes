@@ -1,0 +1,3380 @@
+# Copyright (C) 2026 Rest Routes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rest Routes 5.6.0\n"
+"Report-Msgid-Bugs-To: https://www.restroutes.com\n"
+"POT-Creation-Date: 2026-12-31T08:32:30+00:00\n"
+"PO-Revision-Date: 2026-12-31 08:14+0000\n"
+"Last-Translator: Rest Routes\n"
+"Language-Team: Rest Routes\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: rest-routes\n"
+"X-Generator: rest-routes i18n-json-to-po\n"
+
+#. Plugin Name of the plugin
+#: rest-routes.php:3
+msgid "Rest Routes – Custom Endpoints for the REST API"
+msgstr "Rest Routes – Endpoint Kustom untuk REST API"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: rest-routes.php:4 rest-routes.php:7
+msgid "https://www.restroutes.com"
+msgstr "https://www.restroutes.com"
+
+#. Description of the plugin
+#: rest-routes.php:5
+msgid ""
+"Extend the WordPress REST API by creating unlimited advanced custom routes "
+"for your site."
+msgstr ""
+"Perluas REST API WordPress dengan membuat rute kustom tingkat lanjut tanpa "
+"batas untuk situs Anda."
+
+#. Author of the plugin
+#: rest-routes.php:6 includes/Hooks/Abilities/Registration.php:42
+#: includes/Hooks/Menu/Admin.php:35
+msgid "Rest Routes"
+msgstr "Rest Routes"
+
+#: includes/AI/Providers/AnthropicProvider.php:73
+msgid "Anthropic request failed."
+msgstr "Permintaan ke Anthropic gagal."
+
+#: includes/AI/Providers/AnthropicProvider.php:90
+#: includes/AI/Providers/OpenAIProvider.php:77
+#: includes/AI/Providers/OpenAIProvider.php:128
+msgid "The AI provider returned an empty response."
+msgstr "Penyedia AI mengembalikan respons kosong."
+
+#: includes/AI/Providers/AnthropicProvider.php:102
+#: includes/AI/Providers/OpenAIProvider.php:174
+msgid "The AI provider returned invalid JSON."
+msgstr "Penyedia AI mengembalikan JSON yang tidak valid."
+
+#: includes/AI/Providers/OpenAIProvider.php:63
+#: includes/AI/Providers/OpenAIProvider.php:119
+msgid "OpenAI request failed."
+msgstr "Permintaan ke OpenAI gagal."
+
+#: includes/AI/RouteGenerator.php:72
+msgid ""
+"You must consent to sending prompts and site context to your configured AI "
+"provider."
+msgstr ""
+"Anda harus menyetujui pengiriman prompt dan konteks situs ke penyedia AI "
+"yang Anda konfigurasikan."
+
+#: includes/AI/RouteGenerator.php:85
+msgid "Configure an AI API key before generating routes."
+msgstr "Konfigurasikan API key AI sebelum membuat rute."
+
+#: includes/AI/RouteGenerator.php:94
+msgid "AI generation rate limit exceeded. Try again later."
+msgstr "Batas permintaan pembuatan AI terlampaui. Coba lagi nanti."
+
+#: includes/AI/RouteGenerator.php:160
+msgid "AI generation failed after retries."
+msgstr "Pembuatan AI gagal setelah beberapa kali percobaan."
+
+#: includes/Authoring/RouteRepository.php:80
+msgid "Route not found."
+msgstr "Rute tidak ditemukan."
+
+#: includes/Authoring/RouteRepository.php:238
+msgid "A route with this namespace and name already exists."
+msgstr "Rute dengan namespace dan nama ini sudah ada."
+
+#: includes/Hooks/Abilities/Registration.php:43
+msgid "Author and validate custom REST API routes."
+msgstr "Buat dan validasi rute REST API kustom."
+
+#: includes/Hooks/Abilities/Registration.php:63
+msgid "Get Rest Routes schema"
+msgstr "Ambil skema Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:64
+msgid "Returns the JSON Schema for rest_route_settings."
+msgstr "Mengembalikan JSON Schema untuk rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:93
+msgid "Validate Rest Routes config"
+msgstr "Validasi konfigurasi Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:94
+msgid "Dry-run validation of a rest_route_settings object."
+msgstr "Validasi uji coba (dry-run) untuk objek rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:136
+msgid "List Rest Routes"
+msgstr "Daftar rute Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:137
+msgid "List custom routes (id, namespace, routeName, enabled)."
+msgstr "Menampilkan daftar rute kustom (id, namespace, routeName, enabled)."
+
+#: includes/Hooks/Abilities/Registration.php:159
+msgid "Get Rest Route"
+msgstr "Ambil Rute Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:160
+msgid "Fetch full settings for a route by ID."
+msgstr "Mengambil pengaturan lengkap sebuah rute berdasarkan ID."
+
+#: includes/Hooks/Abilities/Registration.php:189
+msgid "Get Rest Routes site context"
+msgstr "Ambil konteks situs Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:190
+msgid "Post types, taxonomies, and hints for route generation."
+msgstr "Tipe pos, taksonomi, dan petunjuk untuk pembuatan rute."
+
+#: includes/Hooks/Abilities/Registration.php:212
+msgid "Create Rest Route"
+msgstr "Buat Rute Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:213
+msgid "Create a validated custom route from rest_route_settings JSON."
+msgstr "Membuat rute kustom tervalidasi dari JSON rest_route_settings."
+
+#: includes/Hooks/Abilities/Registration.php:247
+msgid "Update Rest Route"
+msgstr "Perbarui Rute Rest Routes"
+
+#: includes/Hooks/Abilities/Registration.php:248
+msgid "Update a route with validated rest_route_settings JSON."
+msgstr "Memperbarui rute dengan JSON rest_route_settings yang tervalidasi."
+
+#: includes/Hooks/CLI/Commands.php:113
+msgid "Valid."
+msgstr "Valid."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:159
+#, php-format
+msgid "Created route %d."
+msgstr "Rute %d dibuat."
+
+#. translators: %d: route post ID
+#: includes/Hooks/CLI/Commands.php:194
+#, php-format
+msgid "Updated route %d."
+msgstr "Rute %d diperbarui."
+
+#: includes/Hooks/CLI/Commands.php:209
+msgid "Missing capability rest_routes_manage_routes."
+msgstr "Kapabilitas rest_routes_manage_routes tidak dimiliki."
+
+#: includes/Hooks/CLI/Commands.php:231
+msgid "This command requires Rest Routes Pro."
+msgstr "Perintah ini memerlukan Rest Routes Pro."
+
+#: includes/Hooks/CLI/Commands.php:244
+msgid "Pass --file=path/to/route.json"
+msgstr "Berikan --file=path/ke/route.json"
+
+#. translators: %s: file path
+#: includes/Hooks/CLI/Commands.php:253
+#, php-format
+msgid "File is not readable: %s"
+msgstr "Berkas tidak dapat dibaca: %s"
+
+#: includes/Hooks/CLI/Commands.php:262
+msgid "Invalid JSON in file."
+msgstr "JSON di dalam berkas tidak valid."
+
+#: includes/Hooks/Menu/Admin.php:32
+msgid "Rest Routes Pro"
+msgstr "Rest Routes Pro"
+
+#: includes/Hooks/Menu/Admin.php:56
+msgid "Rest Routes: Routes"
+msgstr "Rest Routes: Rute"
+
+#: includes/Hooks/Menu/Admin.php:57
+msgid "Routes"
+msgstr "Rute"
+
+#: includes/Hooks/Menu/Admin.php:67
+msgid "Rest Routes: Add New Route"
+msgstr "Rest Routes: Tambah Rute Baru"
+
+#: includes/Hooks/Menu/Admin.php:68 includes/Hooks/Menu/Admin.php:141
+#: includes/Hooks/PostType/Registration.php:29
+msgid "Add New Route"
+msgstr "Tambah Rute Baru"
+
+#: includes/Hooks/Menu/Admin.php:78 includes/Hooks/Menu/Admin.php:79
+msgid "Rest Routes: Edit Route"
+msgstr "Rest Routes: Sunting Rute"
+
+#. translators: %s: plugin name (Rest Routes or Rest Routes Pro).
+#: includes/Hooks/Menu/Admin.php:102
+#, php-format
+msgid "Welcome to %s"
+msgstr "Selamat datang di %s"
+
+#. translators: 1: documentation URL, 2: contact page URL.
+#: includes/Hooks/Menu/Admin.php:108
+#, php-format
+msgid ""
+"All the features are fully covered in our <a href=\"%1$s\" "
+"target=\"_blank\">Documentation</a>. If you need any further assistance you "
+"can reach us through the <a href=\"%2$s\" target=\"_blank\">Contact Us</a> "
+"page or writing to hello@restroutes.com."
+msgstr ""
+"Semua fitur dibahas lengkap dalam <a href=\"%1$s\" "
+"target=\"_blank\">Dokumentasi</a> kami. Jika Anda memerlukan bantuan lebih "
+"lanjut, hubungi kami melalui halaman <a href=\"%2$s\" "
+"target=\"_blank\">Hubungi Kami</a> atau kirim email ke hello@restroutes.com."
+
+#. translators: %s: blog URL.
+#: includes/Hooks/Menu/Admin.php:121
+#, php-format
+msgid ""
+"Make sure to subscribe to <a href=\"%s\" target=\"_blank\">Our Blog</a> to "
+"receive hints, updates and announcements."
+msgstr ""
+"Pastikan untuk berlangganan <a href=\"%s\" target=\"_blank\">Blog Kami</a> "
+"agar menerima tips, pembaruan, dan pengumuman."
+
+#: includes/Hooks/Menu/Admin.php:136
+msgid "Manage your routes or create a fresh one."
+msgstr "Kelola rute Anda atau buat yang baru."
+
+#: includes/Hooks/Menu/Admin.php:143
+msgid "My Routes"
+msgstr "Rute Saya"
+
+#: includes/Hooks/Menu/Admin.php:147
+msgid "Front-end Developers"
+msgstr "Pengembang Front-end"
+
+#: includes/Hooks/Menu/Admin.php:148
+msgid ""
+"If you are a WordPress front-end developer or a mobile developer that uses "
+"WordPress as a back-end service you would take a lot from Rest Routes. You "
+"can build your front-end applications using any framework of your choice "
+"(React, Vue, etc.) and then use Rest Routes to design the custom endpoints "
+"that they will consume without the need of touching PHP code for it."
+msgstr ""
+"Jika Anda pengembang front-end WordPress atau pengembang seluler yang "
+"menggunakan WordPress sebagai layanan back-end, Rest Routes akan sangat "
+"bermanfaat. Anda dapat membangun aplikasi front-end dengan framework pilihan "
+"Anda (React, Vue, dll.), lalu menggunakan Rest Routes untuk merancang "
+"endpoint kustom yang akan digunakan aplikasi tersebut tanpa perlu menyentuh "
+"kode PHP."
+
+#: includes/Hooks/Menu/Admin.php:158
+msgid "Integration with third-party APIs"
+msgstr "Integrasi dengan API pihak ketiga"
+
+#: includes/Hooks/Menu/Admin.php:159
+msgid ""
+"This plugin is recommended for you that is developing WordPress applications "
+"that need to communicate with external servers. You can easily build custom "
+"routes that will both expose data to the third-party server and populate "
+"data into your WordPress application database."
+msgstr ""
+"Plugin ini direkomendasikan bagi Anda yang mengembangkan aplikasi WordPress "
+"yang perlu berkomunikasi dengan server eksternal. Anda dapat dengan mudah "
+"membuat rute kustom yang menyediakan data ke server pihak ketiga sekaligus "
+"mengisi data ke database aplikasi WordPress Anda."
+
+#: includes/Hooks/Menu/Admin.php:167
+msgid "WordPress Headless Applications"
+msgstr "Aplikasi WordPress Headless"
+
+#: includes/Hooks/Menu/Admin.php:168
+msgid ""
+"If you are simply using the WordPress as a back-end application, which means "
+"that you are not using anything related to the front-end of the WordPress, "
+"such as Themes, then this plugin is fully recommended for you. You can "
+"easily build custom routes that will let you expose your back-end data and "
+"also populate existing database tables."
+msgstr ""
+"Jika Anda hanya menggunakan WordPress sebagai aplikasi back-end, artinya "
+"tidak menggunakan apa pun yang terkait dengan front-end WordPress, seperti "
+"Tema, plugin ini sangat direkomendasikan untuk Anda. Anda dapat dengan mudah "
+"membuat rute kustom untuk menyediakan data back-end dan juga mengisi tabel "
+"database yang sudah ada."
+
+#: includes/Hooks/Menu/Admin.php:178
+msgid "Documentation & Help"
+msgstr "Dokumentasi & Bantuan"
+
+#: includes/Hooks/Menu/Admin.php:183
+msgid "Using the Custom SQL Query endpoint type"
+msgstr "Menggunakan tipe endpoint Kueri SQL Kustom"
+
+#: includes/Hooks/Menu/Admin.php:188
+msgid ""
+"Showing custom post types / custom fields and filtering through URL parameter"
+msgstr ""
+"Menampilkan tipe pos kustom / bidang kustom dan memfilter lewat parameter URL"
+
+#: includes/Hooks/Menu/Admin.php:193
+msgid "Creating custom post types / custom fields"
+msgstr "Membuat tipe pos kustom / bidang kustom"
+
+#: includes/Hooks/Menu/Admin.php:216
+msgid "Dashboard"
+msgstr "Dasbor"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:36
+#: includes/Hooks/Menu/AiBuilderPage.php:117
+#: includes/Hooks/Menu/AiBuilderPage.php:138
+msgid "AI Route Builder"
+msgstr "Pembuat Rute AI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:37
+msgid "AI Builder"
+msgstr "Pembuat AI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:88
+msgid "Request failed"
+msgstr "Permintaan gagal"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:89
+msgid "API key is saved (hidden). Enter a new key to replace it."
+msgstr ""
+"API key tersimpan (disembunyikan). Masukkan kunci baru untuk menggantinya."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:93
+msgid "No API key saved yet."
+msgstr "Belum ada API key yang disimpan."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:94
+msgid "Saving…"
+msgstr "Menyimpan…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:95
+msgid "Saved."
+msgstr "Tersimpan."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:96
+msgid "Generating…"
+msgstr "Membuat…"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:97
+msgid "Preview ready."
+msgstr "Pratinjau siap."
+
+#. translators: %d: saved route post ID
+#: includes/Hooks/Menu/AiBuilderPage.php:99
+#, php-format
+msgid "Saved route #%d."
+msgstr "Rute #%d disimpan."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:100
+msgid "enabled:"
+msgstr "diaktifkan:"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:110
+msgid "You do not have permission to access this page."
+msgstr "Anda tidak memiliki izin untuk mengakses halaman ini."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:119
+msgid "The AI Route Builder is available in Rest Routes Pro."
+msgstr "Pembuat Rute AI tersedia di Rest Routes Pro."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:131
+msgid ""
+"GET published products, filter by category slug param, return title and "
+"featured image; require edit_posts"
+msgstr ""
+"GET produk yang terbit, filter berdasarkan parameter slug kategori, "
+"kembalikan judul dan gambar unggulan; wajibkan edit_posts"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:142
+msgid ""
+"Describe the endpoint you want. Preview the validated JSON, then save. "
+"Custom SQL is never generated."
+msgstr ""
+"Jelaskan endpoint yang Anda inginkan. Pratinjau JSON yang tervalidasi, lalu "
+"simpan. SQL kustom tidak pernah dibuat."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:156
+msgid "Provider settings (BYO key)"
+msgstr "Pengaturan penyedia (kunci BYO)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:161
+msgid ""
+"Keys are encrypted at rest and never sent back to the browser after save. "
+"Prompts go only to the provider you configure — Rest Routes does not host an "
+"LLM proxy."
+msgstr ""
+"Kunci dienkripsi saat disimpan dan tidak pernah dikirim kembali ke peramban "
+"setelah disimpan. Prompt hanya dikirim ke penyedia yang Anda konfigurasikan "
+"— Rest Routes tidak menyediakan proxy LLM."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:172
+msgid "Provider"
+msgstr "Penyedia"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:179
+msgid "OpenAI-compatible"
+msgstr "Kompatibel dengan OpenAI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:186
+msgid "Anthropic"
+msgstr "Anthropic"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:194
+msgid "Model"
+msgstr "Model"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:209
+msgid "Base URL (optional)"
+msgstr "URL dasar (opsional)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:224
+msgid "API key"
+msgstr "API key"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:239
+msgid "Consent"
+msgstr "Persetujuan"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:246
+msgid ""
+"I understand prompts and site context (post types, taxonomies) will be sent "
+"to my configured AI provider."
+msgstr ""
+"Saya memahami bahwa prompt dan konteks situs (tipe pos, taksonomi) akan "
+"dikirim ke penyedia AI yang saya konfigurasikan."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:262
+msgid "Save AI settings"
+msgstr "Simpan pengaturan AI"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:269
+msgid "Build with AI"
+msgstr "Buat dengan AI"
+
+#. translators: %d: route ID
+#: includes/Hooks/Menu/AiBuilderPage.php:275
+#, php-format
+msgid ""
+"Iterating on route #%d. Clear the route ID below to create a new route "
+"instead."
+msgstr ""
+"Mengiterasi rute #%d. Kosongkan ID rute di bawah untuk membuat rute baru."
+
+#: includes/Hooks/Menu/AiBuilderPage.php:287
+msgid "Existing route ID (optional)"
+msgstr "ID rute yang ada (opsional)"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:302
+msgid "Describe the route"
+msgstr "Jelaskan rute"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:317
+msgid "Generate preview"
+msgstr "Buat pratinjau"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:322
+msgid "Preview"
+msgstr "Pratinjau"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:327
+msgid "View JSON"
+msgstr "Lihat JSON"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:337
+msgid "Save route"
+msgstr "Simpan rute"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:345
+msgid "Open in visual editor"
+msgstr "Buka di editor visual"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:386
+msgid "Want help authoring this route?"
+msgstr "Perlu bantuan menyusun rute ini?"
+
+#: includes/Hooks/Menu/AiBuilderPage.php:388
+msgid "Edit with AI"
+msgstr "Sunting dengan AI"
+
+#: includes/Hooks/PostType/Registration.php:24
+msgctxt "post type general name"
+msgid "Routes"
+msgstr "Rute"
+
+#: includes/Hooks/PostType/Registration.php:25
+msgctxt "post type singular name"
+msgid "Route"
+msgstr "Rute"
+
+#: includes/Hooks/PostType/Registration.php:26
+msgctxt "admin menu"
+msgid "Routes"
+msgstr "Rute"
+
+#: includes/Hooks/PostType/Registration.php:27
+msgctxt "add new on admin bar"
+msgid "Route"
+msgstr "Rute"
+
+#: includes/Hooks/PostType/Registration.php:28
+msgctxt "book"
+msgid "Add New"
+msgstr "Tambah Baru"
+
+#: includes/Hooks/PostType/Registration.php:30
+msgid "New Route"
+msgstr "Rute Baru"
+
+#: includes/Hooks/PostType/Registration.php:31
+msgid "Edit Route"
+msgstr "Sunting Rute"
+
+#: includes/Hooks/PostType/Registration.php:32
+msgid "View Route"
+msgstr "Lihat Rute"
+
+#: includes/Hooks/PostType/Registration.php:33
+msgid "All Routes"
+msgstr "Semua Rute"
+
+#: includes/Hooks/PostType/Registration.php:34
+msgid "Search Routes"
+msgstr "Cari Rute"
+
+#: includes/Hooks/PostType/Registration.php:35
+msgid "Parent Routes:"
+msgstr "Rute Induk:"
+
+#: includes/Hooks/PostType/Registration.php:36
+msgid "No routes found."
+msgstr "Rute tidak ditemukan."
+
+#: includes/Hooks/PostType/Registration.php:37
+msgid "No routes found in Trash."
+msgstr "Tidak ada rute di Tong Sampah."
+
+#: includes/Hooks/PostType/Registration.php:42
+msgid "Description."
+msgstr "Deskripsi."
+
+#: includes/Hooks/PostType/RouteDuplication.php:42
+msgid "Duplicate this item"
+msgstr "Duplikasi item ini"
+
+#: includes/Hooks/PostType/RouteDuplication.php:43
+msgid "Duplicate"
+msgstr "Duplikasi"
+
+#: includes/Hooks/PostType/RouteDuplication.php:52
+msgid "Sorry, you are not allowed to duplicate routes."
+msgstr "Maaf, Anda tidak diizinkan menduplikasi rute."
+
+#: includes/Hooks/PostType/RouteDuplication.php:61
+msgid "No post to duplicate has been supplied!"
+msgstr "Tidak ada pos yang diberikan untuk diduplikasi!"
+
+#: includes/Hooks/PostType/RouteDuplication.php:83
+msgid "Invalid route to duplicate."
+msgstr "Rute yang akan diduplikasi tidak valid."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:33
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:32
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:32
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:31
+#: includes/Hooks/REST/Actions/DeleteCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/DisplayCustomTable/Callback.php:34
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:35
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:34
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:31
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:33
+msgid "Endpoint could not be found"
+msgstr "Endpoint tidak dapat ditemukan"
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/Callback.php:44
+msgid ""
+"There was a problem while trying to insert a new entity. Please double-check "
+"your custom route settings and see if you are not missing something."
+msgstr ""
+"Terjadi masalah saat mencoba menyisipkan entitas baru. Periksa kembali "
+"pengaturan rute kustom Anda dan pastikan tidak ada yang terlewat."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:35
+#: includes/Hooks/REST/Actions/DisplayCustomTable/QueryBuilder.php:47
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:34
+msgid "Please choose a valid table."
+msgstr "Pilih tabel yang valid."
+
+#: includes/Hooks/REST/Actions/CreateCustomTable/QueryBuilder.php:52
+msgid "Please provide at least one valid column to insert."
+msgstr "Berikan setidaknya satu kolom valid untuk disisipkan."
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:45
+msgid "Post could not be created"
+msgstr "Pos tidak dapat dibuat"
+
+#: includes/Hooks/REST/Actions/CreatePosts/Callback.php:82
+msgid "Post created"
+msgstr "Pos dibuat"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:54
+msgid "Taxonomy term could not be created"
+msgstr "Istilah taksonomi tidak dapat dibuat"
+
+#: includes/Hooks/REST/Actions/CreateTaxonomies/Callback.php:82
+msgid "Taxonomy created"
+msgstr "Taksonomi dibuat"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:48
+msgid "User could not be created"
+msgstr "Pengguna tidak dapat dibuat"
+
+#: includes/Hooks/REST/Actions/CreateUsers/Callback.php:68
+msgid "User created"
+msgstr "Pengguna dibuat"
+
+#: includes/Hooks/REST/Actions/CreateUsers/UserCreation.php:39
+msgid "Password is a required parameter"
+msgstr "Kata sandi adalah parameter wajib"
+
+#: includes/Hooks/REST/Actions/CustomSQLQuery/Callback.php:75
+msgid "Multiple SQL statements are not allowed."
+msgstr "Beberapa pernyataan SQL sekaligus tidak diizinkan."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:35
+msgid ""
+"You want to delete items from a custom table but forgot to choose a valid "
+"table."
+msgstr ""
+"Anda ingin menghapus item dari tabel kustom tetapi lupa memilih tabel yang "
+"valid."
+
+#: includes/Hooks/REST/Actions/DeleteCustomTable/QueryBuilder.php:49
+msgid "Delete requires at least one WHERE filter."
+msgstr "Penghapusan memerlukan setidaknya satu filter WHERE."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/Callback.php:58
+msgid "No data has been updated"
+msgstr "Tidak ada data yang diperbarui"
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:44
+msgid "Please provide at least one column to update."
+msgstr "Berikan setidaknya satu kolom untuk diperbarui."
+
+#: includes/Hooks/REST/Actions/EditCustomTable/QueryBuilder.php:56
+msgid "Update requires at least one WHERE filter."
+msgstr "Pembaruan memerlukan setidaknya satu filter WHERE."
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:46
+msgid "Post could not be updated"
+msgstr "Pos tidak dapat diperbarui"
+
+#: includes/Hooks/REST/Actions/EditPost/Callback.php:78
+msgid "Post updated"
+msgstr "Pos diperbarui"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:43
+msgid "User could not be updated"
+msgstr "Pengguna tidak dapat diperbarui"
+
+#: includes/Hooks/REST/Actions/EditUser/Callback.php:63
+msgid "User updated"
+msgstr "Pengguna diperbarui"
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:56
+msgid "Invalid HTTP method configured for REST API call."
+msgstr "Metode HTTP yang dikonfigurasi untuk panggilan REST API tidak valid."
+
+#: includes/Hooks/REST/Actions/RestApiCall/Callback.php:64
+msgid "Invalid or disallowed outbound URL configured for REST API call."
+msgstr ""
+"URL keluar yang dikonfigurasi untuk panggilan REST API tidak valid atau "
+"tidak diizinkan."
+
+#: includes/Hooks/REST/AuthoringController.php:209
+msgid "Sorry, you are not allowed to manage Rest Routes."
+msgstr "Maaf, Anda tidak diizinkan mengelola Rest Routes."
+
+#: includes/Hooks/REST/AuthoringController.php:228
+msgid ""
+"Creating and updating routes via the authoring API requires Rest Routes Pro."
+msgstr ""
+"Membuat dan memperbarui rute melalui API penyusunan memerlukan Rest Routes "
+"Pro."
+
+#: includes/Hooks/REST/AuthoringController.php:328
+msgid "Pass confirm=1 to apply updates via the authoring API."
+msgstr "Berikan confirm=1 untuk menerapkan pembaruan melalui API penyusunan."
+
+#: includes/Hooks/REST/AuthoringController.php:429
+msgid "Prompt is required."
+msgstr "Prompt wajib diisi."
+
+#: includes/Hooks/REST/AuthoringController.php:496
+msgid "AI Builder requires Pro."
+msgstr "Pembuat AI memerlukan Pro."
+
+#: includes/Hooks/REST/CustomTables.php:92
+msgid "Sorry, you are not allowed to access custom table schema."
+msgstr "Maaf, Anda tidak diizinkan mengakses skema tabel kustom."
+
+#: includes/Hooks/REST/NewRoute.php:97
+msgid "Sorry, you are not allowed to view routes."
+msgstr "Maaf, Anda tidak diizinkan melihat rute."
+
+#: includes/Hooks/REST/NewRoute.php:105
+msgid "Sorry, you are not allowed to create new routes."
+msgstr "Maaf, Anda tidak diizinkan membuat rute baru."
+
+#: includes/Hooks/REST/NewRoute.php:114
+msgid "Cannot create existing route."
+msgstr "Tidak dapat membuat rute yang sudah ada."
+
+#: includes/Hooks/REST/NewRoute.php:123
+msgid "Invalid settings"
+msgstr "Pengaturan tidak valid"
+
+#: includes/Repository/CustomTable.php:103
+msgid "Invalid table name."
+msgstr "Nama tabel tidak valid."
+
+#: includes/Repository/CustomTable.php:113
+msgid "Table is not in the allowlist of known tables."
+msgstr "Tabel tidak ada dalam daftar tabel yang diizinkan."
+
+#: includes/Schema/RouteSettingsValidator.php:35
+msgid "Route settings must be an object."
+msgstr "Pengaturan rute harus berupa objek."
+
+#: includes/Schema/RouteSettingsValidator.php:102
+msgid "Route settings failed schema validation."
+msgstr "Pengaturan rute gagal dalam validasi skema."
+
+#: assets/ai-builder/ai-builder.js:131
+msgid "cap"
+msgstr "kapabilitas"
+
+#: assets/ai-builder/ai-builder.js:135
+msgid "params:"
+msgstr "parameter:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:14
+msgid "Namespace:"
+msgstr "Namespace:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:21
+msgid "For example: v1/my-company"
+msgstr "Contoh: v1/perusahaan-saya"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:25
+msgid "Route Name:"
+msgstr "Nama Rute:"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:32
+msgid "For example: products/list"
+msgstr "Contoh: produk/daftar"
+
+#: src/js/components/customRoute/BasicSettings/BasicSettings.js:36
+msgid "Custom endpoint URL (after save):"
+msgstr "URL endpoint kustom (setelah disimpan):"
+
+#. translators: %d: maximum custom field filters in free
+#: src/js/components/customRoute/ClassicCustomFieldsNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d Custom Field. Get "
+"Pro to add unlimited custom field filters."
+msgstr ""
+"Pada versi dasar, Anda hanya dapat menambahkan %d Bidang Kustom. Dapatkan "
+"Pro untuk menambahkan filter bidang kustom tanpa batas."
+
+#. translators: %d: maximum URL custom parameters in free
+#: src/js/components/customRoute/ClassicCustomParametersNotice.js:11
+msgid ""
+"Through the basic version you are limited to add only %d URL custom "
+"parameter. Get Pro to add unlimited URL custom parameters."
+msgstr ""
+"Pada versi dasar, Anda hanya dapat menambahkan %d parameter kustom URL. "
+"Dapatkan Pro untuk menambahkan parameter kustom URL tanpa batas."
+
+#. translators: %d: maximum output fields in free
+#: src/js/components/customRoute/ClassicOutputNotice.js:11
+msgid ""
+"Through the basic version you are limited to output only %d. Get Pro to "
+"output unlimited fields."
+msgstr ""
+"Pada versi dasar, Anda hanya dapat menampilkan %d. Dapatkan Pro untuk "
+"menampilkan bidang tanpa batas."
+
+#: src/js/components/customRoute/customRoute.js:177
+#: src/js/components/customRoute/customRoute.js:224
+msgid "createPost"
+msgstr "createPost"
+
+#: src/js/components/customRoute/customRoute.js:250
+#: src/js/components/customRoute/customRoute.js:258
+msgid "mainRelationType"
+msgstr "mainRelationType"
+
+#: src/js/components/customRoute/customRoute.js:284
+msgid "Switch on/off the whole route"
+msgstr "Aktifkan/nonaktifkan seluruh rute"
+
+#: src/js/components/customRoute/customRoute.js:295
+msgid ""
+"You are using a basic version of Rest Routes. Upgrade now for unlocking all "
+"the powerful features of Rest Routes Pro!"
+msgstr ""
+"Anda menggunakan versi dasar Rest Routes. Tingkatkan sekarang untuk membuka "
+"semua fitur andal Rest Routes Pro!"
+
+#: src/js/components/customRoute/customRoute.js:301
+msgid "Save"
+msgstr "Simpan"
+
+#: src/js/components/customRoute/customRoute.js:302
+msgid "Add new endpoint"
+msgstr "Tambah endpoint baru"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:13
+#: src/js/components/customRoute/Endpoints/Action/Action.js:30
+#: src/js/components/customRoute/Endpoints/Action/Action.js:42
+#: src/js/components/customRoute/Endpoints/Action/Action.js:59
+msgid "Create"
+msgstr "Buat"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:15
+msgid "Use this action if you want to create an endpoint for creating a post"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk membuat pos"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:18
+#: src/js/components/customRoute/Endpoints/Action/Action.js:35
+#: src/js/components/customRoute/Endpoints/Action/Action.js:47
+#: src/js/components/customRoute/Endpoints/Action/Action.js:69
+msgid "Display"
+msgstr "Tampilkan"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:20
+msgid "Use this action if you want to create an endpoint for displaying posts"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan pos"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:23
+#: src/js/components/customRoute/Endpoints/Action/Action.js:52
+#: src/js/components/customRoute/Endpoints/Action/Action.js:74
+msgid "Edit"
+msgstr "Sunting"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:25
+msgid "Use this action if you want to create an endpoint for editing a post"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyunting pos"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:32
+msgid ""
+"Use this action if you want to create an endpoint for creating taxonomy terms"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk membuat istilah "
+"taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:37
+msgid ""
+"Use this action if you want to create an endpoint for displaying taxonomy "
+"terms"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan "
+"istilah taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:44
+msgid "Use this action if you want to create an endpoint creating users"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk membuat pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:49
+msgid "Use this action if you want to create an endpoint for displaying users"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan "
+"pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:54
+msgid "Use this action if you want to create an endpoint for editing users"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyunting "
+"pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:61
+msgid ""
+"Use this action if you want to create an endpoint for inserting data into "
+"any custom database tables"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyisipkan data "
+"ke tabel database kustom mana pun"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:64
+msgid "Delete"
+msgstr "Hapus"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:66
+msgid ""
+"Use this action if you want to create an endpoint for deleting data from "
+"custom database tables"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menghapus data "
+"dari tabel database kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:71
+msgid ""
+"Use this action if you want to create an endpoint for displaying data from "
+"your custom database tables"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menampilkan data "
+"dari tabel database kustom Anda"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:76
+#: src/js/components/customRoute/Endpoints/Action/Action.js:88
+msgid ""
+"Use this action if you want to create an endpoint for editing data from "
+"custom database tables"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat endpoint untuk menyunting data "
+"dari tabel database kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:81
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:50
+msgid "Custom SQL Query"
+msgstr "Kueri SQL Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:83
+msgid ""
+"This action can be used to perform custom SQL queries to display, update, "
+"create or delete table entries"
+msgstr ""
+"Tindakan ini dapat digunakan untuk menjalankan kueri SQL kustom guna "
+"menampilkan, memperbarui, membuat, atau menghapus entri tabel"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:86
+msgid "REST API call"
+msgstr "Panggilan REST API"
+
+#. translators: 1: label, 2: value
+#: src/js/components/customRoute/Endpoints/Action/Action.js:109
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:126
+msgid "Endpoint Type"
+msgstr "Tipe Endpoint"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:128
+msgid ""
+"Here is where you define the heart of your endpoint. This option will unlock "
+"you features that are supposed to be used to a particular kind of endpoint."
+msgstr ""
+"Di sinilah Anda menentukan inti endpoint Anda. Opsi ini akan membuka fitur "
+"yang dikhususkan untuk tipe endpoint tertentu."
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:130
+msgid "Posts"
+msgstr "Pos"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:133
+msgid "Taxonomies"
+msgstr "Taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:136
+msgid "Users"
+msgstr "Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:139
+msgid "Custom Table"
+msgstr "Tabel Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:140
+#: src/js/components/customRoute/Endpoints/Action/Action.js:143
+msgid "(PRO)"
+msgstr "(PRO)"
+
+#: src/js/components/customRoute/Endpoints/Action/Action.js:142
+msgid "Advanced"
+msgstr "Lanjutan"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:13
+msgid "Create Entries on Custom Tables"
+msgstr "Buat Entri di Tabel Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/CreateCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to insert data into any custom "
+"database table."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menyisipkan data ke tabel "
+"database kustom mana pun."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:60
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:74
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:146
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:192
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:201
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:233
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:251
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:269
+msgid "Value"
+msgstr "Nilai"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:36
+msgid "Type to store"
+msgstr "Tipe yang disimpan"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:37
+msgid "Select a data type"
+msgstr "Pilih tipe data"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:58
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:45
+msgid "Default Fields (%d)"
+msgstr "Bidang Bawaan (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for define how the columns of the new entry will be "
+"populated on your custom table."
+msgstr ""
+"Gunakan bagian ini untuk menentukan cara kolom entri baru akan diisi pada "
+"tabel kustom Anda."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:63
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:62
+msgid "Select a column:"
+msgstr "Pilih kolom:"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:41
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:108
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:228
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:69
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:78
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:63
+msgid "Select a field"
+msgstr "Pilih bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateCustomTable/DefaultFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:75
+msgid "Add a column"
+msgstr "Tambah kolom"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateData.js:11
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:14
+msgid "Create Posts"
+msgstr "Buat Pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CreatePosts.js:17
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:16
+msgid ""
+"Use this action if you want to create new posts through this particular "
+"endpoint, as well as taxonomies and custom fields"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat pos baru melalui endpoint ini, "
+"beserta taksonomi dan bidang kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:19
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:94
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:35
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:19
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:19
+msgid "Custom field"
+msgstr "Bidang kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:100
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:120
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:42
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:25
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:423
+msgid "Custom field name"
+msgstr "Nama bidang kustom"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:68
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:37
+msgid "Custom Fields (%d)"
+msgstr "Bidang Kustom (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditPost/CustomFields.js:42
+#: src/js/components/customRoute/Endpoints/Action/EditUser/CustomFields.js:42
+msgid "Add custom field"
+msgstr "Tambah bidang kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:25
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:28
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:26
+msgid "Post title"
+msgstr "Judul pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:26
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:32
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:27
+msgid "Post content"
+msgstr "Konten pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:28
+msgid "Post excerpt"
+msgstr "Kutipan pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:30
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:29
+msgid "Post date"
+msgstr "Tanggal pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:30
+msgid "Post password"
+msgstr "Kata sandi pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:30
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:44
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:31
+msgid "Post parent"
+msgstr "Pos induk"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:31
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:47
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:32
+msgid "Menu order"
+msgstr "Urutan menu"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:29
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:37
+msgid "Post author"
+msgstr "Penulis pos"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:47
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:38
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:39
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:38
+msgid "Field type"
+msgstr "Tipe bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:48
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:39
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:155
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:191
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:50
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:40
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:49
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:39
+msgid "Select a field type"
+msgstr "Pilih tipe bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:50
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:61
+#: src/js/components/customRoute/Endpoints/Action/EditPost/DefaultFields.js:77
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:59
+msgid "Add"
+msgstr "Tambah"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:16
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:16
+msgid "Term"
+msgstr "Istilah"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:134
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:143
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:179
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:27
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:37
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:27
+msgid "Taxonomy"
+msgstr "Taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:144
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:180
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:29
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:38
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:28
+msgid "Select a taxonomy"
+msgstr "Pilih taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:48
+msgid "Custom Field Name"
+msgstr "Nama Bidang Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:55
+msgid "Custom Field Value"
+msgstr "Nilai Bidang Kustom"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:52
+msgid "Taxonomies (%d)"
+msgstr "Taksonomi (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/CreatePosts/Taxonomies.js:70
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:60
+msgid "Add term"
+msgstr "Tambah istilah"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:13
+msgid "Create Taxonomies"
+msgstr "Buat Taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/CreateTaxonomies.js:16
+msgid ""
+"Use this action if you want to create new taxonomies through this particular "
+"endpoint, as well as term fields."
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin membuat taksonomi baru melalui endpoint "
+"ini, beserta bidang istilah."
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:25
+msgid "Term name"
+msgstr "Nama term"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:26
+msgid "Term slug"
+msgstr "Slug term"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateTaxonomies/DefaultFields.js:27
+msgid "Term description"
+msgstr "Deskripsi term"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/CreateUsers.js:13
+msgid "Create Users"
+msgstr "Buat Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Action/EditUser/DefaultFields.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:16
+msgid "User role"
+msgstr "Peran pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/CreateUsers/DefaultFields.js:39
+msgid "User Password"
+msgstr "Kata sandi pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid "This is a dangerous endpoint type!"
+msgstr "Ini adalah tipe endpoint yang berbahaya!"
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:53
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention to the query you are writing, you "
+"may turn your site completely unusable when using wrong queries."
+msgstr ""
+"Anda harus yakin dengan apa yang Anda lakukan. Endpoint ini memungkinkan "
+"Anda memperbarui satu entri maupun serangkaian entri dari tabel database "
+"mana pun, bahkan tabel bawaan WordPress. Jadi, perhatikan kueri yang Anda "
+"tulis; kueri yang salah dapat membuat situs Anda sama sekali tidak bisa "
+"digunakan."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"This a very advanced endpoint type. It should be used by developers in order "
+"to write custom SQL queries that will be executed by the endpoint. If you "
+"write a custom SELECT query, the results of the query will be returned."
+msgstr ""
+"Ini adalah tipe endpoint yang sangat lanjutan. Tipe ini ditujukan bagi "
+"pengembang untuk menulis kueri SQL kustom yang akan dijalankan oleh "
+"endpoint. Jika Anda menulis kueri SELECT kustom, hasil kueri tersebut akan "
+"dikembalikan."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:55
+msgid ""
+"If you don't know what you are doing, please choose another endpoint type."
+msgstr ""
+"Jika Anda tidak yakin dengan apa yang Anda lakukan, pilih tipe endpoint lain."
+
+#: src/js/components/customRoute/Endpoints/Action/CustomSQLQuery/CustomSQLQuery.js:57
+msgid ""
+"You can use placeholders for replacing URL parameters into your custom SQL "
+"query. For this, you must wrap it with %, like ID = %post_id% - where "
+"post_id is your custom URL parameter for the endpoint."
+msgstr ""
+"Anda dapat menggunakan placeholder untuk menggantikan parameter URL ke dalam "
+"kueri SQL kustom Anda. Caranya, apit dengan %, seperti ID = %post_id% - "
+"dengan post_id adalah parameter URL kustom Anda untuk endpoint tersebut."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:13
+msgid "Delete Custom Table"
+msgstr "Hapus dari Tabel Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:15
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you delete "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"Anda harus yakin dengan apa yang Anda lakukan. Endpoint ini memungkinkan "
+"Anda menghapus satu entri maupun serangkaian entri dari tabel database mana "
+"pun, bahkan tabel bawaan WordPress. Jadi, perhatikan khususnya bagian Filter "
+"dan selalu cadangkan database."
+
+#: src/js/components/customRoute/Endpoints/Action/DeleteCustomTable/DeleteCustomTable.js:16
+msgid ""
+"This action should be used whenever you want to delete entries from a custom "
+"database table."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menghapus entri dari tabel "
+"database kustom."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:74
+msgid "Compare"
+msgstr "Perbandingan"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:36
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:75
+msgid "Select a comparison type"
+msgstr "Pilih tipe perbandingan"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:60
+msgid ""
+"Use this section for refining your query by adding filters for the table "
+"columns."
+msgstr ""
+"Gunakan bagian ini untuk mempertajam kueri dengan menambahkan filter pada "
+"kolom tabel."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:64
+msgid "Relation Type:"
+msgstr "Tipe Relasi:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:78
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:75
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:55
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:514
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:528
+msgid "AND"
+msgstr "AND"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:67
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:79
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:56
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:518
+msgid "OR"
+msgstr "OR"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DefaultFieldsFilter.js:85
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:117
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:64
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:74
+msgid "Add a filter"
+msgstr "Tambah filter"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:16
+msgid "Display Custom Table"
+msgstr "Tampilkan Tabel Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/DisplayCustomTable.js:19
+msgid ""
+"This action should be used whenever you want to output data from custom "
+"database tables."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menampilkan data dari tabel "
+"database kustom."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:41
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:225
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:66
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:75
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:60
+msgid "Fields to display in the output: (%d)"
+msgstr "Bidang yang ditampilkan dalam keluaran: (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/Output.js:53
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:238
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:82
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:87
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:72
+msgid "Add field"
+msgstr "Tambah bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:30
+msgid "Table Selection"
+msgstr "Pemilihan Tabel"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayCustomTable/TableSelection.js:32
+msgid "Select a database table:"
+msgstr "Pilih tabel database:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:568
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:31
+msgid "Type"
+msgstr "Tipe"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:54
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:50
+msgid "Query Group"
+msgstr "Grup Kueri"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:51
+msgid "Select a group"
+msgstr "Pilih grup"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:70
+msgid ""
+"Use this section for adding one or more custom field filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"Gunakan bagian ini untuk menambahkan satu atau beberapa filter bidang kustom "
+"pada endpoint Anda. Anda dapat menetapkan nilai tetap atau memilih parameter "
+"yang sudah ditentukan."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:72
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your meta fields."
+msgstr ""
+"Jika perlu mengelompokkan beberapa kondisi, buat Grup Kueri lalu hubungkan "
+"bidang meta Anda."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:76
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:73
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:53
+msgid "Main relation type:"
+msgstr "Tipe relasi utama:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/CustomFieldsFilter.js:83
+msgid "Add custom field filter"
+msgstr "Tambah filter bidang kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:28
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:14
+msgid "Post ID"
+msgstr "ID Pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:29
+msgid "Page ID"
+msgstr "ID halaman"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:30
+msgid "Page name"
+msgstr "Nama halaman"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:31
+msgid "Post parent ID"
+msgstr "ID pos induk"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:32
+msgid "Post parent ID NOT"
+msgstr "ID pos induk BUKAN"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:33
+msgid "Post ID NOT"
+msgstr "ID pos BUKAN"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:34
+msgid "Author ID"
+msgstr "ID penulis"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:35
+msgid "Author name"
+msgstr "Nama penulis"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:36
+msgid "Author name NOT"
+msgstr "Nama penulis BUKAN"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:37
+msgid "Post search"
+msgstr "Pencarian pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:40
+msgid "Post date exactly"
+msgstr "Tanggal pos tepat"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:61
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:79
+msgid "Value: (YYYY-mm-dd)"
+msgstr "Nilai: (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:65
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:83
+msgid "Parameter (YYYY-mm-dd)"
+msgstr "Parameter (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:52
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:70
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:88
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:37
+msgid "Select a parameter"
+msgstr "Pilih parameter"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:58
+msgid "Post date before"
+msgstr "Tanggal pos sebelum"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:76
+msgid "Post date after"
+msgstr "Tanggal pos setelah"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:102
+msgid ""
+"Use this section for adding a filter for one or more default post fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"Gunakan bagian ini untuk menambahkan filter pada satu atau beberapa bidang "
+"bawaan pos. Anda dapat menetapkan nilai tetap atau menggunakan parameter "
+"yang sudah ditentukan."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DefaultFieldsFilter.js:106
+msgid "Select a filter type:"
+msgstr "Pilih tipe filter:"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:18
+msgid "Display Posts Data"
+msgstr "Tampilkan Data Pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/DisplayData.js:21
+msgid ""
+"This action should be used whenever you want to output posts as well as post "
+"custom fields."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menampilkan pos beserta bidang "
+"kustom pos."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:34
+msgid "Limit & Offset"
+msgstr "Batas & Offset"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:35
+msgid ""
+"Use this section for limiting (Limit) the number of items you want to "
+"display and for skipping (Offset) items."
+msgstr ""
+"Gunakan bagian ini untuk membatasi (Limit) jumlah item yang ingin "
+"ditampilkan dan untuk melewati (Offset) item."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:36
+msgid ""
+"This section is very useful also in case you want to add pagination to your "
+"endpoint."
+msgstr ""
+"Bagian ini juga sangat berguna jika Anda ingin menambahkan paginasi pada "
+"endpoint."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:40
+msgid "Offset"
+msgstr "Offset"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/OffsetLimit.js:48
+msgid "Items Per Page"
+msgstr "Item Per Halaman"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:237
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:415
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:524
+#: src/js/store/reducers/subFields.js:99
+msgid "Order by"
+msgstr "Urutkan berdasarkan"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Ordering.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:216
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:301
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:394
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:503
+#: src/js/store/reducers/subFields.js:78
+msgid "Order"
+msgstr "Urutan"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:31
+msgid "Post date GMT"
+msgstr "Tanggal pos (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:34
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:242
+msgid "Post status"
+msgstr "Status pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:35
+msgid "Comment status"
+msgstr "Status komentar"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:36
+msgid "Ping status"
+msgstr "Status ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:38
+msgid "Post name"
+msgstr "Nama pos (slug)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:39
+msgid "To ping"
+msgstr "Untuk di-ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:40
+msgid "Pinged"
+msgstr "Sudah di-ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:41
+msgid "Post modified"
+msgstr "Pos dimodifikasi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:42
+msgid "Post modified GMT"
+msgstr "Pos dimodifikasi (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:43
+msgid "Post content filtered"
+msgstr "Konten pos terfilter"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:45
+msgid "GUID"
+msgstr "GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:46
+msgid "Permalink"
+msgstr "Permalink"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:48
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:224
+msgid "Post type"
+msgstr "Tipe pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:49
+msgid "Post mime type"
+msgstr "Tipe MIME pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:50
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:588
+msgid "Comment count"
+msgstr "Jumlah komentar"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:51
+msgid "Post format"
+msgstr "Format pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:53
+msgid "Parent post: Post ID"
+msgstr "Pos induk: ID pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:54
+msgid "Parent post: Post title"
+msgstr "Pos induk: Judul pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:55
+msgid "Parent post: Post author"
+msgstr "Pos induk: Penulis pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:56
+msgid "Parent post: Post date"
+msgstr "Pos induk: Tanggal pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:57
+msgid "Parent post: Post date GMT"
+msgstr "Pos induk: Tanggal pos (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:58
+msgid "Parent post: Post content"
+msgstr "Pos induk: Konten pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:59
+msgid "Parent post: Post excerpt"
+msgstr "Pos induk: Kutipan pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:60
+msgid "Parent post: Post status"
+msgstr "Pos induk: Status pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:61
+msgid "Parent post: Comment status"
+msgstr "Pos induk: Status komentar"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:62
+msgid "Parent post: Ping status"
+msgstr "Pos induk: Status ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:63
+msgid "Parent post: Post password"
+msgstr "Pos induk: Kata sandi pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:64
+msgid "Parent post: Post name"
+msgstr "Pos induk: Nama pos (slug)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:65
+msgid "Parent post: To ping"
+msgstr "Pos induk: Untuk di-ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:66
+msgid "Parent post: Pinged"
+msgstr "Pos induk: Sudah di-ping"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:67
+msgid "Parent post: Post modified"
+msgstr "Pos induk: Pos dimodifikasi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:68
+msgid "Parent post: Post modified GMT"
+msgstr "Pos induk: Pos dimodifikasi (GMT)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:69
+msgid "Parent post: Post content filtered"
+msgstr "Pos induk: Konten pos terfilter"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:70
+msgid "Parent post: Post parent"
+msgstr "Pos induk: Pos induk"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:71
+msgid "Parent post: GUID"
+msgstr "Pos induk: GUID"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:72
+msgid "Parent post: Permalink"
+msgstr "Pos induk: Permalink"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:73
+msgid "Parent post: Menu order"
+msgstr "Pos induk: Urutan menu"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:74
+msgid "Parent post: Post type"
+msgstr "Pos induk: Tipe pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:75
+msgid "Parent post: Post mime type"
+msgstr "Pos induk: Tipe MIME pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:76
+msgid "Parent post: Comment count"
+msgstr "Pos induk: Jumlah komentar"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:77
+msgid "Parent post: Post format"
+msgstr "Pos induk: Format pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:81
+msgid "Parent post: Custom field"
+msgstr "Pos induk: Bidang kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:107
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:49
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:48
+msgid "Custom field name display"
+msgstr "Nama tampilan bidang kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:114
+msgid "Custom field (Toolset Types)"
+msgstr "Bidang kustom (Toolset Types)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:127
+msgid "Format"
+msgstr "Format"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:154
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:190
+msgid "Fields"
+msgstr "Bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:162
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:198
+msgid "Term fields (separated by comma)"
+msgstr "Bidang istilah (dipisahkan koma)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:170
+msgid "Parent post: Taxonomy"
+msgstr "Pos induk: Taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:204
+msgid "Featured image"
+msgstr "Gambar unggulan"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:205
+msgid "Attached images"
+msgstr "Gambar terlampir"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:206
+msgid "Attached audios"
+msgstr "Audio terlampir"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:207
+msgid "Attached videos"
+msgstr "Video terlampir"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:209
+msgid "Parent post: Featured image"
+msgstr "Pos induk: Gambar unggulan"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:210
+msgid "Parent post: Attached images"
+msgstr "Pos induk: Gambar terlampir"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:211
+msgid "Parent post: Attached audios"
+msgstr "Pos induk: Audio terlampir"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Output.js:212
+msgid "Parent post: Attached videos"
+msgstr "Pos induk: Video terlampir"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:24
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:195
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:280
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:373
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:482
+msgid "Pagination"
+msgstr "Paginasi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:27
+msgid "Page number"
+msgstr "Nomor halaman"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:36
+msgid ""
+"This will add a custom parameter called \"page\" that can be used by you to "
+"connect the field source with this custom parameter."
+msgstr ""
+"Ini akan menambahkan parameter kustom bernama \"page\" yang dapat Anda "
+"gunakan untuk menghubungkan sumber bidang dengan parameter kustom ini."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/Pagination.js:44
+msgid "Add custom parameter"
+msgstr "Tambah parameter kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:32
+msgid "Group"
+msgstr "Grup"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:40
+msgid "Group name"
+msgstr "Nama grup"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:49
+msgid "Relation"
+msgstr "Relasi"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:62
+msgid "Query Groups (%d)"
+msgstr "Grup Kueri (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:64
+msgid ""
+"Query Groups are used for grouping meta fields, so you can have nested query "
+"levels."
+msgstr ""
+"Grup Kueri digunakan untuk mengelompokkan bidang meta, sehingga Anda dapat "
+"memiliki tingkatan kueri bersarang."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/QueryGroups.js:67
+msgid "Add a group"
+msgstr "Tambah grup"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:67
+msgid ""
+"Use this section for adding one or more custom taxonomy filters for your "
+"endpoint. You can set a fixed value or choose an already defined parameter."
+msgstr ""
+"Gunakan bagian ini untuk menambahkan satu atau beberapa filter taksonomi "
+"kustom pada endpoint Anda. Anda dapat menetapkan nilai tetap atau memilih "
+"parameter yang sudah ditentukan."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:69
+msgid ""
+"If you need to group some conditions, you should create a Query Group and "
+"then connect your terms."
+msgstr ""
+"Jika perlu mengelompokkan beberapa kondisi, buat Grup Kueri lalu hubungkan "
+"istilah Anda."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayData/TaxonomiesFilter.js:80
+msgid "Add term filter"
+msgstr "Tambah filter istilah"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+msgid "Post IDs"
+msgstr "ID pos"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:43
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Value (separated by comma)"
+msgstr "Nilai (dipisahkan koma)"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:44
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:113
+msgid "Hide empty"
+msgstr "Sembunyikan yang kosong"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:45
+msgid "Include term IDs"
+msgstr "Sertakan ID term"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:46
+msgid "Exclude term IDs"
+msgstr "Kecualikan ID term"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:47
+msgid "Term names"
+msgstr "Nama term"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:48
+msgid "Term slugs"
+msgstr "Slug term"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:49
+msgid "Term taxonomy IDs"
+msgstr "ID taksonomi term"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:50
+msgid "Hierarchical"
+msgstr "Hierarkis"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:51
+msgid "Search"
+msgstr "Cari"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:52
+msgid "Name like"
+msgstr "Nama mirip"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:53
+msgid "Description like"
+msgstr "Deskripsi mirip"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:54
+msgid "Child of"
+msgstr "Anak dari"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:55
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:33
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:580
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:626
+msgid "Parent"
+msgstr "Induk"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:56
+msgid "Childless"
+msgstr "Tanpa anak"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:57
+msgid "Cache domain"
+msgstr "Domain cache"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DefaultFieldsFilter.js:68
+msgid ""
+"Use this section for adding a filter for one or more default taxonomy "
+"fields. You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"Gunakan bagian ini untuk menambahkan filter pada satu atau beberapa bidang "
+"bawaan taksonomi. Anda dapat menetapkan nilai tetap atau menggunakan "
+"parameter yang sudah ditentukan."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:17
+msgid "Display Taxonomies"
+msgstr "Tampilkan Taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/DisplayTaxonomies.js:20
+msgid ""
+"This action should be used whenever you want to output term taxonomies as "
+"well as term meta fields."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menampilkan istilah taksonomi "
+"beserta bidang meta istilah."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:26
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:274
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:606
+msgid "Term ID"
+msgstr "ID Istilah"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:27
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:278
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:292
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:564
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:610
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:30
+msgid "Name"
+msgstr "Nama"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:28
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:282
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:614
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:622
+msgid "Slug"
+msgstr "Slug"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:29
+msgid "Term group"
+msgstr "Grup term"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:30
+msgid "Taxonomy ID"
+msgstr "ID taksonomi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:31
+msgid "Description"
+msgstr "Deskripsi"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayTaxonomies/Output.js:32
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:618
+msgid "Count"
+msgstr "Jumlah"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:29
+msgid "User ID in"
+msgstr "ID pengguna dalam"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:37
+msgid "Roles in"
+msgstr "Peran dalam"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:38
+msgid "Blog ID"
+msgstr "ID blog"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:39
+msgid "Has Published Posts"
+msgstr "Memiliki pos terbit"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:40
+msgid "User ID not in"
+msgstr "ID pengguna tidak dalam"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DefaultFieldsFilter.js:50
+msgid ""
+"Use this section for adding a filter for one or more default user fields. "
+"You can set a fixed value for it or use an already defined parameter."
+msgstr ""
+"Gunakan bagian ini untuk menambahkan filter pada satu atau beberapa bidang "
+"bawaan pengguna. Anda dapat menetapkan nilai tetap atau menggunakan "
+"parameter yang sudah ditentukan."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:17
+msgid "Display Users"
+msgstr "Tampilkan Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/DisplayUsers.js:20
+msgid ""
+"This action should be used whenever you want to output users as well as user "
+"meta fields."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menampilkan pengguna beserta "
+"bidang meta pengguna."
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:58
+msgid "Should skip the first level on arrays"
+msgstr "Lewati tingkat pertama pada array"
+
+#: src/js/components/customRoute/Endpoints/Action/DisplayUsers/Output.js:59
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:102
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:114
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:129
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:186
+msgid "Select an option"
+msgstr "Pilih opsi"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:57
+msgid "Columns (%d)"
+msgstr "Kolom (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/DefaultFieldsFilter.js:59
+msgid ""
+"Use this section for define how the columns of the custom table will be "
+"updated."
+msgstr ""
+"Gunakan bagian ini untuk menentukan cara kolom tabel kustom akan diperbarui."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:14
+msgid "Edit Custom Table"
+msgstr "Sunting Tabel Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:16
+msgid ""
+"You must be sure of what you are doing. This endpoint will let you update "
+"both single and a range of entries from any kind of database table, even "
+"default WordPress ones. So, pay attention specially to the Filters section "
+"and always make database backup."
+msgstr ""
+"Anda harus yakin dengan apa yang Anda lakukan. Endpoint ini memungkinkan "
+"Anda memperbarui satu entri maupun serangkaian entri dari tabel database "
+"mana pun, bahkan tabel bawaan WordPress. Jadi, perhatikan khususnya bagian "
+"Filter dan selalu cadangkan database."
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/EditCustomTable.js:17
+msgid ""
+"This action should be used whenever you want to edit data from a custom "
+"database table."
+msgstr ""
+"Tindakan ini digunakan setiap kali Anda ingin menyunting data dari tabel "
+"database kustom."
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:47
+msgid "Filters (%d)"
+msgstr "Filter (%d)"
+
+#: src/js/components/customRoute/Endpoints/Action/EditCustomTable/Filters.js:49
+msgid "Use this section for refining the entries that will be deleted:"
+msgstr "Gunakan bagian ini untuk mempersempit entri yang akan dihapus:"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:14
+msgid "Edit Post"
+msgstr "Sunting Pos"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/EditPost.js:17
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:16
+msgid ""
+"Use this action if you want to edit a post through this particular endpoint, "
+"as well as attached taxonomies and custom fields"
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin menyunting pos melalui endpoint ini, "
+"beserta taksonomi dan bidang kustom yang terkait"
+
+#: src/js/components/customRoute/Endpoints/Action/EditPost/Taxonomies.js:54
+msgid "Do you to append it to already associated terms?"
+msgstr "Apakah Anda ingin menambahkannya ke istilah yang sudah terkait?"
+
+#: src/js/components/customRoute/Endpoints/Action/EditUser/EditUser.js:13
+msgid "Edit User"
+msgstr "Sunting Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Action/Field.js:101
+msgid "Loading more options..."
+msgstr "Memuat opsi lainnya..."
+
+#: src/js/components/customRoute/Endpoints/Action/FieldGroups.js:87
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:39
+msgid "Remove"
+msgstr "Buang"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:23
+msgid "Basic Information"
+msgstr "Informasi Dasar"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Basic.js:24
+msgid ""
+"Configure the basic information of the REST request, such as method and "
+"authentication type."
+msgstr ""
+"Konfigurasikan informasi dasar permintaan REST, seperti metode dan tipe "
+"autentikasi."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:17
+msgid "Request Header"
+msgstr "Header Permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:23
+msgid "Header name"
+msgstr "Nama header"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:39
+msgid "Request Headers"
+msgstr "Header Permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:40
+msgid ""
+"Here you can define headers for your request. If you need to pass "
+"authentication headers then here is the place."
+msgstr ""
+"Di sini Anda dapat menentukan header untuk permintaan Anda. Jika perlu "
+"mengirim header autentikasi, di sinilah tempatnya."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Headers.js:45
+msgid "Add a request header"
+msgstr "Tambah header permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:23
+msgid "Request Response"
+msgstr "Respons permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:26
+msgid "Normal Field"
+msgstr "Bidang Normal"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:32
+msgid "Field Name"
+msgstr "Nama Bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/Output.js:39
+msgid "Field Value"
+msgstr "Nilai Bidang"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:16
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:22
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:36
+msgid "Request Body"
+msgstr "Isi Permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:37
+msgid "Here you can compose the body of the request."
+msgstr "Di sini Anda dapat menyusun isi permintaan."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestBody.js:42
+msgid "Add request body"
+msgstr "Tambah isi permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:17
+msgid "Request Parameter"
+msgstr "Parameter Permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:23
+msgid "Parameter Name"
+msgstr "Nama Parameter"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:38
+msgid "Request Parameters"
+msgstr "Parameter Permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:39
+msgid ""
+"Here you should define custom query parameters you want to send along with "
+"the request. For this, you should add as many Request Parameters as you wish "
+"in order to compose request URL."
+msgstr ""
+"Di sini Anda menentukan parameter kueri kustom yang ingin dikirim bersama "
+"permintaan. Tambahkan Parameter Permintaan sebanyak yang Anda inginkan untuk "
+"menyusun URL permintaan."
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RequestParameters.js:44
+msgid "Add a request parameter"
+msgstr "Tambah parameter permintaan"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:18
+msgid "Perform Custom External Requests"
+msgstr "Lakukan Permintaan Eksternal Kustom"
+
+#: src/js/components/customRoute/Endpoints/Action/RESTAPICall/RESTAPICall.js:21
+msgid ""
+"Use this action if you want to perform a REST call through your own "
+"endpoint. This can be very handy when you need to notify a third party "
+"service when certain action is done."
+msgstr ""
+"Gunakan tindakan ini jika Anda ingin melakukan panggilan REST melalui "
+"endpoint Anda sendiri. Ini sangat praktis ketika Anda perlu memberi tahu "
+"layanan pihak ketiga setelah tindakan tertentu selesai."
+
+#: src/js/components/customRoute/Endpoints/CustomTableNotice.js:8
+msgid "Please choose a table first!"
+msgstr "Pilih tabel terlebih dahulu!"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:27
+msgid "Fixed value"
+msgstr "Nilai tetap"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:12
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:30
+msgid "Custom Parameter"
+msgstr "Parameter Kustom"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:17
+msgid "Dynamic"
+msgstr "Dinamis"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:21
+msgid "Request body"
+msgstr "Isi permintaan"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:37
+msgid "Raw"
+msgstr "Mentah"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:41
+msgid "JSON"
+msgstr "JSON"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:45
+msgid "Serialized"
+msgstr "Terserialisasi"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:51
+msgid "Current user: id"
+msgstr "Pengguna saat ini: ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:55
+msgid "Current user: login"
+msgstr "Pengguna saat ini: nama pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:59
+msgid "Current user: email"
+msgstr "Pengguna saat ini: email"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:63
+msgid "Current user: first name"
+msgstr "Pengguna saat ini: nama depan"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:67
+msgid "Current user: last name"
+msgstr "Pengguna saat ini: nama belakang"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:71
+msgid "Current user: display name"
+msgstr "Pengguna saat ini: nama tampilan"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:75
+msgid "Date (YYYY-mm-dd)"
+msgstr "Tanggal (YYYY-mm-dd)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:79
+msgid "Date (YYYY-mm-dd hh:mm:ss)"
+msgstr "Tanggal (YYYY-mm-dd hh:mm:ss)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:83
+msgid "Date: current timestamp"
+msgstr "Tanggal: timestamp saat ini"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:87
+msgid "Day: current day (d)"
+msgstr "Hari: hari ini (d)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:91
+msgid "Day: current day text (D)"
+msgstr "Hari: teks hari ini (D)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:95
+msgid "Day (j)"
+msgstr "Hari (j)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:99
+msgid "Day (l)"
+msgstr "Hari (l)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:103
+msgid "Day (N)"
+msgstr "Hari (N)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:107
+msgid "Day (S)"
+msgstr "Hari (S)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:111
+msgid "Day (w)"
+msgstr "Hari (w)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:115
+msgid "Day (z)"
+msgstr "Hari (z)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:120
+msgid "Week (W)"
+msgstr "Minggu (W)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:125
+msgid "Month (F)"
+msgstr "Bulan (F)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:129
+msgid "Month (m)"
+msgstr "Bulan (m)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:133
+msgid "Month (M)"
+msgstr "Bulan (M)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:137
+msgid "Month (n)"
+msgstr "Bulan (n)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:141
+msgid "Month (t)"
+msgstr "Bulan (t)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:146
+msgid "Year (L)"
+msgstr "Tahun (L)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:150
+msgid "Year (o)"
+msgstr "Tahun (o)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:154
+msgid "Year (Y)"
+msgstr "Tahun (Y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:158
+msgid "Year (y)"
+msgstr "Tahun (y)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:163
+msgid "Time (a)"
+msgstr "Waktu (a)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:167
+msgid "Time (A)"
+msgstr "Waktu (A)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:171
+msgid "Time (B)"
+msgstr "Waktu (B)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:175
+msgid "Time (g)"
+msgstr "Waktu (g)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:179
+msgid "Time (G)"
+msgstr "Waktu (G)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:183
+msgid "Time (h)"
+msgstr "Waktu (h)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:187
+msgid "Time (H)"
+msgstr "Waktu (H)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:191
+msgid "Time (i)"
+msgstr "Waktu (i)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:195
+msgid "Time (s)"
+msgstr "Waktu (s)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:199
+msgid "Time (u)"
+msgstr "Waktu (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:204
+msgid "Timezone (e)"
+msgstr "Zona waktu (e)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:208
+msgid "Timezone (I)"
+msgstr "Zona waktu (I)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:212
+msgid "Timezone (O)"
+msgstr "Zona waktu (O)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:216
+msgid "Timezone (P)"
+msgstr "Zona waktu (P)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:220
+msgid "Timezone (T)"
+msgstr "Zona waktu (T)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:224
+msgid "Timezone (u)"
+msgstr "Zona waktu (u)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:230
+msgid "Yes"
+msgstr "Ya"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:234
+msgid "No"
+msgstr "Tidak"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:241
+msgid "Publish"
+msgstr "Telah Terbit"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:245
+msgid "Draft"
+msgstr "Konsep"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:249
+msgid "Future"
+msgstr "Terjadwal"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:253
+msgid "Pending"
+msgstr "Tertunda"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:257
+msgid "Private"
+msgstr "Pribadi"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:261
+msgid "Trash"
+msgstr "Tong Sampah"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:265
+msgid "Auto-Draft"
+msgstr "Konsep Otomatis"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:288
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:552
+msgid "ID"
+msgstr "ID"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:296
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:8
+msgid "User login"
+msgstr "Nama login pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:300
+msgid "User password"
+msgstr "Kata sandi pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:304
+msgid "User nicename"
+msgstr "Nicename pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:308
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:20
+msgid "User email"
+msgstr "Email pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:314
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:380
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:422
+msgid "Equal to (=)"
+msgstr "Sama dengan (=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:318
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:384
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:426
+msgid "Different (!=)"
+msgstr "Berbeda (!=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:322
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:388
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:430
+msgid "Less than (<)"
+msgstr "Kurang dari (<)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:326
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:392
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:434
+msgid "Greater than (>)"
+msgstr "Lebih dari (>)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:330
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:396
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:438
+msgid "Greater or equal than (>=)"
+msgstr "Lebih dari atau sama dengan (>=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:334
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:400
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:442
+msgid "Less or equal (<=)"
+msgstr "Kurang dari atau sama dengan (<=)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:338
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:446
+msgid "Like"
+msgstr "Mirip"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:342
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:450
+msgid "Not like"
+msgstr "Tidak mirip"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:346
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:524
+msgid "IN"
+msgstr "IN"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:350
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:458
+msgid "Not in"
+msgstr "Tidak termasuk dalam"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:354
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:462
+msgid "Between"
+msgstr "Di antara"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:358
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:466
+msgid "Not between"
+msgstr "Tidak di antara"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:362
+msgid "Not exists"
+msgstr "Tidak ada"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:366
+msgid "REGEXP"
+msgstr "REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:370
+msgid "NOT REGEXP"
+msgstr "NOT REGEXP"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:374
+msgid "RLIKE"
+msgstr "RLIKE"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:404
+msgid "Like (comma separated)"
+msgstr "Mirip (dipisahkan koma)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:408
+msgid "Not like (comma separated)"
+msgstr "Tidak mirip (dipisahkan koma)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:412
+msgid "IN (comma separated)"
+msgstr "IN (dipisahkan koma)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:416
+msgid "Not in (comma separated)"
+msgstr "Tidak termasuk dalam (dipisahkan koma)"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:454
+msgid "In"
+msgstr "Termasuk dalam"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:472
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:508
+msgid "Numeric"
+msgstr "Numerik"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:476
+msgid "Binary"
+msgstr "Biner"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:480
+msgid "Character"
+msgstr "Karakter"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:484
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:572
+msgid "Date"
+msgstr "Tanggal"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:488
+msgid "Date and time"
+msgstr "Tanggal dan waktu"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:492
+msgid "Decimal"
+msgstr "Desimal"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:496
+msgid "Signed"
+msgstr "Bertanda"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:500
+msgid "Time"
+msgstr "Waktu"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:504
+msgid "Unsigned"
+msgstr "Tak bertanda"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:532
+msgid "EXISTS"
+msgstr "EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:536
+msgid "NOT EXISTS"
+msgstr "NOT EXISTS"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:542
+msgid "ASC"
+msgstr "ASC"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:546
+msgid "DESC"
+msgstr "DESC"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:556
+msgid "Author"
+msgstr "Penulis"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:560
+msgid "Title"
+msgstr "Judul"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:576
+msgid "Modified"
+msgstr "Diubah"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:584
+msgid "Rand"
+msgstr "Acak"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:592
+msgid "Relevance"
+msgstr "Relevansi"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:596
+msgid "Menu Order"
+msgstr "Urutan Menu"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:600
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:642
+msgid "Custom Field"
+msgstr "Bidang Kustom"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/DataSources.js:630
+msgid "Term taxonomy ID"
+msgstr "ID taksonomi istilah"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:31
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:9
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:21
+msgid "Source"
+msgstr "Sumber"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:13
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:25
+msgid "Select a source"
+msgstr "Pilih sumber"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:43
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:28
+msgid "Parameter"
+msgstr "Parameter"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:72
+msgid "Endpoint Visibility"
+msgstr "Visibilitas Endpoint"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:74
+msgid "Switch on/off this particular endpoint"
+msgstr "Aktifkan/nonaktifkan endpoint ini"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/Endpoint.js:159
+msgid "Remove Endpoint"
+msgstr "Buang Endpoint"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:10
+msgid "The ID of the post you want to edit:"
+msgstr "ID pos yang ingin Anda sunting:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:32
+msgid "The ID of the user you want to edit:"
+msgstr "ID pengguna yang ingin Anda sunting:"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:35
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:4
+msgid "User ID"
+msgstr "ID Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:51
+#: src/js/store-basic/reducers/index.js:29 src/js/store/reducers/index.js:30
+msgid "Method"
+msgstr "Metode"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:62
+#: src/js/components/customRoute/Endpoints/Method/Method.js:14
+#: src/js/components/customRoute/Endpoints/Method/Method.js:39
+msgid "Select a method"
+msgstr "Pilih metode"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:68
+msgid "URL"
+msgstr "URL"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:82
+msgid "Basic authentication"
+msgstr "Autentikasi dasar"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:88
+msgid "User"
+msgstr "Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:96
+msgid "Password"
+msgstr "Kata sandi"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:115
+msgid "Type the desired SQL query below"
+msgstr "Ketik kueri SQL yang diinginkan di bawah ini"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:217
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:302
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:395
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:504
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:525
+#: src/js/store/reducers/subFields.js:79 src/js/store/reducers/subFields.js:100
+msgid "Select an order"
+msgstr "Pilih urutan"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:238
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:323
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:416
+msgid "Select a value"
+msgstr "Pilih nilai"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:447
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:552
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:578
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:606
+msgid "Table"
+msgstr "Tabel"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:448
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:553
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:579
+#: src/js/components/customRoute/Endpoints/Endpoint/EndpointFactory.js:607
+msgid "Select a table"
+msgstr "Pilih tabel"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:45
+msgid "Conditional Display"
+msgstr "Tampilan Bersyarat"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:55
+msgid ""
+"You will need to add at least one custom parameter in order to use the "
+"conditional feature"
+msgstr ""
+"Anda perlu menambahkan setidaknya satu parameter kustom untuk menggunakan "
+"fitur bersyarat"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:66
+msgid "Conditional Parameter"
+msgstr "Parameter Bersyarat"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:85
+msgid "Conditional value"
+msgstr "Nilai bersyarat"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:101
+msgid "Strip HTML tags"
+msgstr "Hapus tag HTML"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:128
+msgid "Trim the text"
+msgstr "Pangkas teks"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:138
+msgid "Dynamic Value"
+msgstr "Nilai Dinamis"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:143
+msgid "Select a dynamic field"
+msgstr "Pilih bidang dinamis"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:234
+msgid "Select a post type"
+msgstr "Pilih tipe pos"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:252
+msgid "Select a status"
+msgstr "Pilih status"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:257
+msgid "Roles"
+msgstr "Peran"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/FieldFactory.js:270
+msgid "Select a role"
+msgstr "Pilih peran"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:12
+msgid "User nice name"
+msgstr "Nice name pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:24
+msgid "User URL"
+msgstr "URL Pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:28
+msgid "User registered"
+msgstr "Tanggal pendaftaran pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:32
+msgid "User status"
+msgstr "Status pengguna"
+
+#: src/js/components/customRoute/Endpoints/Endpoint/UserFields.js:36
+msgid "User display name"
+msgstr "Nama tampilan pengguna"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:18
+msgid "Readable (GET)"
+msgstr "Dapat dibaca (GET)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:22
+msgid "Creatable (POST)"
+msgstr "Dapat dibuat (POST)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:26
+msgid "Editable (PUT, PATCH)"
+msgstr "Dapat disunting (PUT, PATCH)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:30
+msgid "Deletable (DELETE)"
+msgstr "Dapat dihapus (DELETE)"
+
+#: src/js/components/customRoute/Endpoints/Method/Method.js:41
+msgid ""
+"Choose one of the available methods below. Do not forget to follow the good "
+"REST practices for HTTP methods."
+msgstr ""
+"Pilih salah satu metode yang tersedia di bawah ini. Jangan lupa mengikuti "
+"praktik REST yang baik untuk metode HTTP."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:14
+msgid "Any type"
+msgstr "Tipe apa pun"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:17
+msgid "Number"
+msgstr "Angka"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:20
+msgid "String"
+msgstr "String"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:23
+msgid "Boolean"
+msgstr "Boolean"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:34
+msgid "Required?"
+msgstr "Wajib?"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameter.js:35
+msgid "Default"
+msgstr "Bawaan"
+
+#. translators: %d: item count
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:17
+msgid "Custom Parameters (%d)"
+msgstr "Parameter Kustom (%d)"
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:19
+msgid ""
+"Define custom parameters for your endpoint. Those custom parameters are a "
+"way to catch end user input and use it on your endpoint settings."
+msgstr ""
+"Tentukan parameter kustom untuk endpoint Anda. Parameter kustom tersebut "
+"merupakan cara untuk menangkap masukan pengguna akhir dan menggunakannya "
+"pada pengaturan endpoint."
+
+#: src/js/components/customRoute/Endpoints/Parameters/Parameters.js:26
+msgid "Add new parameter"
+msgstr "Tambah parameter baru"
+
+#: src/js/components/customRoute/Endpoints/Parameters/ParametersNotice.js:17
+msgid ""
+"You currently have some custom parameters that can be used in this section. "
+"Whenever you see the word \"Source\" you can select the option \"Custom "
+"Parameter\" and then choose one of your custom parameters:"
+msgstr ""
+"Saat ini Anda memiliki beberapa parameter kustom yang dapat digunakan di "
+"bagian ini. Setiap kali melihat kata \"Sumber\", Anda dapat memilih opsi "
+"\"Parameter Kustom\" lalu memilih salah satu parameter kustom Anda:"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:15
+msgid "Everyone is allowed"
+msgstr "Semua orang diizinkan"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:33
+msgid "Define the privacy"
+msgstr "Tentukan privasi"
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:35
+msgid "Is this endpoint protected? If so, choose who can access it."
+msgstr ""
+"Apakah endpoint ini dilindungi? Jika ya, pilih siapa yang dapat mengaksesnya."
+
+#: src/js/components/customRoute/Endpoints/Privacy/Privacy.js:36
+msgid ""
+"Bear in mind that you will need some third-party plugin for managing the "
+"authentication process."
+msgstr ""
+"Ingat bahwa Anda akan memerlukan plugin pihak ketiga untuk mengelola proses "
+"autentikasi."
+
+#. translators: %s: field label
+#: src/js/components/customRoute/Notices.js:8
+msgid "%s is required"
+msgstr "%s wajib diisi"
+
+#: src/js/components/customRoute/Notices.js:9
+msgid "Saved Successfully"
+msgstr "Berhasil Disimpan"
+
+#: src/js/components/customRoute/Notices.js:10
+msgid "Route already exists!"
+msgstr "Rute sudah ada!"
+
+#. translators: %s: namespace/route name
+#: src/js/components/customRoute/routeHeader.js:9
+msgid "Editing route: %s"
+msgstr "Menyunting rute: %s"
+
+#: src/js/components/customRoute/routeHeader.js:10
+msgid "Adding new route"
+msgstr "Menambahkan rute baru"
+
+#: src/js/components/customRoute/Tooltips/OutputAddButtonTooltip.js:7
+msgid ""
+"Adds a new field in the output of your custom endpoint. That can be a custom "
+"field, post field, custom table field and so on."
+msgstr ""
+"Menambahkan bidang baru pada keluaran endpoint kustom Anda. Bisa berupa "
+"bidang kustom, bidang pos, bidang tabel kustom, dan sebagainya."
+
+#: src/js/store-basic/reducers/index.js:22 src/js/store/reducers/index.js:23
+msgid "Namespace"
+msgstr "Namespace"
+
+#: src/js/store-basic/reducers/index.js:25 src/js/store/reducers/index.js:26
+msgid "Route name"
+msgstr "Nama rute"
+
+#~ msgid "post_title"
+#~ msgstr "post_title"
+
+#~ msgid "rest-routes"
+#~ msgstr "rest-routes"
+
+#~ msgid "post_content"
+#~ msgstr "post_content"
+
+#~ msgid "post_excerpt"
+#~ msgstr "post_excerpt"
+
+#~ msgid "post_date"
+#~ msgstr "post_date"
+
+#~ msgid "post_password"
+#~ msgstr "post_password"
+
+#~ msgid "post_parent"
+#~ msgstr "post_parent"
+
+#~ msgid "menu_order"
+#~ msgstr "menu_order"
+
+#~ msgid "name"
+#~ msgstr "name"
+
+#~ msgid "slug"
+#~ msgstr "slug"
+
+#~ msgid "description"
+#~ msgstr "description"
+
+#~ msgid "user_pass"
+#~ msgstr "user_pass"
+
+#~ msgid "title"
+#~ msgstr "title"
+
+#~ msgid "post__in"
+#~ msgstr "post__in"
+
+#~ msgid "page_id"
+#~ msgstr "page_id"
+
+#~ msgid "pagename"
+#~ msgstr "pagename"
+
+#~ msgid "post_parent__in"
+#~ msgstr "post_parent__in"
+
+#~ msgid "post_parent__not_in"
+#~ msgstr "post_parent__not_in"
+
+#~ msgid "post__not_in"
+#~ msgstr "post__not_in"
+
+#~ msgid "author__in"
+#~ msgstr "author__in"
+
+#~ msgid "author_name"
+#~ msgstr "author_name"
+
+#~ msgid "author__not_in"
+#~ msgstr "author__not_in"
+
+#~ msgid "s"
+#~ msgstr "s"
+
+#~ msgid "post_author"
+#~ msgstr "post_author"
+
+#~ msgid "post_date_gmt"
+#~ msgstr "post_date_gmt"
+
+#~ msgid "post_status"
+#~ msgstr "post_status"
+
+#~ msgid "comment_status"
+#~ msgstr "comment_status"
+
+#~ msgid "ping_status"
+#~ msgstr "ping_status"
+
+#~ msgid "post_name"
+#~ msgstr "post_name"
+
+#~ msgid "to_ping"
+#~ msgstr "to_ping"
+
+#~ msgid "pinged"
+#~ msgstr "pinged"
+
+#~ msgid "post_modified"
+#~ msgstr "post_modified"
+
+#~ msgid "post_modified_gmt"
+#~ msgstr "post_modified_gmt"
+
+#~ msgid "post_content_filtered"
+#~ msgstr "post_content_filtered"
+
+#~ msgid "guid"
+#~ msgstr "guid"
+
+#~ msgid "permalink"
+#~ msgstr "permalink"
+
+#~ msgid "post_type"
+#~ msgstr "post_type"
+
+#~ msgid "post_mime_type"
+#~ msgstr "post_mime_type"
+
+#~ msgid "comment_count"
+#~ msgstr "comment_count"
+
+#~ msgid "post_format"
+#~ msgstr "post_format"
+
+#~ msgid "parent_ID"
+#~ msgstr "parent_ID"
+
+#~ msgid "parent_post_title"
+#~ msgstr "parent_post_title"
+
+#~ msgid "parent_post_author"
+#~ msgstr "parent_post_author"
+
+#~ msgid "parent_post_date"
+#~ msgstr "parent_post_date"
+
+#~ msgid "parent_post_date_gmt"
+#~ msgstr "parent_post_date_gmt"
+
+#~ msgid "parent_post_content"
+#~ msgstr "parent_post_content"
+
+#~ msgid "parent_post_excerpt"
+#~ msgstr "parent_post_excerpt"
+
+#~ msgid "parent_post_status"
+#~ msgstr "parent_post_status"
+
+#~ msgid "parent_comment_status"
+#~ msgstr "parent_comment_status"
+
+#~ msgid "parent_ping_status"
+#~ msgstr "parent_ping_status"
+
+#~ msgid "parent_post_password"
+#~ msgstr "parent_post_password"
+
+#~ msgid "parent_post_name"
+#~ msgstr "parent_post_name"
+
+#~ msgid "parent_to_ping"
+#~ msgstr "parent_to_ping"
+
+#~ msgid "parent_pinged"
+#~ msgstr "parent_pinged"
+
+#~ msgid "parent_post_modified"
+#~ msgstr "parent_post_modified"
+
+#~ msgid "parent_post_modified_gmt"
+#~ msgstr "parent_post_modified_gmt"
+
+#~ msgid "parent_post_content_filtered"
+#~ msgstr "parent_post_content_filtered"
+
+#~ msgid "parent_post_parent"
+#~ msgstr "parent_post_parent"
+
+#~ msgid "parent_guid"
+#~ msgstr "parent_guid"
+
+#~ msgid "parent_permalink"
+#~ msgstr "parent_permalink"
+
+#~ msgid "parent_menu_order"
+#~ msgstr "parent_menu_order"
+
+#~ msgid "parent_post_type"
+#~ msgstr "parent_post_type"
+
+#~ msgid "parent_post_mime_type"
+#~ msgstr "parent_post_mime_type"
+
+#~ msgid "parent_comment_count"
+#~ msgstr "parent_comment_count"
+
+#~ msgid "parent_post_format"
+#~ msgstr "parent_post_format"
+
+#~ msgid "parent_custom-field"
+#~ msgstr "parent_custom-field"
+
+#~ msgid "custom-field"
+#~ msgstr "custom-field"
+
+#~ msgid "custom-field-toolset"
+#~ msgstr "custom-field-toolset"
+
+#~ msgid "featured_image"
+#~ msgstr "featured_image"
+
+#~ msgid "attached_images"
+#~ msgstr "attached_images"
+
+#~ msgid "attached_audios"
+#~ msgstr "attached_audios"
+
+#~ msgid "attached_videos"
+#~ msgstr "attached_videos"
+
+#~ msgid "parent_featured_image"
+#~ msgstr "parent_featured_image"
+
+#~ msgid "parent_attached_images"
+#~ msgstr "parent_attached_images"
+
+#~ msgid "parent_attached_audios"
+#~ msgstr "parent_attached_audios"
+
+#~ msgid "parent_attached_videos"
+#~ msgstr "parent_attached_videos"
+
+#~ msgid "object_ids"
+#~ msgstr "object_ids"
+
+#~ msgid "hide_empty"
+#~ msgstr "hide_empty"
+
+#~ msgid "include"
+#~ msgstr "include"
+
+#~ msgid "exclude"
+#~ msgstr "exclude"
+
+#~ msgid "term_taxonomy_id"
+#~ msgstr "term_taxonomy_id"
+
+#~ msgid "search"
+#~ msgstr "search"
+
+#~ msgid "name__like"
+#~ msgstr "name__like"
+
+#~ msgid "description__like"
+#~ msgstr "description__like"
+
+#~ msgid "child_of"
+#~ msgstr "child_of"
+
+#~ msgid "parent"
+#~ msgstr "parent"
+
+#~ msgid "childless"
+#~ msgstr "childless"
+
+#~ msgid "cache_domain"
+#~ msgstr "cache_domain"
+
+#~ msgid "term_id"
+#~ msgstr "term_id"
+
+#~ msgid "term_group"
+#~ msgstr "term_group"
+
+#~ msgid "count"
+#~ msgstr "count"
+
+#~ msgid "checkboxes"
+#~ msgstr "checkboxes"
+
+#~ msgid "blog_id"
+#~ msgstr "blog_id"
+
+#~ msgid "has_published_posts"
+#~ msgstr "has_published_posts"
+
+#~ msgid "request_response"
+#~ msgstr "request_response"
+
+#~ msgid "request-body"
+#~ msgstr "request-body"

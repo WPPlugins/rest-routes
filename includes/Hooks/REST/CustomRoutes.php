@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\RoutesCollection;
 use RestRoutes\Hooks\IHook;
 use RestRoutes\Models\Route;

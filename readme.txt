@@ -1,73 +1,68 @@
-=== Rest Routes – Custom Endpoints for WP REST API ===
-Contributors: wp-making, freemius
+=== Rest Routes – Custom Endpoints for the REST API ===
+Contributors: wp-making
 Donate link:
-Tags: REST, custom, route, endpoint, custom endpoint, custom route, API
-Requires at least: 4.4
-Tested up to: 6.0
-Stable tag: 4.4.1
+Tags: rest-api, custom-endpoints, api, endpoints, routes
+Requires at least: 6.9
+Tested up to: 7.2
+Stable tag: 5.6.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Extend the WP REST API by creating unlimited advanced custom routes for your site.
+Rest Routes is the ultimate solution for adding custom endpoints to your site's REST API effortlessly.
 
 == Description ==
 
-https://youtu.be/HUa-AOvh998
+https://www.youtube.com/watch?v=Y0-DBT3oRNk
 
-Have you ever thought about the possibility of adding custom endpoints for WP REST API without touching a single line of PHP? That can be easily done with Rest Routes! It lets you build awesome custom endpoints for your site.
+== Unleash the Power of Custom Endpoints for WordPress REST API ==
 
-You can create unlimited custom routes for your site using a very friendly interface. In a very few steps and you will have your new endpoint available through WP REST API:
+Say goodbye to complex PHP coding and welcome Rest Routes, the ultimate solution for adding custom endpoints to your WordPress REST API effortlessly. With Rest Routes, building amazing custom endpoints for your website becomes a breeze.
 
-* Give the custom endpoint a name
-* Customize it with as many filters as you wish
-* Define which fields you will want to expose through the route. You can expose both default and custom fields
-* Enjoy the WP REST API custom endpoint you just built without writing a single line of code
+== Create Unlimited Custom Routes ==
+Unlock the full potential of your website by creating unlimited custom routes using our user-friendly interface. In just a few simple steps, you'll have your new endpoint available through the WP REST API, without touching a single line of code.
 
-The free version comes with basic features, such as:
+== Customize with Ease ==
+Rest Routes offers a seamless customization experience. Give your custom endpoint a name, add filters to refine the results, and choose which fields to expose through the route. You have complete control over default and custom fields, making your endpoint truly tailored to your needs.
 
-* Show custom posts
-* Show default fields, attached custom fields and taxonomies
-* Filter by default post fields
-* Define limit and offset for your results
-* Define custom order for your results
+== Free Version Highlights ==
+The free version of Rest Routes comes packed with essential features, including displaying custom posts, default fields, custom fields, and taxonomies. You can filter by default post fields, set result limits and offsets, and define custom result orders.
 
-= Upgrade to Rest Routes Pro for unlocking all the power! =
+== Upgrade to Rest Routes Pro ==
+[Upgrade to Rest Routes Pro](http://restroutes.com/) for an enhanced experience. Enjoy a redesigned interface, unleash the power of all HTTP methods, build routes for custom tables, posts, taxonomies, and users. Edit posts and their connected fields and taxonomies effortlessly. Benefit from advanced features like multiple endpoints per route, custom parameters, powerful query building, privacy control, and much more:
 
-[Rest Routes Pro](http://restroutes.com/) comes up with a completely redesigned interface plus lots of more features that will let you create fully customized routes:
-
-- Awesome and friendly interface for building custom routes
-- All HTTP methods are allowed
-- Build routes for custom tables
-- Build routes for posts
-- Build routes for taxonomies
-- Build routes for users
-- Build routes for editing posts as well as connected custom fields and taxonomies
-- Multiple endpoints per route
-- Custom parameters
-- Custom post types and taxonomies ready
+- Build custom endpoints for custom SQL queries
+- Create custom endpoints for external requests to integrate with third-party services
+- Build routes for custom tables, posts, taxonomies, and users
+- Edit posts along with connected custom fields and taxonomies effortlessly
+- Multiple endpoints per route for comprehensive functionality
+- Custom parameters for added customization options
 - Powerful advanced engine for building complex custom queries
-- Privacy control
-- Much more filters available
-- Custom fields and taxonomies connection on post creation
-- Custom fields creation
-- Custom taxonomies filter
-- Custom fields filter
-- Posts creation
-- Custom routes duplication
-- Dynamic data available (current date, current user, etc)
-- Compatible with ACF and ACF Pro (single and repeating fields)
-- Compatible with Toolset Types (single and repeating fields)
-- Premium Support
+- Privacy control for data security
+- Expanded filter options for fine-tuning endpoints
+- Connection of custom fields and taxonomies on post creation
+- Creation of custom fields and taxonomies
+- Custom taxonomies filter for precise filtering
+- Custom fields filter for targeted data retrieval
+- Dynamic data available for dynamic endpoint responses (e.g., current date, current user)
+- Compatibility with popular plugins like ACF, ACF Pro, and Toolset Types (single and repeating fields)
+- Premium support for any assistance you may need
 
-[Click here](http://restroutes.com/pricing/) and compare the Free against the Pro version.
+== Seamless Integration with Popular Plugins ==
+Rest Routes seamlessly integrates with popular plugins like ACF, ACF Pro, and Toolset Types, supporting single and repeating fields. Create custom fields, filter by custom taxonomies, and utilize dynamic data for a truly dynamic experience.
 
-= Pro Feature: Building a route for displaying posts with a filter =
+[Upgrade to Rest Routes Pro now](http://restroutes.com/) and unlock the full potential of custom endpoints for your WP REST API. Experience the freedom to create, customize, and take your website to new heights. Get ready to unleash the power of Rest Routes Pro with premium support for all your needs. Visit [Rest Routes](http://restroutes.com/) to get started today!
 
-https://youtu.be/HUa-AOvh998
+= Pro Feature: =
 
-= Pro Feature: Building a route for creating custom posts =
+https://youtu.be/oIp_G2H5_Ps
 
-https://youtu.be/amfbMOr-jVE
+= Pro Feature: =
+
+https://youtu.be/Y0-DBT3oRNk
+
+= Pro Feature: =
+
+https://youtu.be/6KkjQd_jzXw
 
 == Installation ==
 
@@ -76,12 +71,93 @@ https://youtu.be/amfbMOr-jVE
 
 == Screenshots ==
 
-1. Customizing the output of the endpoint
-2. Adding filters to the route
-3. All the available HTTP methods (Pro)
-4. All the available Endpoint Types (Pro)
+1. Customizing the output of route for displaying users
+2. Route for creating posts and custom fields
+3. Route for inserting data into custom database tables
+4. Customizing the output of a route for displaying posts
+5. Customizing the output of a route for displaying data from a custom table
+6. Filtering by custom field in a route for displaying posts
+7. Filtering by default post fields
+8. Creating a custom endpoint for doing external requests
+9. Configuring pagination of a route for displaying users
+10. Creating a route for performing custom SQL queries
+11. The output of a route with a custom field filter
+
+== External services ==
+
+The free plugin does not call third-party AI providers. Rest Routes Pro's optional AI Route Builder (bring-your-own API key) sends the user's prompt and limited site context (registered post types, taxonomies, roles) to the AI provider the site administrator configures:
+
+* OpenAI (https://api.openai.com/) or any OpenAI-compatible base URL the administrator sets — see https://openai.com/policies/privacy-policy and https://openai.com/policies/terms-of-use
+* Anthropic (https://api.anthropic.com/) — see https://www.anthropic.com/legal/privacy and https://www.anthropic.com/legal/consumer-terms
+
+API keys are stored encrypted in WordPress options and are never returned in full to the browser after save. Rest Routes does not operate a hosted LLM proxy and does not send prompts to restroutes.com. Use of the AI Builder requires an explicit consent checkbox in the Pro settings UI.
 
 == Changelog ==
+
+= 5.6.0 =
+
+- AI Route Builder (Pro): AI Builder admin page and Edit with AI for generating and refining routes
+- Bring-your-own OpenAI or Anthropic API key (keys stored encrypted; no hosted LLM proxy)
+- Versioned route settings schema (`schemaVersion`) with validation on every write path
+- New capability `rest_routes_manage_routes` (granted to administrators by default)
+- Authoring REST API for programmatic route create/update/preview
+- WP-CLI commands for route authoring and management
+- WordPress Abilities API / MCP Adapter support for agent-driven route management
+- Raised minimum WordPress version to 6.9
+- Translations: bundled translations for 14 languages (pt_BR, es_ES, de_DE, fr_FR, it_IT, nl_NL, pl_PL, ru_RU, tr_TR, ja, ko_KR, zh_CN, zh_TW, id_ID)
+
+= 5.5.6 =
+
+- Security: Fixed unauthenticated SQL injection in custom-table schema REST routes by allowlisting table names and requiring manage_options. Credit: Pablo González Pérez, Francisco José Ramírez Vicente and Iñigo Sánchez Enciso.
+- Security: Hardened custom-table CRUD SQL (identifier validation, prepared values, reject DELETE/UPDATE without WHERE).
+- Security: Custom SQL Query placeholders are substituted via $wpdb->prepare(); stacked queries blocked.
+- Security: Admin route listing requires manage_options; REST proxy URL/method validation; Basic Auth and admin input sanitization improvements.
+- Updated Tested up to WordPress 7.2.
+
+= 5.5.5 =
+
+- PRO/FREE: Fixes
+
+= 5.5.4 =
+
+- PRO/FREE: Fixes
+
+= 5.5.3 =
+
+- PRO: Fixed compatibility issue with WordFence
+
+= 5.5.2 =
+
+- FREE: Added missing file
+
+= 5.5.1 =
+
+- FREE: Pagination feature added in Limit & Offset section
+- PRO: Fixed error happening on output sorting when no field was defined
+
+= 5.5.0 =
+
+- PRO: Added pagination features
+- PRO: Added hook for REST API call endpoint type response body
+- PRO: Added placeholder replacer for Custom SQL query endpoint type
+
+= 5.4.1 =
+
+- PRO: Fixed display users route not editable
+
+= 5.4.0 =
+
+- PRO: Pagination added / Limit Offset fixed
+
+= 5.3.0 =
+
+- PRO: Added Basic Authentication
+- PRO: Fixed date filter
+
+= 5.2.0 =
+
+- FREE/PRO: Added generated endpoint URL visualization in the edit screen
+- FREE/PRO: Fixed bug in the output order fields
 
 = 5.1.2 =
 
@@ -303,3 +379,11 @@ https://youtu.be/amfbMOr-jVE
 
 = 1.0.0 =
 First release.
+
+== Upgrade Notice ==
+
+= 5.6.0 =
+Adds AI Route Builder (AI Builder admin page and Edit with AI, BYO OpenAI/Anthropic key), versioned route schema with validation, rest_routes_manage_routes capability, authoring REST API, WP-CLI commands, and WordPress Abilities API / MCP Adapter support. Requires WordPress 6.9 or later.
+
+= 5.5.6 =
+Security update: fixes unauthenticated SQL injection in custom-table schema routes and hardens related REST/SQL surfaces. Update immediately.

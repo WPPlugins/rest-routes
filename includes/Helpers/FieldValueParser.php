@@ -4,11 +4,14 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use WP_REST_Request;
 
 use function array_filter;
 use function current;
-use function date;
 use function is_array;
 use function str_replace;
 use function strpos;
@@ -47,6 +50,10 @@ class FieldValueParser
 
     public static function getValue(WP_REST_Request $request, $field)
     {
+        if (!isset($field['fields'])) {
+            return '';
+        }
+
         $value = self::getValueFromParameter($request, $field['fields']);
 
         if (self::isFixedValue($field['fields'])) {
@@ -68,8 +75,10 @@ class FieldValueParser
             self::processCurrentDate($type, $value);
         }
 
-        if (! is_array($value)) {
-            $value = esc_sql(sanitize_text_field($value));
+        // Sanitize only here. SQL escaping belongs at the query boundary via
+        // $wpdb->prepare() / SqlIdentifier so values are not double-escaped.
+        if (! is_array($value) && is_scalar($value)) {
+            $value = sanitize_text_field((string) $value);
         }
 
         if (! $value && $field['fields'][0]['value'] === 'body') {
@@ -88,24 +97,24 @@ class FieldValueParser
         $dateField = str_replace('current_date_', '', $type);
 
         if ($dateField === 'date') {
-            $value = date('Y-m-d');
+            $value = gmdate('Y-m-d');
 
             return;
         }
 
         if ($dateField === 'date_time') {
-            $value = date('Y-m-d h:i:s');
+            $value = gmdate('Y-m-d h:i:s');
 
             return;
         }
 
         if ($dateField === 'timestamp') {
-            $value = strtotime(date('Y-m-d h:i:s'));
+            $value = strtotime(gmdate('Y-m-d h:i:s'));
 
             return;
         }
 
-        $value = date(substr($type, -1));
+        $value = gmdate(substr($type, -1));
     }
 
     private static function processCurrentUser($type, &$value): void

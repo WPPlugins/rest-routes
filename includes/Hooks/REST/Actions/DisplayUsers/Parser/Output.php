@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayUsers\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Helpers\OutputSorter;
 use RestRoutes\Helpers\ParameterConditionalChecker;

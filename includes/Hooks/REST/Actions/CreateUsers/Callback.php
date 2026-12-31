@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\CreateUsers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreatePosts\Handler\CustomFields;
 use WP_REST_Request;
@@ -25,7 +29,7 @@ class Callback
         );
 
         if (!$endpoint) {
-            wp_send_json_error(['error' => 'Endpoint could not be found']);
+            wp_send_json_error(['error' => __("Endpoint could not be found", 'rest-routes')]);
         }
 
         do_action('rest_routes_before_create_users', $data, $endpoint);
@@ -40,7 +44,9 @@ class Callback
             }
 
             if (!$user_id) {
-                wp_send_json_error(['error' => 'User could not be created']);
+                wp_send_json_error([
+                    'error' => __('User could not be created', 'rest-routes'),
+                ]);
             }
 
             $shouldRunCustomFields = apply_filters(
@@ -58,7 +64,10 @@ class Callback
 
         do_action('rest_routes_after_create_users', $data, $endpoint, $user_id);
 
-        $results = ['message' => 'User created', 'id' => $user_id];
+        $results = [
+            'message' => __('User created', 'rest-routes'),
+            'id'      => $user_id,
+        ];
 
         wp_send_json_success(
             apply_filters(

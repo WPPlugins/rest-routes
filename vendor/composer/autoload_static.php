@@ -4,32 +4,33 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
+class ComposerStaticInit2b0d1d7fc30f4ea384c6581c31296e13
 {
     public static $files = array (
         '7b11c4dc42b3b3023073cb14e519683c' => __DIR__ . '/..' . '/ralouphie/getallheaders/src/getallheaders.php',
         'c964ee0ededf28c96ebd9db5099ef910' => __DIR__ . '/..' . '/guzzlehttp/promises/src/functions_include.php',
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
         '0e6d7bf4a5811bfa5cf40c5ccd6fae6a' => __DIR__ . '/..' . '/symfony/polyfill-mbstring/bootstrap.php',
+        '8d50dc88e56bace65e1e72f6017983ed' => __DIR__ . '/..' . '/freemius/wordpress-sdk/start.php',
         '37a3dc5111fe8f707ab4c132ef1dbc62' => __DIR__ . '/..' . '/guzzlehttp/guzzle/src/functions_include.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'S' => 
+        'S' =>
         array (
             'Symfony\\Polyfill\\Mbstring\\' => 26,
         ),
-        'R' => 
+        'R' =>
         array (
             'RestRoutes\\' => 11,
         ),
-        'P' => 
+        'P' =>
         array (
             'Psr\\Http\\Message\\' => 17,
             'Psr\\Http\\Client\\' => 16,
             'PhpMyAdmin\\SqlParser\\' => 21,
         ),
-        'G' => 
+        'G' =>
         array (
             'GuzzleHttp\\Psr7\\' => 16,
             'GuzzleHttp\\Promise\\' => 19,
@@ -38,36 +39,36 @@ class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
     );
 
     public static $prefixDirsPsr4 = array (
-        'Symfony\\Polyfill\\Mbstring\\' => 
+        'Symfony\\Polyfill\\Mbstring\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-mbstring',
         ),
-        'RestRoutes\\' => 
+        'RestRoutes\\' =>
         array (
             0 => __DIR__ . '/../..' . '/includes',
         ),
-        'Psr\\Http\\Message\\' => 
+        'Psr\\Http\\Message\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/http-factory/src',
             1 => __DIR__ . '/..' . '/psr/http-message/src',
         ),
-        'Psr\\Http\\Client\\' => 
+        'Psr\\Http\\Client\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/http-client/src',
         ),
-        'PhpMyAdmin\\SqlParser\\' => 
+        'PhpMyAdmin\\SqlParser\\' =>
         array (
             0 => __DIR__ . '/..' . '/phpmyadmin/sql-parser/src',
         ),
-        'GuzzleHttp\\Psr7\\' => 
+        'GuzzleHttp\\Psr7\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/psr7/src',
         ),
-        'GuzzleHttp\\Promise\\' => 
+        'GuzzleHttp\\Promise\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/promises/src',
         ),
-        'GuzzleHttp\\' => 
+        'GuzzleHttp\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/guzzle/src',
         ),
@@ -269,8 +270,19 @@ class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
         'Psr\\Http\\Message\\UploadedFileInterface' => __DIR__ . '/..' . '/psr/http-message/src/UploadedFileInterface.php',
         'Psr\\Http\\Message\\UriFactoryInterface' => __DIR__ . '/..' . '/psr/http-factory/src/UriFactoryInterface.php',
         'Psr\\Http\\Message\\UriInterface' => __DIR__ . '/..' . '/psr/http-message/src/UriInterface.php',
+        'RestRoutes\\AI\\ApiKeyStore' => __DIR__ . '/../..' . '/includes/AI/ApiKeyStore.php',
+        'RestRoutes\\AI\\Providers\\AnthropicProvider' => __DIR__ . '/../..' . '/includes/AI/Providers/AnthropicProvider.php',
+        'RestRoutes\\AI\\Providers\\OpenAIProvider' => __DIR__ . '/../..' . '/includes/AI/Providers/OpenAIProvider.php',
+        'RestRoutes\\AI\\Providers\\ProviderInterface' => __DIR__ . '/../..' . '/includes/AI/Providers/ProviderInterface.php',
+        'RestRoutes\\AI\\RateLimiter' => __DIR__ . '/../..' . '/includes/AI/RateLimiter.php',
+        'RestRoutes\\AI\\RouteGenerator' => __DIR__ . '/../..' . '/includes/AI/RouteGenerator.php',
+        'RestRoutes\\Authoring\\AuditLog' => __DIR__ . '/../..' . '/includes/Authoring/AuditLog.php',
+        'RestRoutes\\Authoring\\RoutePreview' => __DIR__ . '/../..' . '/includes/Authoring/RoutePreview.php',
+        'RestRoutes\\Authoring\\RouteRepository' => __DIR__ . '/../..' . '/includes/Authoring/RouteRepository.php',
+        'RestRoutes\\Authoring\\SiteContext' => __DIR__ . '/../..' . '/includes/Authoring/SiteContext.php',
         'RestRoutes\\Bootstrap\\App' => __DIR__ . '/../..' . '/includes/Bootstrap/App.php',
         'RestRoutes\\Capabilities\\CapList' => __DIR__ . '/../..' . '/includes/Capabilities/CapList.php',
+        'RestRoutes\\Capabilities\\ManageRoutes' => __DIR__ . '/../..' . '/includes/Capabilities/ManageRoutes.php',
         'RestRoutes\\Compatibility\\ACF' => __DIR__ . '/../..' . '/includes/Compatibility/ACF.php',
         'RestRoutes\\Compatibility\\ToolsetTypes' => __DIR__ . '/../..' . '/includes/Compatibility/ToolsetTypes.php',
         'RestRoutes\\Compatibility\\WPRestCache' => __DIR__ . '/../..' . '/includes/Compatibility/WPRestCache.php',
@@ -285,10 +297,16 @@ class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
         'RestRoutes\\Helpers\\ParameterConditionalChecker' => __DIR__ . '/../..' . '/includes/Helpers/ParameterConditionalChecker.php',
         'RestRoutes\\Helpers\\RouteFactory' => __DIR__ . '/../..' . '/includes/Helpers/RouteFactory.php',
         'RestRoutes\\Helpers\\RoutesCollection' => __DIR__ . '/../..' . '/includes/Helpers/RoutesCollection.php',
+        'RestRoutes\\Helpers\\SqlIdentifier' => __DIR__ . '/../..' . '/includes/Helpers/SqlIdentifier.php',
         'RestRoutes\\Helpers\\StripTagsProcessor' => __DIR__ . '/../..' . '/includes/Helpers/StripTagsProcessor.php',
         'RestRoutes\\Helpers\\TrimProcessor' => __DIR__ . '/../..' . '/includes/Helpers/TrimProcessor.php',
+        'RestRoutes\\Hooks\\Abilities\\Registration' => __DIR__ . '/../..' . '/includes/Hooks/Abilities/Registration.php',
+        'RestRoutes\\Hooks\\Authentication\\BasicAuthentication' => __DIR__ . '/../..' . '/includes/Hooks/Authentication/BasicAuthentication.php',
+        'RestRoutes\\Hooks\\CLI\\Commands' => __DIR__ . '/../..' . '/includes/Hooks/CLI/Commands.php',
+        'RestRoutes\\Hooks\\I18n\\TextDomain' => __DIR__ . '/../..' . '/includes/Hooks/I18n/TextDomain.php',
         'RestRoutes\\Hooks\\IHook' => __DIR__ . '/../..' . '/includes/Hooks/IHook.php',
         'RestRoutes\\Hooks\\Menu\\Admin' => __DIR__ . '/../..' . '/includes/Hooks/Menu/Admin.php',
+        'RestRoutes\\Hooks\\Menu\\AiBuilderPage' => __DIR__ . '/../..' . '/includes/Hooks/Menu/AiBuilderPage.php',
         'RestRoutes\\Hooks\\PostType\\PostLinks' => __DIR__ . '/../..' . '/includes/Hooks/PostType/PostLinks.php',
         'RestRoutes\\Hooks\\PostType\\Registration' => __DIR__ . '/../..' . '/includes/Hooks/PostType/Registration.php',
         'RestRoutes\\Hooks\\PostType\\RouteDuplication' => __DIR__ . '/../..' . '/includes/Hooks/PostType/RouteDuplication.php',
@@ -317,6 +335,7 @@ class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
         'RestRoutes\\Hooks\\REST\\Actions\\DisplayData\\Parser\\OffsetLimit' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayData/Parser/OffsetLimit.php',
         'RestRoutes\\Hooks\\REST\\Actions\\DisplayData\\Parser\\Ordering' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayData/Parser/Ordering.php',
         'RestRoutes\\Hooks\\REST\\Actions\\DisplayData\\Parser\\Output' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayData/Parser/Output.php',
+        'RestRoutes\\Hooks\\REST\\Actions\\DisplayData\\Parser\\Paged' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayData/Parser/Paged.php',
         'RestRoutes\\Hooks\\REST\\Actions\\DisplayData\\Parser\\Taxonomies' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayData/Parser/Taxonomies.php',
         'RestRoutes\\Hooks\\REST\\Actions\\DisplayData\\QueryBuilder' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayData/QueryBuilder.php',
         'RestRoutes\\Hooks\\REST\\Actions\\DisplayTaxonomies\\Parser\\Output' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/DisplayTaxonomies/Parser/Output.php',
@@ -335,6 +354,7 @@ class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
         'RestRoutes\\Hooks\\REST\\Actions\\RestApiCall\\Callback' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/RestApiCall/Callback.php',
         'RestRoutes\\Hooks\\REST\\Actions\\RestApiCall\\RestApiCall' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/RestApiCall/RestApiCall.php',
         'RestRoutes\\Hooks\\REST\\Actions\\RouteCallbackFactory' => __DIR__ . '/../..' . '/includes/Hooks/REST/Actions/RouteCallbackFactory.php',
+        'RestRoutes\\Hooks\\REST\\AuthoringController' => __DIR__ . '/../..' . '/includes/Hooks/REST/AuthoringController.php',
         'RestRoutes\\Hooks\\REST\\CustomRoutes' => __DIR__ . '/../..' . '/includes/Hooks/REST/CustomRoutes.php',
         'RestRoutes\\Hooks\\REST\\CustomTables' => __DIR__ . '/../..' . '/includes/Hooks/REST/CustomTables.php',
         'RestRoutes\\Hooks\\REST\\NewRoute' => __DIR__ . '/../..' . '/includes/Hooks/REST/NewRoute.php',
@@ -343,15 +363,18 @@ class ComposerStaticInit6077ce3189e4720eddc7d944088bcefa
         'RestRoutes\\Models\\Parameter' => __DIR__ . '/../..' . '/includes/Models/Parameter.php',
         'RestRoutes\\Models\\Route' => __DIR__ . '/../..' . '/includes/Models/Route.php',
         'RestRoutes\\Repository\\CustomTable' => __DIR__ . '/../..' . '/includes/Repository/CustomTable.php',
+        'RestRoutes\\Schema\\RouteSettingsMigrator' => __DIR__ . '/../..' . '/includes/Schema/RouteSettingsMigrator.php',
+        'RestRoutes\\Schema\\RouteSettingsSchema' => __DIR__ . '/../..' . '/includes/Schema/RouteSettingsSchema.php',
+        'RestRoutes\\Schema\\RouteSettingsValidator' => __DIR__ . '/../..' . '/includes/Schema/RouteSettingsValidator.php',
         'Symfony\\Polyfill\\Mbstring\\Mbstring' => __DIR__ . '/..' . '/symfony/polyfill-mbstring/Mbstring.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit6077ce3189e4720eddc7d944088bcefa::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit6077ce3189e4720eddc7d944088bcefa::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit6077ce3189e4720eddc7d944088bcefa::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit2b0d1d7fc30f4ea384c6581c31296e13::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit2b0d1d7fc30f4ea384c6581c31296e13::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit2b0d1d7fc30f4ea384c6581c31296e13::$classMap;
 
         }, null, ClassLoader::class);
     }

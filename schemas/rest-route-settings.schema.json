@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://restroutes.com/schemas/rest-route-settings.schema.json",
+  "title": "Rest Routes route settings",
+  "description": "Versioned configuration stored in rest_route_settings post meta. Agents and the AI builder must emit JSON matching this schema. Action payload blobs (displayData, createPosts, …) mirror the visual editor shape; unknown keys are rejected on write.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "namespace", "routeName", "enabled", "endpoints"],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Settings schema version. Existing routes without this field migrate to 1."
+    },
+    "namespace": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_\\-]*(/[A-Za-z0-9][A-Za-z0-9_\\-]*)*$",
+      "description": "REST namespace, e.g. shop/v1"
+    },
+    "routeName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_\\-]*(/[A-Za-z0-9][A-Za-z0-9_\\-]*)*$",
+      "description": "Route path segment under the namespace"
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "endpoints": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/endpoint" }
+    }
+  },
+  "$defs": {
+    "endpoint": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["method", "action", "capability", "enabled", "parameters"],
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": ["GET", "POST", "PUT", "PATCH", "DELETE", "PUT, PATCH"]
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "display_data",
+            "create_post",
+            "edit_post",
+            "display_taxonomies",
+            "create_taxonomies",
+            "edit_taxonomies",
+            "display_users",
+            "create_users",
+            "edit_users",
+            "display_custom_table",
+            "create_custom_table",
+            "edit_custom_table",
+            "delete_custom_table",
+            "rest_api_call",
+            "custom_sql_query"
+          ],
+          "description": "Runtime action key. AI generation never emits custom_sql_query."
+        },
+        "capability": {
+          "type": "string",
+          "minLength": 1,
+          "description": "WordPress capability, or 'all' for public. AI sets non-GET to edit_posts by default."
+        },
+        "enabled": { "type": "boolean" },
+        "parameters": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/parameter" }
+        },
+        "displayData": { "type": "array" },
+        "createPosts": { "type": "array" },
+        "createPost": { "type": "array" },
+        "editPost": { "type": "array" },
+        "displayTaxonomies": { "type": "array" },
+        "createTaxonomies": { "type": "array" },
+        "editTaxonomies": { "type": "array" },
+        "displayUsers": { "type": "array" },
+        "createUsers": { "type": "array" },
+        "editUsers": { "type": "array" },
+        "displayCustomTable": { "type": "array" },
+        "createCustomTable": { "type": "array" },
+        "editCustomTable": { "type": "array" },
+        "deleteCustomTable": { "type": "array" },
+        "restApiCall": { "type": "array" },
+        "customSQLQuery": { "type": "array" },
+        "opacity": { "type": "number" },
+        "actionSection": { "type": "boolean" },
+        "parametersSection": { "type": "boolean" },
+        "methodSection": { "type": "boolean" },
+        "privacySection": { "type": "boolean" },
+        "actionBodySection": { "type": "boolean" }
+      }
+    },
+    "parameter": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["name", "type"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9_\\-]+$"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["any", "number", "boolean", "string"]
+        },
+        "required": { "type": "boolean" },
+        "default": {}
+      }
+    }
+  },
+  "examples": [
+    {
+      "schemaVersion": 1,
+      "namespace": "shop/v1",
+      "routeName": "products",
+      "enabled": true,
+      "endpoints": [
+        {
+          "method": "GET",
+          "action": "display_data",
+          "capability": "edit_posts",
+          "enabled": true,
+          "parameters": [
+            {
+              "name": "category",
+              "type": "string",
+              "required": false,
+              "default": ""
+            }
+          ],
+          "displayData": [
+            {
+              "defaultFields": [
+                {
+                  "name": "post_type",
+                  "label": "Post type",
+                  "fields": [
+                    {
+                      "id": "source",
+                      "value": "fixedValue"
+                    },
+                    {
+                      "id": "value",
+                      "value": "product"
+                    }
+                  ]
+                }
+              ],
+              "queryGroups": [],
+              "customFields": [],
+              "mainRelationType": "AND",
+              "taxonomyRelationType": "AND",
+              "taxonomies": [],
+              "output": [
+                {
+                  "name": "post_title",
+                  "label": "Title",
+                  "fields": [
+                    {
+                      "id": "value",
+                      "value": "post_title"
+                    }
+                  ]
+                }
+              ],
+              "limit": [],
+              "offset": [],
+              "pagination": [],
+              "order": [],
+              "orderby": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

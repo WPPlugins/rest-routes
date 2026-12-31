@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class DynamicSourcesParser
 {
     public function parse($type, $dataType)
@@ -18,15 +22,15 @@ class DynamicSourcesParser
         }
 
         if ($dataType === 'TIME') {
-            return strtotime(date('Y-m-d'));
+            return strtotime(gmdate('Y-m-d'));
         }
 
         if ($dataType === 'DATE') {
-            return date('Y-m-d');
+            return gmdate('Y-m-d');
         }
 
         if ($dataType === 'DATETIME') {
-            return strtotime(date('Y-m-d H:i:s'));
+            return strtotime(gmdate('Y-m-d H:i:s'));
         }
     }
 }

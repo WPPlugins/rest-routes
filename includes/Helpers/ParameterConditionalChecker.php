@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Helpers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class ParameterConditionalChecker
 {
     public function conditionalMatched(array $outputField, \WP_REST_Request $request): bool

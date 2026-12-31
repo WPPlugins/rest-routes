@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\CustomTable;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class DbConnection
 {
     private $wpdb;

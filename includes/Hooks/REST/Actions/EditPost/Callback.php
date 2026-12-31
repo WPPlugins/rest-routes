@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\EditPost;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreatePosts\Handler\CustomFields;
 use RestRoutes\Hooks\REST\Actions\CreatePosts\Handler\Taxonomies;
@@ -27,7 +31,7 @@ class Callback
         );
 
         if (!$endpoint) {
-            wp_send_json_error(['error' => 'Endpoint could not be found']);
+            wp_send_json_error(['error' => __("Endpoint could not be found", 'rest-routes')]);
         }
 
         do_action('rest_routes_before_edit_posts', $data, $endpoint);
@@ -38,7 +42,9 @@ class Callback
             $post_id = (new EditPost())->edit($editPost, $data);
 
             if (!$post_id) {
-                wp_send_json_error(['error' => 'Post could not be updated']);
+                wp_send_json_error([
+                    'error' => __('Post could not be updated', 'rest-routes'),
+                ]);
             }
 
             $shouldRunTaxonomies = apply_filters(
@@ -68,7 +74,10 @@ class Callback
 
         do_action('rest_routes_after_edit_posts', $data, $endpoint, $post_id);
 
-        $result = ['message' => 'Post updated', 'id' => $post_id];
+        $result = [
+            'message' => __('Post updated', 'rest-routes'),
+            'id'      => $post_id,
+        ];
 
         wp_send_json_success(
             apply_filters(

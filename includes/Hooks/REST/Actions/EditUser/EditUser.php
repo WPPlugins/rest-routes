@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\EditUser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class EditUser
 {
     public function edit($endpoint, \WP_REST_Request $request_data)

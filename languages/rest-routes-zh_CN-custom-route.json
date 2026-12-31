@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "zh_CN",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Value": [
+        "值"
+      ],
+      "Type to store": [
+        "存储类型"
+      ],
+      "Select a data type": [
+        "选择数据类型"
+      ],
+      "Select a column:": [
+        "选择列："
+      ],
+      "Select a field": [
+        "选择字段"
+      ],
+      "Add a column": [
+        "添加列"
+      ],
+      "Columns (%d)": [
+        "列（%d）"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "使用此区域定义如何更新自定义数据表的各列。"
+      ],
+      "Default Fields (%d)": [
+        "默认字段（%d）"
+      ],
+      "Add": [
+        "添加"
+      ],
+      "User role": [
+        "用户角色"
+      ],
+      "Select a parameter": [
+        "选择参数"
+      ],
+      "Source": [
+        "来源"
+      ],
+      "Select a source": [
+        "选择来源"
+      ],
+      "Parameter": [
+        "参数"
+      ],
+      "Endpoint Visibility": [
+        "端点可见性"
+      ],
+      "Switch on/off this particular endpoint": [
+        "启用/停用此端点"
+      ],
+      "Remove Endpoint": [
+        "移除端点"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "如需通过此端点创建新文章以及分类法和自定义字段，请使用此操作"
+      ],
+      "Create Users": [
+        "创建用户"
+      ],
+      "Create Taxonomies": [
+        "创建分类法"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "如需通过此端点创建新的分类法及分类项目字段，请使用此操作。"
+      ],
+      "Custom field": [
+        "自定义字段"
+      ],
+      "Custom field name": [
+        "自定义字段名称"
+      ],
+      "Fields to display in the output: (%d)": [
+        "输出中显示的字段：（%d）"
+      ],
+      "Add field": [
+        "添加字段"
+      ],
+      "Custom field name display": [
+        "自定义字段显示名称"
+      ],
+      "Parent": [
+        "父级"
+      ],
+      "Term ID": [
+        "分类项目 ID"
+      ],
+      "Name": [
+        "名称"
+      ],
+      "Slug": [
+        "别名"
+      ],
+      "Term group": [
+        "术语组"
+      ],
+      "Taxonomy ID": [
+        "分类法 ID"
+      ],
+      "Description": [
+        "描述"
+      ],
+      "Count": [
+        "数量"
+      ],
+      "Select a method": [
+        "选择方法"
+      ],
+      "Readable (GET)": [
+        "可读取 (GET)"
+      ],
+      "Creatable (POST)": [
+        "可创建 (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "可编辑 (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "可删除 (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "从以下可用方法中选择一个。请记得遵循 REST 中使用 HTTP 方法的良好实践。"
+      ],
+      "Everyone is allowed": [
+        "允许所有人访问"
+      ],
+      "Define the privacy": [
+        "设置访问权限"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "此端点是否受保护？如果是，请选择谁可以访问它。"
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "请注意，您需要借助第三方插件来管理身份验证流程。"
+      ],
+      "Display Taxonomies": [
+        "显示分类法"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "当您需要输出分类项目及分类项目元字段时，应使用此操作。"
+      ],
+      "Post title": [
+        "文章标题"
+      ],
+      "Post content": [
+        "文章内容"
+      ],
+      "Post excerpt": [
+        "文章摘要"
+      ],
+      "Post date": [
+        "文章日期"
+      ],
+      "Post password": [
+        "文章密码"
+      ],
+      "Post parent": [
+        "父文章"
+      ],
+      "Menu order": [
+        "菜单顺序"
+      ],
+      "Post author": [
+        "文章作者"
+      ],
+      "Select a field type": [
+        "选择字段类型"
+      ],
+      "Taxonomy": [
+        "分类法"
+      ],
+      "Select a taxonomy": [
+        "选择分类法"
+      ],
+      "Post ID": [
+        "文章 ID"
+      ],
+      "Post date GMT": [
+        "文章日期（GMT）"
+      ],
+      "Post status": [
+        "文章状态"
+      ],
+      "Comment status": [
+        "评论状态"
+      ],
+      "Ping status": [
+        "Ping 状态"
+      ],
+      "Post name": [
+        "文章别名"
+      ],
+      "To ping": [
+        "待 Ping"
+      ],
+      "Pinged": [
+        "已 Ping"
+      ],
+      "Post modified": [
+        "文章修改时间"
+      ],
+      "Post modified GMT": [
+        "文章修改时间（GMT）"
+      ],
+      "Post content filtered": [
+        "已过滤的文章内容"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "永久链接"
+      ],
+      "Post type": [
+        "文章类型"
+      ],
+      "Post mime type": [
+        "文章 MIME 类型"
+      ],
+      "Comment count": [
+        "评论数"
+      ],
+      "Post format": [
+        "文章形式"
+      ],
+      "Parent post: Post ID": [
+        "父文章：文章 ID"
+      ],
+      "Parent post: Post title": [
+        "父文章：文章标题"
+      ],
+      "Parent post: Post author": [
+        "父文章：文章作者"
+      ],
+      "Parent post: Post date": [
+        "父文章：文章日期"
+      ],
+      "Parent post: Post date GMT": [
+        "父文章：文章日期（GMT）"
+      ],
+      "Parent post: Post content": [
+        "父文章：文章内容"
+      ],
+      "Parent post: Post excerpt": [
+        "父文章：文章摘要"
+      ],
+      "Parent post: Post status": [
+        "父文章：文章状态"
+      ],
+      "Parent post: Comment status": [
+        "父文章：评论状态"
+      ],
+      "Parent post: Ping status": [
+        "父文章：Ping 状态"
+      ],
+      "Parent post: Post password": [
+        "父文章：文章密码"
+      ],
+      "Parent post: Post name": [
+        "父文章：文章别名"
+      ],
+      "Parent post: To ping": [
+        "父文章：待 Ping"
+      ],
+      "Parent post: Pinged": [
+        "父文章：已 Ping"
+      ],
+      "Parent post: Post modified": [
+        "父文章：文章修改时间"
+      ],
+      "Parent post: Post modified GMT": [
+        "父文章：文章修改时间（GMT）"
+      ],
+      "Parent post: Post content filtered": [
+        "父文章：已过滤的文章内容"
+      ],
+      "Parent post: Post parent": [
+        "父文章：父文章"
+      ],
+      "Parent post: GUID": [
+        "父文章：GUID"
+      ],
+      "Parent post: Permalink": [
+        "父文章：永久链接"
+      ],
+      "Parent post: Menu order": [
+        "父文章：菜单顺序"
+      ],
+      "Parent post: Post type": [
+        "父文章：文章类型"
+      ],
+      "Parent post: Post mime type": [
+        "父文章：文章 MIME 类型"
+      ],
+      "Parent post: Comment count": [
+        "父文章：评论数"
+      ],
+      "Parent post: Post format": [
+        "父文章：文章形式"
+      ],
+      "Parent post: Custom field": [
+        "父级文章：自定义字段"
+      ],
+      "Custom field (Toolset Types)": [
+        "自定义字段（Toolset Types）"
+      ],
+      "Format": [
+        "格式"
+      ],
+      "Fields": [
+        "字段"
+      ],
+      "Term fields (separated by comma)": [
+        "分类项目字段（以逗号分隔）"
+      ],
+      "Parent post: Taxonomy": [
+        "父级文章：分类法"
+      ],
+      "Featured image": [
+        "特色图片"
+      ],
+      "Attached images": [
+        "附加图片"
+      ],
+      "Attached audios": [
+        "附加音频"
+      ],
+      "Attached videos": [
+        "附加视频"
+      ],
+      "Parent post: Featured image": [
+        "父文章：特色图片"
+      ],
+      "Parent post: Attached images": [
+        "父文章：附加图片"
+      ],
+      "Parent post: Attached audios": [
+        "父文章：附加音频"
+      ],
+      "Parent post: Attached videos": [
+        "父文章：附加视频"
+      ],
+      "Field type": [
+        "字段类型"
+      ],
+      "Term": [
+        "分类项目"
+      ],
+      "Custom Field Name": [
+        "自定义字段名称"
+      ],
+      "Custom Field Value": [
+        "自定义字段值"
+      ],
+      "Taxonomies (%d)": [
+        "分类法（%d）"
+      ],
+      "Add term": [
+        "添加分类项目"
+      ],
+      "Please choose a table first!": [
+        "请先选择数据表！"
+      ],
+      "Request Header": [
+        "请求头"
+      ],
+      "Header name": [
+        "请求头名称"
+      ],
+      "Request Headers": [
+        "请求头"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "您可以在此定义请求的请求头。如需传递身份验证请求头，请在此设置。"
+      ],
+      "Add a request header": [
+        "添加请求头"
+      ],
+      "Limit & Offset": [
+        "数量限制与偏移量"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "使用此区域限制（Limit）要显示的项目数量，以及跳过（Offset）部分项目。"
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "如果您想为端点添加分页功能，此区域同样非常有用。"
+      ],
+      "Offset": [
+        "偏移量"
+      ],
+      "Items Per Page": [
+        "每页项目数"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Query Group": [
+        "查询组"
+      ],
+      "Select a group": [
+        "选择组"
+      ],
+      "Main relation type:": [
+        "主关系类型："
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "使用此区域为端点添加一个或多个自定义分类法筛选条件。您可以设置固定值，或选择已定义的参数。"
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "如需对某些条件分组，请先创建查询组，再关联您的分类项目。"
+      ],
+      "Add term filter": [
+        "添加分类项目筛选条件"
+      ],
+      "User login": [
+        "用户登录名"
+      ],
+      "User email": [
+        "用户电子邮件"
+      ],
+      "User ID": [
+        "用户 ID"
+      ],
+      "User nice name": [
+        "用户 nicename"
+      ],
+      "User URL": [
+        "用户 URL"
+      ],
+      "User registered": [
+        "用户注册时间"
+      ],
+      "User status": [
+        "用户状态"
+      ],
+      "User display name": [
+        "用户显示名称"
+      ],
+      "Custom Fields (%d)": [
+        "自定义字段（%d）"
+      ],
+      "Add custom field": [
+        "添加自定义字段"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "使用此区域定义如何填充自定义数据表中新记录的各列。"
+      ],
+      "Create Posts": [
+        "创建文章"
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "在自定义端点的输出中添加新字段。可以是自定义字段、文章字段、自定义数据表字段等。"
+      ],
+      "Group": [
+        "组"
+      ],
+      "Group name": [
+        "组名称"
+      ],
+      "Relation": [
+        "关系"
+      ],
+      "Query Groups (%d)": [
+        "查询组（%d）"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "查询组用于对元字段进行分组，从而实现嵌套查询层级。"
+      ],
+      "Add a group": [
+        "添加组"
+      ],
+      "cap": [
+        "权限"
+      ],
+      "params:": [
+        "参数："
+      ],
+      "Type": [
+        "类型"
+      ],
+      "Fixed value": [
+        "固定值"
+      ],
+      "Custom Parameter": [
+        "自定义参数"
+      ],
+      "Dynamic": [
+        "动态"
+      ],
+      "Request body": [
+        "请求体"
+      ],
+      "Raw": [
+        "原始"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "序列化"
+      ],
+      "Current user: id": [
+        "当前用户：ID"
+      ],
+      "Current user: login": [
+        "当前用户：登录名"
+      ],
+      "Current user: email": [
+        "当前用户：电子邮件"
+      ],
+      "Current user: first name": [
+        "当前用户：名字"
+      ],
+      "Current user: last name": [
+        "当前用户：姓氏"
+      ],
+      "Current user: display name": [
+        "当前用户：显示名称"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "日期（YYYY-mm-dd）"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "日期（YYYY-mm-dd hh:mm:ss）"
+      ],
+      "Date: current timestamp": [
+        "日期：当前时间戳"
+      ],
+      "Day: current day (d)": [
+        "日：当日（d）"
+      ],
+      "Day: current day text (D)": [
+        "日：当日文本（D）"
+      ],
+      "Day (j)": [
+        "日（j）"
+      ],
+      "Day (l)": [
+        "日（l）"
+      ],
+      "Day (N)": [
+        "日（N）"
+      ],
+      "Day (S)": [
+        "日（S）"
+      ],
+      "Day (w)": [
+        "日（w）"
+      ],
+      "Day (z)": [
+        "日（z）"
+      ],
+      "Week (W)": [
+        "周（W）"
+      ],
+      "Month (F)": [
+        "月（F）"
+      ],
+      "Month (m)": [
+        "月（m）"
+      ],
+      "Month (M)": [
+        "月（M）"
+      ],
+      "Month (n)": [
+        "月（n）"
+      ],
+      "Month (t)": [
+        "月（t）"
+      ],
+      "Year (L)": [
+        "年（L）"
+      ],
+      "Year (o)": [
+        "年（o）"
+      ],
+      "Year (Y)": [
+        "年（Y）"
+      ],
+      "Year (y)": [
+        "年（y）"
+      ],
+      "Time (a)": [
+        "时间（a）"
+      ],
+      "Time (A)": [
+        "时间（A）"
+      ],
+      "Time (B)": [
+        "时间（B）"
+      ],
+      "Time (g)": [
+        "时间（g）"
+      ],
+      "Time (G)": [
+        "时间（G）"
+      ],
+      "Time (h)": [
+        "时间（h）"
+      ],
+      "Time (H)": [
+        "时间（H）"
+      ],
+      "Time (i)": [
+        "时间（i）"
+      ],
+      "Time (s)": [
+        "时间（s）"
+      ],
+      "Time (u)": [
+        "时间（u）"
+      ],
+      "Timezone (e)": [
+        "时区（e）"
+      ],
+      "Timezone (I)": [
+        "时区（I）"
+      ],
+      "Timezone (O)": [
+        "时区（O）"
+      ],
+      "Timezone (P)": [
+        "时区（P）"
+      ],
+      "Timezone (T)": [
+        "时区（T）"
+      ],
+      "Timezone (u)": [
+        "时区（u）"
+      ],
+      "Yes": [
+        "是"
+      ],
+      "No": [
+        "否"
+      ],
+      "Publish": [
+        "发布"
+      ],
+      "Draft": [
+        "草稿"
+      ],
+      "Future": [
+        "定时发布"
+      ],
+      "Pending": [
+        "待审"
+      ],
+      "Private": [
+        "私密"
+      ],
+      "Trash": [
+        "回收站"
+      ],
+      "Auto-Draft": [
+        "自动草稿"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User password": [
+        "用户密码"
+      ],
+      "User nicename": [
+        "用户 nicename"
+      ],
+      "Equal to (=)": [
+        "等于 (=)"
+      ],
+      "Different (!=)": [
+        "不等于 (!=)"
+      ],
+      "Less than (<)": [
+        "小于 (<)"
+      ],
+      "Greater than (>)": [
+        "大于 (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "大于或等于 (>=)"
+      ],
+      "Less or equal (<=)": [
+        "小于或等于 (<=)"
+      ],
+      "Like": [
+        "匹配 (LIKE)"
+      ],
+      "Not like": [
+        "不匹配 (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "不在其中 (NOT IN)"
+      ],
+      "Between": [
+        "介于 (BETWEEN)"
+      ],
+      "Not between": [
+        "不介于 (NOT BETWEEN)"
+      ],
+      "Not exists": [
+        "不存在"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "匹配（以逗号分隔）"
+      ],
+      "Not like (comma separated)": [
+        "不匹配（以逗号分隔）"
+      ],
+      "IN (comma separated)": [
+        "IN（以逗号分隔）"
+      ],
+      "Not in (comma separated)": [
+        "不在其中（以逗号分隔）"
+      ],
+      "In": [
+        "在其中"
+      ],
+      "Numeric": [
+        "数值"
+      ],
+      "Binary": [
+        "二进制"
+      ],
+      "Character": [
+        "字符"
+      ],
+      "Date": [
+        "日期"
+      ],
+      "Date and time": [
+        "日期和时间"
+      ],
+      "Decimal": [
+        "小数"
+      ],
+      "Signed": [
+        "有符号"
+      ],
+      "Time": [
+        "时间"
+      ],
+      "Unsigned": [
+        "无符号"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "升序 (ASC)"
+      ],
+      "DESC": [
+        "降序 (DESC)"
+      ],
+      "Author": [
+        "作者"
+      ],
+      "Title": [
+        "标题"
+      ],
+      "Modified": [
+        "修改日期"
+      ],
+      "Rand": [
+        "随机"
+      ],
+      "Relevance": [
+        "相关性"
+      ],
+      "Menu Order": [
+        "菜单顺序"
+      ],
+      "Custom Field": [
+        "自定义字段"
+      ],
+      "Term taxonomy ID": [
+        "分类项目分类法 ID"
+      ],
+      "Compare": [
+        "比较"
+      ],
+      "Select a comparison type": [
+        "选择比较类型"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "使用此区域为数据表列添加筛选条件，以细化查询。"
+      ],
+      "Relation Type:": [
+        "关系类型："
+      ],
+      "Add a filter": [
+        "添加筛选条件"
+      ],
+      "User Password": [
+        "用户密码"
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "基础版最多只能添加 %d 个自定义字段。升级到 Pro 版可添加不限数量的自定义字段筛选条件。"
+      ],
+      "Pagination": [
+        "分页"
+      ],
+      "Page number": [
+        "页码"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "这将添加一个名为 \"page\" 的自定义参数，您可以用它将字段来源关联到该自定义参数。"
+      ],
+      "Add custom parameter": [
+        "添加自定义参数"
+      ],
+      "Custom Parameters (%d)": [
+        "自定义参数（%d）"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "为您的端点定义自定义参数。这些自定义参数可用于获取最终用户的输入，并在端点设置中使用。"
+      ],
+      "Add new parameter": [
+        "添加新参数"
+      ],
+      "Order by": [
+        "排序依据"
+      ],
+      "Order": [
+        "排序方式"
+      ],
+      "The ID of the post you want to edit:": [
+        "要编辑的文章 ID："
+      ],
+      "The ID of the user you want to edit:": [
+        "要编辑的用户 ID："
+      ],
+      "Method": [
+        "方法"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "基本身份验证"
+      ],
+      "User": [
+        "用户"
+      ],
+      "Password": [
+        "密码"
+      ],
+      "Type the desired SQL query below": [
+        "在下方输入所需的 SQL 查询"
+      ],
+      "Select an order": [
+        "选择排序方式"
+      ],
+      "Select a value": [
+        "选择值"
+      ],
+      "Table": [
+        "数据表"
+      ],
+      "Select a table": [
+        "选择数据表"
+      ],
+      "Remove": [
+        "移除"
+      ],
+      "Do you to append it to already associated terms?": [
+        "是否追加到已关联的分类项目？"
+      ],
+      "%s is required": [
+        "%s 为必填项"
+      ],
+      "Saved Successfully": [
+        "保存成功"
+      ],
+      "Route already exists!": [
+        "路由已存在！"
+      ],
+      "Hide empty": [
+        "隐藏空项目"
+      ],
+      "Select an option": [
+        "选择一个选项"
+      ],
+      "Conditional Display": [
+        "条件显示"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "使用条件功能前，需要至少添加一个自定义参数"
+      ],
+      "Conditional Parameter": [
+        "条件参数"
+      ],
+      "Conditional value": [
+        "条件值"
+      ],
+      "Strip HTML tags": [
+        "去除 HTML 标签"
+      ],
+      "Trim the text": [
+        "截短文本"
+      ],
+      "Dynamic Value": [
+        "动态值"
+      ],
+      "Select a dynamic field": [
+        "选择动态字段"
+      ],
+      "Select a post type": [
+        "选择文章类型"
+      ],
+      "Select a status": [
+        "选择状态"
+      ],
+      "Roles": [
+        "角色"
+      ],
+      "Select a role": [
+        "选择角色"
+      ],
+      "Basic Information": [
+        "基本信息"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "配置 REST 请求的基本信息，例如请求方法和身份验证类型。"
+      ],
+      "Should skip the first level on arrays": [
+        "跳过数组的第一层"
+      ],
+      "Any type": [
+        "任意类型"
+      ],
+      "Number": [
+        "数字"
+      ],
+      "String": [
+        "字符串"
+      ],
+      "Boolean": [
+        "布尔值"
+      ],
+      "Required?": [
+        "是否必填？"
+      ],
+      "Default": [
+        "默认值"
+      ],
+      "Custom SQL Query": [
+        "自定义 SQL 查询"
+      ],
+      "This is a dangerous endpoint type!": [
+        "这是一种危险的端点类型！"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "您必须清楚自己在做什么。此端点可以更新任意数据表中的单条或一批记录，包括 WordPress 默认数据表。因此请务必留意您编写的查询，错误的查询可能导致站点完全无法使用。"
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "这是一种非常高级的端点类型，适合需要编写由端点执行的自定义 SQL 查询的开发者使用。如果您编写自定义 SELECT 查询，将返回查询结果。"
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "如果您不清楚自己在做什么，请选择其他端点类型。"
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "您可以使用占位符将 URL 参数代入自定义 SQL 查询。为此，须用 % 将其括起来，例如 ID = %post_id%，其中 post_id 是端点的自定义 URL 参数。"
+      ],
+      "Request Parameter": [
+        "请求参数"
+      ],
+      "Parameter Name": [
+        "参数名称"
+      ],
+      "Request Parameters": [
+        "请求参数"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "您应在此定义要随请求一起发送的自定义查询参数。可根据需要添加任意数量的请求参数，以组成请求 URL。"
+      ],
+      "Add a request parameter": [
+        "添加请求参数"
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "您当前有一些可在此区域使用的自定义参数。凡是看到“来源”一词的地方，都可以选择“自定义参数”选项，然后选取以下某个自定义参数："
+      ],
+      "Perform Custom External Requests": [
+        "执行自定义外部请求"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "如需通过您自己的端点执行 REST 调用，请使用此操作。当某个操作完成后需要通知第三方服务时，这非常方便。"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "如需通过此端点编辑文章及其关联的分类法和自定义字段，请使用此操作"
+      ],
+      "Edit User": [
+        "编辑用户"
+      ],
+      "Request Body": [
+        "请求体"
+      ],
+      "Here you can compose the body of the request.": [
+        "您可以在此编写请求体。"
+      ],
+      "Add request body": [
+        "添加请求体"
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "基础版最多只能添加 %d 个 URL 自定义参数。升级到 Pro 版可添加不限数量的 URL 自定义参数。"
+      ],
+      "Editing route: %s": [
+        "正在编辑路由：%s"
+      ],
+      "Adding new route": [
+        "正在添加新路由"
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "使用此区域为端点添加一个或多个自定义字段筛选条件。您可以设置固定值，或选择已定义的参数。"
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "如需对某些条件分组，请先创建查询组，再关联您的元字段。"
+      ],
+      "Add custom field filter": [
+        "添加自定义字段筛选条件"
+      ],
+      "User ID in": [
+        "用户 ID 包含"
+      ],
+      "Roles in": [
+        "角色包含"
+      ],
+      "Blog ID": [
+        "博客 ID"
+      ],
+      "Has Published Posts": [
+        "有已发布文章"
+      ],
+      "User ID not in": [
+        "用户 ID 不包含"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "使用此区域为一个或多个默认用户字段添加筛选条件。您可以为其设置固定值，或使用已定义的参数。"
+      ],
+      "Display Custom Table": [
+        "显示自定义数据表"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "当您需要输出自定义数据表中的数据时，应使用此操作。"
+      ],
+      "Loading more options...": [
+        "正在加载更多选项..."
+      ],
+      "Edit Post": [
+        "编辑文章"
+      ],
+      "Post IDs": [
+        "文章 ID"
+      ],
+      "Value (separated by comma)": [
+        "值（以逗号分隔）"
+      ],
+      "Include term IDs": [
+        "包含术语 ID"
+      ],
+      "Exclude term IDs": [
+        "排除术语 ID"
+      ],
+      "Term names": [
+        "术语名称"
+      ],
+      "Term slugs": [
+        "术语别名"
+      ],
+      "Term taxonomy IDs": [
+        "术语分类法 ID"
+      ],
+      "Hierarchical": [
+        "Hierarchical"
+      ],
+      "Search": [
+        "搜索"
+      ],
+      "Name like": [
+        "名称类似"
+      ],
+      "Description like": [
+        "描述类似"
+      ],
+      "Child of": [
+        "子项属于"
+      ],
+      "Childless": [
+        "无子项"
+      ],
+      "Cache domain": [
+        "缓存域"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "使用此区域为一个或多个默认分类法字段添加筛选条件。您可以为其设置固定值，或使用已定义的参数。"
+      ],
+      "Create": [
+        "创建"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "如需创建用于新建文章的端点，请使用此操作"
+      ],
+      "Display": [
+        "显示"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "如需创建用于显示文章的端点，请使用此操作"
+      ],
+      "Edit": [
+        "编辑"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "如需创建用于编辑文章的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "如需创建用于新建分类项目的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "如需创建用于显示分类项目的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "如需创建用于新建用户的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "如需创建用于显示用户的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "如需创建用于编辑用户的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "如需创建用于向任意自定义数据表插入数据的端点，请使用此操作"
+      ],
+      "Delete": [
+        "删除"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "如需创建用于从自定义数据表删除数据的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "如需创建用于显示自定义数据表数据的端点，请使用此操作"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "如需创建用于编辑自定义数据表数据的端点，请使用此操作"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "此操作可用于执行自定义 SQL 查询，以显示、更新、创建或删除数据表记录"
+      ],
+      "REST API call": [
+        "REST API 调用"
+      ],
+      "%1$s: %2$s": [
+        "%1$s：%2$s"
+      ],
+      "Endpoint Type": [
+        "端点类型"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "在此定义端点的核心功能。该选项会解锁适用于特定类型端点的功能。"
+      ],
+      "Posts": [
+        "文章"
+      ],
+      "Taxonomies": [
+        "分类法"
+      ],
+      "Users": [
+        "用户"
+      ],
+      "Custom Table": [
+        "自定义数据表"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "高级"
+      ],
+      "Request Response": [
+        "请求响应"
+      ],
+      "Normal Field": [
+        "普通字段"
+      ],
+      "Field Name": [
+        "字段名称"
+      ],
+      "Field Value": [
+        "字段值"
+      ],
+      "Table Selection": [
+        "数据表选择"
+      ],
+      "Select a database table:": [
+        "选择数据表："
+      ],
+      "Namespace": [
+        "命名空间"
+      ],
+      "Route name": [
+        "路由名称"
+      ],
+      "Namespace:": [
+        "命名空间："
+      ],
+      "For example: v1/my-company": [
+        "例如：v1/my-company"
+      ],
+      "Route Name:": [
+        "路由名称："
+      ],
+      "For example: products/list": [
+        "例如：products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "自定义端点 URL（保存后）："
+      ],
+      "Page ID": [
+        "页面 ID"
+      ],
+      "Page name": [
+        "页面名称"
+      ],
+      "Post parent ID": [
+        "父文章 ID"
+      ],
+      "Post parent ID NOT": [
+        "排除父文章 ID"
+      ],
+      "Post ID NOT": [
+        "排除文章 ID"
+      ],
+      "Author ID": [
+        "作者 ID"
+      ],
+      "Author name": [
+        "作者名称"
+      ],
+      "Author name NOT": [
+        "排除作者名称"
+      ],
+      "Post search": [
+        "文章搜索"
+      ],
+      "Post date exactly": [
+        "发布日期等于"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "值：（YYYY-mm-dd）"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "参数（YYYY-mm-dd）"
+      ],
+      "Post date before": [
+        "发布日期早于"
+      ],
+      "Post date after": [
+        "发布日期晚于"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "使用此区域为一个或多个默认文章字段添加筛选条件。您可以为其设置固定值，或使用已定义的参数。"
+      ],
+      "Select a filter type:": [
+        "选择筛选类型："
+      ],
+      "Filters (%d)": [
+        "筛选条件（%d）"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "使用此区域细化要删除的记录："
+      ],
+      "Term name": [
+        "术语名称"
+      ],
+      "Term slug": [
+        "术语别名"
+      ],
+      "Term description": [
+        "术语描述"
+      ],
+      "Display Posts Data": [
+        "显示文章数据"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "当您需要输出文章及文章自定义字段时，应使用此操作。"
+      ],
+      "Create Entries on Custom Tables": [
+        "在自定义数据表中创建记录"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "当您需要向任意自定义数据表插入数据时，应使用此操作。"
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "基础版最多只能输出 %d 个。升级到 Pro 版可输出不限数量的字段。"
+      ],
+      "Display Users": [
+        "显示用户"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "当您需要输出用户及用户元字段时，应使用此操作。"
+      ],
+      "Edit Custom Table": [
+        "编辑自定义数据表"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "您必须清楚自己在做什么。此端点可以更新任意数据表中的单条或一批记录，包括 WordPress 默认数据表。因此请特别留意“筛选条件”区域，并务必备份数据库。"
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "当您需要编辑自定义数据表中的数据时，应使用此操作。"
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "启用/停用整个路由"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "您正在使用 Rest Routes 基础版。立即升级，解锁 Rest Routes Pro 的全部强大功能！"
+      ],
+      "Save": [
+        "保存"
+      ],
+      "Add new endpoint": [
+        "添加新端点"
+      ],
+      "Delete Custom Table": [
+        "删除自定义数据表记录"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "您必须清楚自己在做什么。此端点可以删除任意数据表中的单条或一批记录，包括 WordPress 默认数据表。因此请特别留意“筛选条件”区域，并务必备份数据库。"
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "当您需要从自定义数据表中删除记录时，应使用此操作。"
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

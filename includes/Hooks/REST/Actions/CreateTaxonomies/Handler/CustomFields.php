@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\CreateTaxonomies\Handler;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class CustomFields implements IHandler
 {
     public function run(array $createTaxonomy, \WP_REST_Request $data, $term_id, $type = 'post')

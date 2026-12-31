@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\Normalizer;
 use RestRoutes\Hooks\REST\Actions\DisplayData\MetaGroupRelation;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
@@ -64,10 +68,12 @@ class Taxonomies implements ICallbackParser
             }
         }
 
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query -- Intentional: user-configured taxonomy filters for this route.
         $args['tax_query'] = array(
             'relation' => $endpoint['taxonomyRelationType'],
         );
 
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query -- Intentional: user-configured taxonomy filters for this route.
         $args['tax_query'] = array_merge(
             $args['tax_query'],
             $no_group,

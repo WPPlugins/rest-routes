@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\DisplayData\Parser;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\FieldValueParser;
 use RestRoutes\Helpers\Normalizer;
 use RestRoutes\Hooks\REST\Actions\ICallbackParser;
@@ -24,6 +28,46 @@ class DefaultFields implements ICallbackParser
 
             if ('' === $value) {
                 continue;
+            }
+
+            if ($defaultField['name'] === 'post_date_exactly') {
+                $date = new \DateTimeImmutable($value);
+
+                $args = array_merge_recursive($args, [
+                    'date_query' => [
+                        'year' => $date->format('Y'),
+                        'month' => $date->format('m'),
+                        'day' => $date->format('d'),
+                    ]
+                ]);
+            }
+
+            if ($defaultField['name'] === 'post_date_before') {
+                $date = new \DateTimeImmutable($value);
+
+                $args = array_merge_recursive($args, [
+                    'date_query' => [
+                        'before' => [
+                            'year' => $date->format('Y'),
+                            'month' => $date->format('m'),
+                            'day' => $date->format('d'),
+                        ]
+                    ]
+                ]);
+            }
+
+            if ($defaultField['name'] === 'post_date_after') {
+                $date = new \DateTimeImmutable($value);
+
+                $args = array_merge_recursive($args, [
+                    'date_query' => [
+                        'after' => [
+                            'year' => $date->format('Y'),
+                            'month' => $date->format('m'),
+                            'day' => $date->format('d'),
+                        ]
+                    ]
+                ]);
             }
 
             if (

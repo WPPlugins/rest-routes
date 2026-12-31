@@ -1,0 +1,1367 @@
+{
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "rest-routes",
+        "lang": "tr_TR",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Value": [
+        "Değer"
+      ],
+      "Compare": [
+        "Karşılaştırma"
+      ],
+      "Select a comparison type": [
+        "Bir karşılaştırma türü seçin"
+      ],
+      "Select a parameter": [
+        "Bir parametre seçin"
+      ],
+      "Post status": [
+        "Yazı durumu"
+      ],
+      "Post type": [
+        "Yazı türü"
+      ],
+      "Hide empty": [
+        "Boş olanları gizle"
+      ],
+      "Select an option": [
+        "Bir seçenek belirleyin"
+      ],
+      "Source": [
+        "Kaynak"
+      ],
+      "Select a source": [
+        "Bir kaynak seçin"
+      ],
+      "Parameter": [
+        "Parametre"
+      ],
+      "Conditional Display": [
+        "Koşullu görüntüleme"
+      ],
+      "You will need to add at least one custom parameter in order to use the conditional feature": [
+        "Koşul özelliğini kullanmak için en az bir özel parametre eklemeniz gerekir"
+      ],
+      "Conditional Parameter": [
+        "Koşul parametresi"
+      ],
+      "Conditional value": [
+        "Koşul değeri"
+      ],
+      "Strip HTML tags": [
+        "HTML etiketlerini temizle"
+      ],
+      "Trim the text": [
+        "Metnin başındaki ve sonundaki boşlukları kırp"
+      ],
+      "Dynamic Value": [
+        "Dinamik değer"
+      ],
+      "Select a dynamic field": [
+        "Bir dinamik alan seçin"
+      ],
+      "Select a post type": [
+        "Bir yazı türü seçin"
+      ],
+      "Select a status": [
+        "Bir durum seçin"
+      ],
+      "Roles": [
+        "Roller"
+      ],
+      "Select a role": [
+        "Bir rol seçin"
+      ],
+      "Default Fields (%d)": [
+        "Varsayılan alanlar (%d)"
+      ],
+      "Select a field": [
+        "Bir alan seçin"
+      ],
+      "Taxonomy": [
+        "Sınıflandırma"
+      ],
+      "Select a taxonomy": [
+        "Bir sınıflandırma seçin"
+      ],
+      "Add a filter": [
+        "Filtre ekle"
+      ],
+      "Post IDs": [
+        "Yazı kimlikleri"
+      ],
+      "Value (separated by comma)": [
+        "Değer (virgülle ayrılmış)"
+      ],
+      "Include term IDs": [
+        "Terim kimliklerini dahil et"
+      ],
+      "Exclude term IDs": [
+        "Terim kimliklerini hariç tut"
+      ],
+      "Term names": [
+        "Terim adları"
+      ],
+      "Term slugs": [
+        "Terim slug’ları"
+      ],
+      "Term taxonomy IDs": [
+        "Terim taksonomi kimlikleri"
+      ],
+      "Hierarchical": [
+        "Hiyerarşik"
+      ],
+      "Search": [
+        "Ara"
+      ],
+      "Name like": [
+        "Ada benzer"
+      ],
+      "Description like": [
+        "Açıklamaya benzer"
+      ],
+      "Child of": [
+        "Alt öğesi"
+      ],
+      "Parent": [
+        "Üst öge"
+      ],
+      "Childless": [
+        "Alt öğesiz"
+      ],
+      "Cache domain": [
+        "Önbellek alanı"
+      ],
+      "Use this section for adding a filter for one or more default taxonomy fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Bir veya daha fazla varsayılan sınıflandırma alanına filtre eklemek için bu bölümü kullanın. Sabit bir değer belirleyebilir veya önceden tanımlanmış bir parametre kullanabilirsiniz."
+      ],
+      "Custom field": [
+        "Özel alan"
+      ],
+      "Custom field name": [
+        "Özel alan adı"
+      ],
+      "Custom Fields (%d)": [
+        "Özel alanlar (%d)"
+      ],
+      "Add custom field": [
+        "Özel alan ekle"
+      ],
+      "Everyone is allowed": [
+        "Herkese açık"
+      ],
+      "Define the privacy": [
+        "Gizliliği belirleyin"
+      ],
+      "Is this endpoint protected? If so, choose who can access it.": [
+        "Bu uç nokta korumalı mı? Öyleyse kimlerin erişebileceğini seçin."
+      ],
+      "Bear in mind that you will need some third-party plugin for managing the authentication process.": [
+        "Kimlik doğrulama sürecini yönetmek için üçüncü taraf bir eklentiye ihtiyacınız olacağını unutmayın."
+      ],
+      "Pagination": [
+        "Sayfalama"
+      ],
+      "Page number": [
+        "Sayfa numarası"
+      ],
+      "This will add a custom parameter called \"page\" that can be used by you to connect the field source with this custom parameter.": [
+        "Bu işlem, alan kaynağını bağlayabileceğiniz “page” adlı özel bir parametre ekler."
+      ],
+      "Add custom parameter": [
+        "Özel parametre ekle"
+      ],
+      "Use this action if you want to edit a post through this particular endpoint, as well as attached taxonomies and custom fields": [
+        "Bu uç nokta üzerinden bir yazıyı, bağlı sınıflandırmaları ve özel alanları düzenlemek istiyorsanız bu eylemi kullanın"
+      ],
+      "Edit User": [
+        "Kullanıcıyı düzenle"
+      ],
+      "Basic Information": [
+        "Temel bilgiler"
+      ],
+      "Configure the basic information of the REST request, such as method and authentication type.": [
+        "Yöntem ve kimlik doğrulama türü gibi REST isteğinin temel bilgilerini yapılandırın."
+      ],
+      "Display Users": [
+        "Kullanıcıları görüntüleme"
+      ],
+      "This action should be used whenever you want to output users as well as user meta fields.": [
+        "Kullanıcıları ve kullanıcı meta alanlarını çıktı olarak almak istediğinizde bu eylem kullanılmalıdır."
+      ],
+      "Type to store": [
+        "Saklanacak tür"
+      ],
+      "Select a data type": [
+        "Bir veri türü seçin"
+      ],
+      "Select a column:": [
+        "Bir sütun seçin:"
+      ],
+      "Add a column": [
+        "Sütun ekle"
+      ],
+      "Columns (%d)": [
+        "Sütunlar (%d)"
+      ],
+      "Use this section for define how the columns of the custom table will be updated.": [
+        "Özel tablonun sütunlarının nasıl güncelleneceğini bu bölümde tanımlayın."
+      ],
+      "Fields to display in the output: (%d)": [
+        "Çıktıda görüntülenecek alanlar: (%d)"
+      ],
+      "Add field": [
+        "Alan ekle"
+      ],
+      "Custom field name display": [
+        "Özel alanın görünen adı"
+      ],
+      "Should skip the first level on arrays": [
+        "Dizilerde ilk düzey atlansın"
+      ],
+      "Select a method": [
+        "Bir yöntem seçin"
+      ],
+      "Readable (GET)": [
+        "Okunabilir (GET)"
+      ],
+      "Creatable (POST)": [
+        "Oluşturulabilir (POST)"
+      ],
+      "Editable (PUT, PATCH)": [
+        "Düzenlenebilir (PUT, PATCH)"
+      ],
+      "Deletable (DELETE)": [
+        "Silinebilir (DELETE)"
+      ],
+      "Choose one of the available methods below. Do not forget to follow the good REST practices for HTTP methods.": [
+        "Aşağıdaki yöntemlerden birini seçin. HTTP yöntemleri için iyi REST uygulamalarına uymayı unutmayın."
+      ],
+      "User role": [
+        "Kullanıcı rolü"
+      ],
+      "User login": [
+        "Kullanıcı giriş adı"
+      ],
+      "User email": [
+        "Kullanıcı e-postası"
+      ],
+      "User ID": [
+        "Kullanıcı ID"
+      ],
+      "User nice name": [
+        "Kullanıcı nicename değeri"
+      ],
+      "User URL": [
+        "Kullanıcı URL'si"
+      ],
+      "User registered": [
+        "Kullanıcı kayıt tarihi"
+      ],
+      "User status": [
+        "Kullanıcı durumu"
+      ],
+      "User display name": [
+        "Kullanıcının görünen adı"
+      ],
+      "Create Posts": [
+        "Yazı oluşturma"
+      ],
+      "Field type": [
+        "Alan türü"
+      ],
+      "Select a field type": [
+        "Bir alan türü seçin"
+      ],
+      "Term": [
+        "Terim"
+      ],
+      "Taxonomies (%d)": [
+        "Sınıflandırmalar (%d)"
+      ],
+      "AND": [
+        "AND"
+      ],
+      "OR": [
+        "OR"
+      ],
+      "Query Group": [
+        "Sorgu grubu"
+      ],
+      "Select a group": [
+        "Bir grup seçin"
+      ],
+      "Main relation type:": [
+        "Ana ilişki türü:"
+      ],
+      "Use this section for adding one or more custom taxonomy filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "Uç noktanıza bir veya daha fazla özel sınıflandırma filtresi eklemek için bu bölümü kullanın. Sabit bir değer belirleyebilir veya önceden tanımlanmış bir parametre seçebilirsiniz."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your terms.": [
+        "Bazı koşulları gruplamanız gerekiyorsa bir sorgu grubu oluşturun ve ardından terimlerinizi ona bağlayın."
+      ],
+      "Add term filter": [
+        "Terim filtresi ekle"
+      ],
+      "Create": [
+        "Oluştur"
+      ],
+      "Use this action if you want to create an endpoint for creating a post": [
+        "Yazı oluşturmaya yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Display": [
+        "Görüntüle"
+      ],
+      "Use this action if you want to create an endpoint for displaying posts": [
+        "Yazıları görüntülemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Edit": [
+        "Düzenle"
+      ],
+      "Use this action if you want to create an endpoint for editing a post": [
+        "Yazı düzenlemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for creating taxonomy terms": [
+        "Sınıflandırma terimleri oluşturmaya yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for displaying taxonomy terms": [
+        "Sınıflandırma terimlerini görüntülemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint creating users": [
+        "Kullanıcı oluşturmaya yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for displaying users": [
+        "Kullanıcıları görüntülemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for editing users": [
+        "Kullanıcıları düzenlemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for inserting data into any custom database tables": [
+        "Herhangi bir özel veritabanı tablosuna veri eklemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Delete": [
+        "Sil"
+      ],
+      "Use this action if you want to create an endpoint for deleting data from custom database tables": [
+        "Özel veritabanı tablolarından veri silmeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for displaying data from your custom database tables": [
+        "Özel veritabanı tablolarınızdaki verileri görüntülemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Use this action if you want to create an endpoint for editing data from custom database tables": [
+        "Özel veritabanı tablolarındaki verileri düzenlemeye yönelik bir uç nokta oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Custom SQL Query": [
+        "Özel SQL sorgusu"
+      ],
+      "This action can be used to perform custom SQL queries to display, update, create or delete table entries": [
+        "Bu eylem, tablo kayıtlarını görüntülemek, güncellemek, oluşturmak veya silmek için özel SQL sorguları çalıştırmakta kullanılabilir"
+      ],
+      "REST API call": [
+        "REST API çağrısı"
+      ],
+      "%1$s: %2$s": [
+        "%1$s: %2$s"
+      ],
+      "Endpoint Type": [
+        "Uç nokta türü"
+      ],
+      "Here is where you define the heart of your endpoint. This option will unlock you features that are supposed to be used to a particular kind of endpoint.": [
+        "Uç noktanızın temelini burada tanımlarsınız. Bu seçenek, belirli bir uç nokta türüne yönelik özelliklerin kilidini açar."
+      ],
+      "Posts": [
+        "Yazılar"
+      ],
+      "Taxonomies": [
+        "Sınıflandırmalar"
+      ],
+      "Users": [
+        "Kullanıcılar"
+      ],
+      "Custom Table": [
+        "Özel tablo"
+      ],
+      "(PRO)": [
+        "(PRO)"
+      ],
+      "Advanced": [
+        "Gelişmiş"
+      ],
+      "Type": [
+        "Tür"
+      ],
+      "Comment count": [
+        "Yorum sayısı"
+      ],
+      "Term ID": [
+        "Terim ID"
+      ],
+      "Name": [
+        "Ad"
+      ],
+      "Slug": [
+        "Slug"
+      ],
+      "Count": [
+        "Sayı"
+      ],
+      "Fixed value": [
+        "Sabit değer"
+      ],
+      "Custom Parameter": [
+        "Özel parametre"
+      ],
+      "Dynamic": [
+        "Dinamik"
+      ],
+      "Request body": [
+        "İstek gövdesi"
+      ],
+      "Raw": [
+        "Ham"
+      ],
+      "JSON": [
+        "JSON"
+      ],
+      "Serialized": [
+        "Serileştirilmiş"
+      ],
+      "Current user: id": [
+        "Geçerli kullanıcı: ID"
+      ],
+      "Current user: login": [
+        "Geçerli kullanıcı: giriş adı"
+      ],
+      "Current user: email": [
+        "Geçerli kullanıcı: e-posta"
+      ],
+      "Current user: first name": [
+        "Geçerli kullanıcı: ad"
+      ],
+      "Current user: last name": [
+        "Geçerli kullanıcı: soyad"
+      ],
+      "Current user: display name": [
+        "Geçerli kullanıcı: görünen ad"
+      ],
+      "Date (YYYY-mm-dd)": [
+        "Tarih (YYYY-mm-dd)"
+      ],
+      "Date (YYYY-mm-dd hh:mm:ss)": [
+        "Tarih (YYYY-mm-dd hh:mm:ss)"
+      ],
+      "Date: current timestamp": [
+        "Tarih: geçerli zaman damgası"
+      ],
+      "Day: current day (d)": [
+        "Gün: geçerli gün (d)"
+      ],
+      "Day: current day text (D)": [
+        "Gün: geçerli günün metni (D)"
+      ],
+      "Day (j)": [
+        "Gün (j)"
+      ],
+      "Day (l)": [
+        "Gün (l)"
+      ],
+      "Day (N)": [
+        "Gün (N)"
+      ],
+      "Day (S)": [
+        "Gün (S)"
+      ],
+      "Day (w)": [
+        "Gün (w)"
+      ],
+      "Day (z)": [
+        "Gün (z)"
+      ],
+      "Week (W)": [
+        "Hafta (W)"
+      ],
+      "Month (F)": [
+        "Ay (F)"
+      ],
+      "Month (m)": [
+        "Ay (m)"
+      ],
+      "Month (M)": [
+        "Ay (M)"
+      ],
+      "Month (n)": [
+        "Ay (n)"
+      ],
+      "Month (t)": [
+        "Ay (t)"
+      ],
+      "Year (L)": [
+        "Yıl (L)"
+      ],
+      "Year (o)": [
+        "Yıl (o)"
+      ],
+      "Year (Y)": [
+        "Yıl (Y)"
+      ],
+      "Year (y)": [
+        "Yıl (y)"
+      ],
+      "Time (a)": [
+        "Saat (a)"
+      ],
+      "Time (A)": [
+        "Saat (A)"
+      ],
+      "Time (B)": [
+        "Saat (B)"
+      ],
+      "Time (g)": [
+        "Saat (g)"
+      ],
+      "Time (G)": [
+        "Saat (G)"
+      ],
+      "Time (h)": [
+        "Saat (h)"
+      ],
+      "Time (H)": [
+        "Saat (H)"
+      ],
+      "Time (i)": [
+        "Saat (i)"
+      ],
+      "Time (s)": [
+        "Saat (s)"
+      ],
+      "Time (u)": [
+        "Saat (u)"
+      ],
+      "Timezone (e)": [
+        "Saat dilimi (e)"
+      ],
+      "Timezone (I)": [
+        "Saat dilimi (I)"
+      ],
+      "Timezone (O)": [
+        "Saat dilimi (O)"
+      ],
+      "Timezone (P)": [
+        "Saat dilimi (P)"
+      ],
+      "Timezone (T)": [
+        "Saat dilimi (T)"
+      ],
+      "Timezone (u)": [
+        "Saat dilimi (u)"
+      ],
+      "Yes": [
+        "Evet"
+      ],
+      "No": [
+        "Hayır"
+      ],
+      "Publish": [
+        "Yayımlanmış"
+      ],
+      "Draft": [
+        "Taslak"
+      ],
+      "Future": [
+        "Zamanlanmış"
+      ],
+      "Pending": [
+        "Beklemede"
+      ],
+      "Private": [
+        "Özel"
+      ],
+      "Trash": [
+        "Çöp"
+      ],
+      "Auto-Draft": [
+        "Otomatik taslak"
+      ],
+      "ID": [
+        "ID"
+      ],
+      "User password": [
+        "Kullanıcı parolası"
+      ],
+      "User nicename": [
+        "Kullanıcı nicename değeri"
+      ],
+      "Equal to (=)": [
+        "Eşittir (=)"
+      ],
+      "Different (!=)": [
+        "Eşit değildir (!=)"
+      ],
+      "Less than (<)": [
+        "Küçüktür (<)"
+      ],
+      "Greater than (>)": [
+        "Büyüktür (>)"
+      ],
+      "Greater or equal than (>=)": [
+        "Büyük veya eşittir (>=)"
+      ],
+      "Less or equal (<=)": [
+        "Küçük veya eşittir (<=)"
+      ],
+      "Like": [
+        "Benzer (LIKE)"
+      ],
+      "Not like": [
+        "Benzer değil (NOT LIKE)"
+      ],
+      "IN": [
+        "IN"
+      ],
+      "Not in": [
+        "İçinde değil"
+      ],
+      "Between": [
+        "Arasında"
+      ],
+      "Not between": [
+        "Arasında değil"
+      ],
+      "Not exists": [
+        "Mevcut değil"
+      ],
+      "REGEXP": [
+        "REGEXP"
+      ],
+      "NOT REGEXP": [
+        "NOT REGEXP"
+      ],
+      "RLIKE": [
+        "RLIKE"
+      ],
+      "Like (comma separated)": [
+        "Benzer (virgülle ayrılmış)"
+      ],
+      "Not like (comma separated)": [
+        "Benzer değil (virgülle ayrılmış)"
+      ],
+      "IN (comma separated)": [
+        "IN (virgülle ayrılmış)"
+      ],
+      "Not in (comma separated)": [
+        "İçinde değil (virgülle ayrılmış)"
+      ],
+      "In": [
+        "İçinde"
+      ],
+      "Numeric": [
+        "Sayısal"
+      ],
+      "Binary": [
+        "İkili"
+      ],
+      "Character": [
+        "Karakter"
+      ],
+      "Date": [
+        "Tarih"
+      ],
+      "Date and time": [
+        "Tarih ve saat"
+      ],
+      "Decimal": [
+        "Ondalık"
+      ],
+      "Signed": [
+        "İşaretli"
+      ],
+      "Time": [
+        "Saat"
+      ],
+      "Unsigned": [
+        "İşaretsiz"
+      ],
+      "EXISTS": [
+        "EXISTS"
+      ],
+      "NOT EXISTS": [
+        "NOT EXISTS"
+      ],
+      "ASC": [
+        "ASC"
+      ],
+      "DESC": [
+        "DESC"
+      ],
+      "Author": [
+        "Yazar"
+      ],
+      "Title": [
+        "Başlık"
+      ],
+      "Modified": [
+        "Değiştirilme"
+      ],
+      "Rand": [
+        "Rastgele"
+      ],
+      "Relevance": [
+        "Alaka düzeyi"
+      ],
+      "Menu Order": [
+        "Menü sırası"
+      ],
+      "Custom Field": [
+        "Özel alan"
+      ],
+      "Term taxonomy ID": [
+        "Terim sınıflandırma ID"
+      ],
+      "createPost": [
+        "createPost"
+      ],
+      "mainRelationType": [
+        "mainRelationType"
+      ],
+      "Switch on/off the whole route": [
+        "Tüm rotayı aç/kapat"
+      ],
+      "You are using a basic version of Rest Routes. Upgrade now for unlocking all the powerful features of Rest Routes Pro!": [
+        "Rest Routes'un temel sürümünü kullanıyorsunuz. Rest Routes Pro'nun tüm güçlü özelliklerinin kilidini açmak için hemen yükseltin!"
+      ],
+      "Save": [
+        "Kaydet"
+      ],
+      "Add new endpoint": [
+        "Yeni uç nokta ekle"
+      ],
+      "Table Selection": [
+        "Tablo seçimi"
+      ],
+      "Select a database table:": [
+        "Bir veritabanı tablosu seçin:"
+      ],
+      "Loading more options...": [
+        "Daha fazla seçenek yükleniyor..."
+      ],
+      "Request Parameter": [
+        "İstek parametresi"
+      ],
+      "Parameter Name": [
+        "Parametre adı"
+      ],
+      "Request Parameters": [
+        "İstek parametreleri"
+      ],
+      "Here you should define custom query parameters you want to send along with the request. For this, you should add as many Request Parameters as you wish in order to compose request URL.": [
+        "İstekle birlikte göndermek istediğiniz özel sorgu parametrelerini burada tanımlayın. İstek URL'sini oluşturmak için dilediğiniz kadar istek parametresi ekleyebilirsiniz."
+      ],
+      "Add a request parameter": [
+        "İstek parametresi ekle"
+      ],
+      "Custom Field Name": [
+        "Özel alan adı"
+      ],
+      "Custom Field Value": [
+        "Özel alan değeri"
+      ],
+      "Add term": [
+        "Terim ekle"
+      ],
+      "Please choose a table first!": [
+        "Lütfen önce bir tablo seçin!"
+      ],
+      "Method": [
+        "Yöntem"
+      ],
+      "Namespace": [
+        "Ad alanı"
+      ],
+      "Route name": [
+        "Rota adı"
+      ],
+      "cap": [
+        "yetki"
+      ],
+      "params:": [
+        "parametreler:"
+      ],
+      "This is a dangerous endpoint type!": [
+        "Bu tehlikeli bir uç nokta türüdür!"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention to the query you are writing, you may turn your site completely unusable when using wrong queries.": [
+        "Ne yaptığınızdan emin olmalısınız. Bu uç nokta, varsayılan WordPress tabloları dahil her türlü veritabanı tablosunda hem tek bir kaydı hem de bir kayıt aralığını güncellemenizi sağlar. Bu nedenle yazdığınız sorguya dikkat edin; hatalı sorgular sitenizi tamamen kullanılamaz hale getirebilir."
+      ],
+      "This a very advanced endpoint type. It should be used by developers in order to write custom SQL queries that will be executed by the endpoint. If you write a custom SELECT query, the results of the query will be returned.": [
+        "Bu çok gelişmiş bir uç nokta türüdür. Geliştiricilerin, uç nokta tarafından çalıştırılacak özel SQL sorguları yazması için kullanılmalıdır. Özel bir SELECT sorgusu yazarsanız sorgunun sonuçları döndürülür."
+      ],
+      "If you don't know what you are doing, please choose another endpoint type.": [
+        "Ne yaptığınızı bilmiyorsanız lütfen başka bir uç nokta türü seçin."
+      ],
+      "You can use placeholders for replacing URL parameters into your custom SQL query. For this, you must wrap it with %, like ID = %post_id% - where post_id is your custom URL parameter for the endpoint.": [
+        "URL parametrelerini özel SQL sorgunuza yerleştirmek için yer tutucular kullanabilirsiniz. Bunun için parametreyi % işaretleri arasına alın; örneğin ID = %post_id% ifadesinde post_id, uç nokta için tanımladığınız özel URL parametresidir."
+      ],
+      "Display Custom Table": [
+        "Özel tabloyu görüntüleme"
+      ],
+      "This action should be used whenever you want to output data from custom database tables.": [
+        "Özel veritabanı tablolarından veri çıktısı almak istediğinizde bu eylem kullanılmalıdır."
+      ],
+      "Through the basic version you are limited to add only %d Custom Field. Get Pro to add unlimited custom field filters.": [
+        "Temel sürümde ekleyebileceğiniz özel alan sayısı %d ile sınırlıdır. Sınırsız özel alan filtresi eklemek için Pro sürümü edinin."
+      ],
+      "Through the basic version you are limited to add only %d URL custom parameter. Get Pro to add unlimited URL custom parameters.": [
+        "Temel sürümde ekleyebileceğiniz özel URL parametresi sayısı %d ile sınırlıdır. Sınırsız özel URL parametresi eklemek için Pro sürümü edinin."
+      ],
+      "Delete Custom Table": [
+        "Özel tablodan silme"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you delete both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Ne yaptığınızdan emin olmalısınız. Bu uç nokta, varsayılan WordPress tabloları dahil her türlü veritabanı tablosundan hem tek bir kaydı hem de bir kayıt aralığını silmenizi sağlar. Bu nedenle özellikle Filtreler bölümüne dikkat edin ve her zaman veritabanı yedeği alın."
+      ],
+      "This action should be used whenever you want to delete entries from a custom database table.": [
+        "Özel bir veritabanı tablosundan kayıt silmek istediğinizde bu eylem kullanılmalıdır."
+      ],
+      "User ID in": [
+        "Kullanıcı kimliği içinde"
+      ],
+      "Roles in": [
+        "Roller içinde"
+      ],
+      "Blog ID": [
+        "Blog kimliği"
+      ],
+      "Has Published Posts": [
+        "Yayımlanmış yazıları var"
+      ],
+      "User ID not in": [
+        "Kullanıcı kimliği dışında"
+      ],
+      "Use this section for adding a filter for one or more default user fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Bir veya daha fazla varsayılan kullanıcı alanına filtre eklemek için bu bölümü kullanın. Sabit bir değer belirleyebilir veya önceden tanımlanmış bir parametre kullanabilirsiniz."
+      ],
+      "Custom Parameters (%d)": [
+        "Özel parametreler (%d)"
+      ],
+      "Define custom parameters for your endpoint. Those custom parameters are a way to catch end user input and use it on your endpoint settings.": [
+        "Uç noktanız için özel parametreler tanımlayın. Bu parametreler, son kullanıcı girdisini alıp uç nokta ayarlarınızda kullanmanın bir yoludur."
+      ],
+      "Add new parameter": [
+        "Yeni parametre ekle"
+      ],
+      "Request Header": [
+        "İstek başlığı"
+      ],
+      "Header name": [
+        "Başlık adı"
+      ],
+      "Request Headers": [
+        "İstek başlıkları"
+      ],
+      "Here you can define headers for your request. If you need to pass authentication headers then here is the place.": [
+        "İsteğiniz için başlıkları burada tanımlayabilirsiniz. Kimlik doğrulama başlıkları göndermeniz gerekiyorsa yeri burasıdır."
+      ],
+      "Add a request header": [
+        "İstek başlığı ekle"
+      ],
+      "Edit Post": [
+        "Yazıyı düzenle"
+      ],
+      "Use this section for refining your query by adding filters for the table columns.": [
+        "Tablo sütunlarına filtre ekleyerek sorgunuzu daraltmak için bu bölümü kullanın."
+      ],
+      "Relation Type:": [
+        "İlişki türü:"
+      ],
+      "Do you to append it to already associated terms?": [
+        "Mevcut ilişkili terimlere eklensin mi?"
+      ],
+      "Remove": [
+        "Kaldır"
+      ],
+      "Any type": [
+        "Herhangi bir tür"
+      ],
+      "Number": [
+        "Sayı"
+      ],
+      "String": [
+        "Dize"
+      ],
+      "Boolean": [
+        "Mantıksal"
+      ],
+      "Required?": [
+        "Zorunlu mu?"
+      ],
+      "Default": [
+        "Varsayılan"
+      ],
+      "Filters (%d)": [
+        "Filtreler (%d)"
+      ],
+      "Use this section for refining the entries that will be deleted:": [
+        "Silinecek kayıtları daraltmak için bu bölümü kullanın:"
+      ],
+      "Adds a new field in the output of your custom endpoint. That can be a custom field, post field, custom table field and so on.": [
+        "Özel uç noktanızın çıktısına yeni bir alan ekler. Bu bir özel alan, yazı alanı, özel tablo alanı vb. olabilir."
+      ],
+      "Display Taxonomies": [
+        "Sınıflandırmaları görüntüleme"
+      ],
+      "This action should be used whenever you want to output term taxonomies as well as term meta fields.": [
+        "Sınıflandırma terimlerini ve terim meta alanlarını çıktı olarak almak istediğinizde bu eylem kullanılmalıdır."
+      ],
+      "Order by": [
+        "Sıralama ölçütü"
+      ],
+      "Order": [
+        "Sıra"
+      ],
+      "Endpoint Visibility": [
+        "Uç nokta görünürlüğü"
+      ],
+      "Switch on/off this particular endpoint": [
+        "Bu uç noktayı aç/kapat"
+      ],
+      "Remove Endpoint": [
+        "Uç noktayı kaldır"
+      ],
+      "Create Taxonomies": [
+        "Sınıflandırma oluşturma"
+      ],
+      "Use this action if you want to create new taxonomies through this particular endpoint, as well as term fields.": [
+        "Bu uç nokta üzerinden yeni sınıflandırmalar ve terim alanları oluşturmak istiyorsanız bu eylemi kullanın."
+      ],
+      "Namespace:": [
+        "Ad alanı:"
+      ],
+      "For example: v1/my-company": [
+        "Örneğin: v1/my-company"
+      ],
+      "Route Name:": [
+        "Rota adı:"
+      ],
+      "For example: products/list": [
+        "Örneğin: products/list"
+      ],
+      "Custom endpoint URL (after save):": [
+        "Özel uç nokta URL'si (kaydettikten sonra):"
+      ],
+      "Add": [
+        "Ekle"
+      ],
+      "User Password": [
+        "Kullanıcı parolası"
+      ],
+      "Through the basic version you are limited to output only %d. Get Pro to output unlimited fields.": [
+        "Temel sürümde çıktı %d ile sınırlıdır. Sınırsız alan çıktısı almak için Pro sürümü edinin."
+      ],
+      "Post title": [
+        "Yazı başlığı"
+      ],
+      "Post content": [
+        "Yazı içeriği"
+      ],
+      "Post excerpt": [
+        "Yazı özeti"
+      ],
+      "Post date": [
+        "Yazı tarihi"
+      ],
+      "Post password": [
+        "Yazı parolası"
+      ],
+      "Post parent": [
+        "Üst yazı"
+      ],
+      "Menu order": [
+        "Menü sırası"
+      ],
+      "Post author": [
+        "Yazı yazarı"
+      ],
+      "Limit & Offset": [
+        "Sınır ve ofset"
+      ],
+      "Use this section for limiting (Limit) the number of items you want to display and for skipping (Offset) items.": [
+        "Görüntülenecek öge sayısını sınırlamak (sınır) ve ögeleri atlamak (ofset) için bu bölümü kullanın."
+      ],
+      "This section is very useful also in case you want to add pagination to your endpoint.": [
+        "Bu bölüm, uç noktanıza sayfalama eklemek istediğinizde de çok kullanışlıdır."
+      ],
+      "Offset": [
+        "Ofset"
+      ],
+      "Items Per Page": [
+        "Sayfa başına öge"
+      ],
+      "Use this section for define how the columns of the new entry will be populated on your custom table.": [
+        "Özel tablonuzdaki yeni kaydın sütunlarının nasıl doldurulacağını bu bölümde tanımlayın."
+      ],
+      "Perform Custom External Requests": [
+        "Özel harici istekler gerçekleştirme"
+      ],
+      "Use this action if you want to perform a REST call through your own endpoint. This can be very handy when you need to notify a third party service when certain action is done.": [
+        "Kendi uç noktanız üzerinden bir REST çağrısı yapmak istiyorsanız bu eylemi kullanın. Belirli bir işlem tamamlandığında üçüncü taraf bir hizmeti bilgilendirmeniz gerektiğinde çok kullanışlıdır."
+      ],
+      "Term group": [
+        "Terim grubu"
+      ],
+      "Taxonomy ID": [
+        "Taksonomi kimliği"
+      ],
+      "Description": [
+        "Açıklama"
+      ],
+      "Use this action if you want to create new posts through this particular endpoint, as well as taxonomies and custom fields": [
+        "Bu uç nokta üzerinden yeni yazıların yanı sıra sınıflandırmalar ve özel alanlar oluşturmak istiyorsanız bu eylemi kullanın"
+      ],
+      "Post ID": [
+        "Yazı ID"
+      ],
+      "Post date GMT": [
+        "Yazı tarihi (GMT)"
+      ],
+      "Comment status": [
+        "Yorum durumu"
+      ],
+      "Ping status": [
+        "Ping durumu"
+      ],
+      "Post name": [
+        "Yazı adı (slug)"
+      ],
+      "To ping": [
+        "Pinglenecekler"
+      ],
+      "Pinged": [
+        "Pinglenenler"
+      ],
+      "Post modified": [
+        "Yazı değiştirildi"
+      ],
+      "Post modified GMT": [
+        "Yazı değiştirildi (GMT)"
+      ],
+      "Post content filtered": [
+        "Filtrelenmiş yazı içeriği"
+      ],
+      "GUID": [
+        "GUID"
+      ],
+      "Permalink": [
+        "Kalıcı bağlantı"
+      ],
+      "Post mime type": [
+        "Yazı MIME türü"
+      ],
+      "Post format": [
+        "Yazı biçimi"
+      ],
+      "Parent post: Post ID": [
+        "Üst yazı: Yazı kimliği"
+      ],
+      "Parent post: Post title": [
+        "Üst yazı: Yazı başlığı"
+      ],
+      "Parent post: Post author": [
+        "Üst yazı: Yazı yazarı"
+      ],
+      "Parent post: Post date": [
+        "Üst yazı: Yazı tarihi"
+      ],
+      "Parent post: Post date GMT": [
+        "Üst yazı: Yazı tarihi (GMT)"
+      ],
+      "Parent post: Post content": [
+        "Üst yazı: Yazı içeriği"
+      ],
+      "Parent post: Post excerpt": [
+        "Üst yazı: Yazı özeti"
+      ],
+      "Parent post: Post status": [
+        "Üst yazı: Yazı durumu"
+      ],
+      "Parent post: Comment status": [
+        "Üst yazı: Yorum durumu"
+      ],
+      "Parent post: Ping status": [
+        "Üst yazı: Ping durumu"
+      ],
+      "Parent post: Post password": [
+        "Üst yazı: Yazı parolası"
+      ],
+      "Parent post: Post name": [
+        "Üst yazı: Yazı adı (slug)"
+      ],
+      "Parent post: To ping": [
+        "Üst yazı: Pinglenecekler"
+      ],
+      "Parent post: Pinged": [
+        "Üst yazı: Pinglenenler"
+      ],
+      "Parent post: Post modified": [
+        "Üst yazı: Yazı değiştirildi"
+      ],
+      "Parent post: Post modified GMT": [
+        "Üst yazı: Yazı değiştirildi (GMT)"
+      ],
+      "Parent post: Post content filtered": [
+        "Üst yazı: Filtrelenmiş yazı içeriği"
+      ],
+      "Parent post: Post parent": [
+        "Üst yazı: Üst yazı"
+      ],
+      "Parent post: GUID": [
+        "Üst yazı: GUID"
+      ],
+      "Parent post: Permalink": [
+        "Üst yazı: Kalıcı bağlantı"
+      ],
+      "Parent post: Menu order": [
+        "Üst yazı: Menü sırası"
+      ],
+      "Parent post: Post type": [
+        "Üst yazı: Yazı türü"
+      ],
+      "Parent post: Post mime type": [
+        "Üst yazı: Yazı MIME türü"
+      ],
+      "Parent post: Comment count": [
+        "Üst yazı: Yorum sayısı"
+      ],
+      "Parent post: Post format": [
+        "Üst yazı: Yazı biçimi"
+      ],
+      "Parent post: Custom field": [
+        "Üst yazı: Özel alan"
+      ],
+      "Custom field (Toolset Types)": [
+        "Özel alan (Toolset Types)"
+      ],
+      "Format": [
+        "Biçim"
+      ],
+      "Fields": [
+        "Alanlar"
+      ],
+      "Term fields (separated by comma)": [
+        "Terim alanları (virgülle ayrılmış)"
+      ],
+      "Parent post: Taxonomy": [
+        "Üst yazı: Sınıflandırma"
+      ],
+      "Featured image": [
+        "Öne çıkan görsel"
+      ],
+      "Attached images": [
+        "Ekli görseller"
+      ],
+      "Attached audios": [
+        "Ekli sesler"
+      ],
+      "Attached videos": [
+        "Ekli videolar"
+      ],
+      "Parent post: Featured image": [
+        "Üst yazı: Öne çıkan görsel"
+      ],
+      "Parent post: Attached images": [
+        "Üst yazı: Ekli görseller"
+      ],
+      "Parent post: Attached audios": [
+        "Üst yazı: Ekli sesler"
+      ],
+      "Parent post: Attached videos": [
+        "Üst yazı: Ekli videolar"
+      ],
+      "Create Users": [
+        "Kullanıcı oluşturma"
+      ],
+      "Page ID": [
+        "Sayfa kimliği"
+      ],
+      "Page name": [
+        "Sayfa adı"
+      ],
+      "Post parent ID": [
+        "Üst yazı kimliği"
+      ],
+      "Post parent ID NOT": [
+        "Üst yazı kimliği DEĞİL"
+      ],
+      "Post ID NOT": [
+        "Yazı kimliği DEĞİL"
+      ],
+      "Author ID": [
+        "Yazar kimliği"
+      ],
+      "Author name": [
+        "Yazar adı"
+      ],
+      "Author name NOT": [
+        "Yazar adı DEĞİL"
+      ],
+      "Post search": [
+        "Yazı araması"
+      ],
+      "Post date exactly": [
+        "Tam yazı tarihi"
+      ],
+      "Value: (YYYY-mm-dd)": [
+        "Değer: (YYYY-mm-dd)"
+      ],
+      "Parameter (YYYY-mm-dd)": [
+        "Parametre (YYYY-mm-dd)"
+      ],
+      "Post date before": [
+        "Yazı tarihi (öncesi)"
+      ],
+      "Post date after": [
+        "Yazı tarihi (sonrası)"
+      ],
+      "Use this section for adding a filter for one or more default post fields. You can set a fixed value for it or use an already defined parameter.": [
+        "Bir veya daha fazla varsayılan yazı alanına filtre eklemek için bu bölümü kullanın. Sabit bir değer belirleyebilir veya önceden tanımlanmış bir parametre kullanabilirsiniz."
+      ],
+      "Select a filter type:": [
+        "Bir filtre türü seçin:"
+      ],
+      "Create Entries on Custom Tables": [
+        "Özel tablolarda kayıt oluşturma"
+      ],
+      "This action should be used whenever you want to insert data into any custom database table.": [
+        "Herhangi bir özel veritabanı tablosuna veri eklemek istediğinizde bu eylem kullanılmalıdır."
+      ],
+      "Select an order": [
+        "Bir sıralama seçin"
+      ],
+      "The ID of the post you want to edit:": [
+        "Düzenlemek istediğiniz yazının ID'si:"
+      ],
+      "The ID of the user you want to edit:": [
+        "Düzenlemek istediğiniz kullanıcının ID'si:"
+      ],
+      "URL": [
+        "URL"
+      ],
+      "Basic authentication": [
+        "Temel kimlik doğrulama"
+      ],
+      "User": [
+        "Kullanıcı"
+      ],
+      "Password": [
+        "Parola"
+      ],
+      "Type the desired SQL query below": [
+        "İstediğiniz SQL sorgusunu aşağıya yazın"
+      ],
+      "Select a value": [
+        "Bir değer seçin"
+      ],
+      "Table": [
+        "Tablo"
+      ],
+      "Select a table": [
+        "Bir tablo seçin"
+      ],
+      "%s is required": [
+        "%s zorunludur"
+      ],
+      "Saved Successfully": [
+        "Başarıyla kaydedildi"
+      ],
+      "Route already exists!": [
+        "Rota zaten var!"
+      ],
+      "You currently have some custom parameters that can be used in this section. Whenever you see the word \"Source\" you can select the option \"Custom Parameter\" and then choose one of your custom parameters:": [
+        "Şu anda bu bölümde kullanılabilecek bazı özel parametreleriniz var. “Kaynak” sözcüğünü gördüğünüz her yerde “Özel parametre” seçeneğini belirleyip ardından özel parametrelerinizden birini seçebilirsiniz:"
+      ],
+      "Request Body": [
+        "İstek gövdesi"
+      ],
+      "Here you can compose the body of the request.": [
+        "İsteğin gövdesini burada oluşturabilirsiniz."
+      ],
+      "Add request body": [
+        "İstek gövdesi ekle"
+      ],
+      "Display Posts Data": [
+        "Yazı verilerini görüntüleme"
+      ],
+      "This action should be used whenever you want to output posts as well as post custom fields.": [
+        "Yazıları ve yazı özel alanlarını çıktı olarak almak istediğinizde bu eylem kullanılmalıdır."
+      ],
+      "Use this section for adding one or more custom field filters for your endpoint. You can set a fixed value or choose an already defined parameter.": [
+        "Uç noktanıza bir veya daha fazla özel alan filtresi eklemek için bu bölümü kullanın. Sabit bir değer belirleyebilir veya önceden tanımlanmış bir parametre seçebilirsiniz."
+      ],
+      "If you need to group some conditions, you should create a Query Group and then connect your meta fields.": [
+        "Bazı koşulları gruplamanız gerekiyorsa bir sorgu grubu oluşturun ve ardından meta alanlarınızı ona bağlayın."
+      ],
+      "Add custom field filter": [
+        "Özel alan filtresi ekle"
+      ],
+      "Group": [
+        "Grup"
+      ],
+      "Group name": [
+        "Grup adı"
+      ],
+      "Relation": [
+        "İlişki"
+      ],
+      "Query Groups (%d)": [
+        "Sorgu grupları (%d)"
+      ],
+      "Query Groups are used for grouping meta fields, so you can have nested query levels.": [
+        "Sorgu grupları meta alanlarını gruplamak için kullanılır; böylece iç içe sorgu düzeyleri oluşturabilirsiniz."
+      ],
+      "Add a group": [
+        "Grup ekle"
+      ],
+      "Request Response": [
+        "İstek yanıtı"
+      ],
+      "Normal Field": [
+        "Normal alan"
+      ],
+      "Field Name": [
+        "Alan adı"
+      ],
+      "Field Value": [
+        "Alan değeri"
+      ],
+      "Editing route: %s": [
+        "Düzenlenen rota: %s"
+      ],
+      "Adding new route": [
+        "Yeni rota ekleniyor"
+      ],
+      "Term name": [
+        "Terim adı"
+      ],
+      "Term slug": [
+        "Terim slug"
+      ],
+      "Term description": [
+        "Terim açıklaması"
+      ],
+      "Edit Custom Table": [
+        "Özel tabloyu düzenleme"
+      ],
+      "You must be sure of what you are doing. This endpoint will let you update both single and a range of entries from any kind of database table, even default WordPress ones. So, pay attention specially to the Filters section and always make database backup.": [
+        "Ne yaptığınızdan emin olmalısınız. Bu uç nokta, varsayılan WordPress tabloları dahil her türlü veritabanı tablosunda hem tek bir kaydı hem de bir kayıt aralığını güncellemenizi sağlar. Bu nedenle özellikle Filtreler bölümüne dikkat edin ve her zaman veritabanı yedeği alın."
+      ],
+      "This action should be used whenever you want to edit data from a custom database table.": [
+        "Özel bir veritabanı tablosundaki verileri düzenlemek istediğinizde bu eylem kullanılmalıdır."
+      ]
+    }
+  },
+  "translation-revision-date": "2026-12-31 08:14+0000",
+  "generator": "WP-CLI/3.0.1",
+  "domain": "rest-routes"
+}

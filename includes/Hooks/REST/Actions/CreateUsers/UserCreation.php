@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\CreateUsers;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class UserCreation
 {
     public function create($endpoint, \WP_REST_Request $request_data)
@@ -30,7 +34,10 @@ class UserCreation
         }
 
         if (!isset($defaultFields['user_pass'])) {
-            return new \WP_Error('password_is_missing', 'Password is a required parameter');
+            return new \WP_Error(
+                'password_is_missing',
+                __('Password is a required parameter', 'rest-routes')
+            );
         }
 
         return wp_insert_user($defaultFields);

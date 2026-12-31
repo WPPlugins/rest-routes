@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace RestRoutes\Hooks\REST\Actions\CreateTaxonomies;
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 use RestRoutes\Helpers\EndpointFinder;
 use RestRoutes\Hooks\REST\Actions\CreateTaxonomies\Handler\CustomFields;
 use WP_REST_Request;
@@ -25,7 +29,7 @@ class Callback
         );
 
         if (!$endpoint) {
-            wp_send_json_error(['error' => 'Endpoint could not be found']);
+            wp_send_json_error(['error' => __("Endpoint could not be found", 'rest-routes')]);
         }
 
         do_action(
@@ -46,9 +50,12 @@ class Callback
             $term_id = $term_id['term_id'] ?? 0;
 
             if (!$term_id) {
-                wp_send_json_error(
-                    ['error' => 'Taxonomy term could not be created']
-                );
+                wp_send_json_error([
+                    'error' => __(
+                        'Taxonomy term could not be created',
+                        'rest-routes'
+                    ),
+                ]);
             }
 
             $shouldRunCustomFields = apply_filters(
@@ -71,7 +78,10 @@ class Callback
             $term_id
         );
 
-        $result = ['message' => 'Taxonomy created', 'id' => $term_id];
+        $result = [
+            'message' => __('Taxonomy created', 'rest-routes'),
+            'id'      => $term_id,
+        ];
 
         wp_send_json_success(
             apply_filters(
